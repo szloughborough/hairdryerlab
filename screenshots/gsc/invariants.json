@@ -1,0 +1,52 @@
+{
+  "pages": 45,
+  "errors": [],
+  "metadata_changes": {
+    "best-hair-dryers/best-hair-dryer-with-diffuser/index.html": [
+      "meta",
+      "schemas"
+    ],
+    "best-hair-dryers/dyson-alternatives/index.html": [
+      "meta",
+      "schemas"
+    ],
+    "best-hair-dryers/fast-drying/index.html": [
+      "meta",
+      "schemas"
+    ],
+    "best-hair-dryers/index.html": [
+      "meta",
+      "schemas"
+    ],
+    "best-hair-dryers/under-150/index.html": [
+      "meta",
+      "schemas"
+    ],
+    "comparisons/laifen-vs-dyson/index.html": [
+      "meta",
+      "schemas"
+    ],
+    "guides/diffuser/index.html": [
+      "title",
+      "meta",
+      "schemas"
+    ],
+    "guides/dual-voltage/index.html": [
+      "meta",
+      "schemas"
+    ],
+    "hair-types/curly-hair/index.html": [
+      "meta",
+      "schemas"
+    ],
+    "hair-types/travel-hair-dryer/index.html": [
+      "title",
+      "meta",
+      "schemas"
+    ],
+    "reviews/laifen/index.html": [
+      "meta",
+      "schemas"
+    ]
+  }
+}

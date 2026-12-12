@@ -25,8 +25,8 @@ Contact: https://hairdryerlab.ca/contact/
 - [Best Hair Dryers in Canada (2026)](https://hairdryerlab.ca/best-hair-dryers/): We analysed 8,261 Canadian hair dryer reviews and current Amazon.ca listing data. Six picks from C$39 to C$160, ranked by what actually breaks.
 - [Best Hair Dryers in Canada: Buying Guide and Picks](https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-canada/): Canadian pricing, retailer stock, ALCI plug compliance, warranty coverage and duty rules — plus the four hair dryers worth buying in Canada right now.
 - [Best Hair Dryer with a Diffuser](https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-with-diffuser/): Which hair dryers include a diffuser in Canada, ranked across about C$26 to about C$160. Based on 8,261 reviews (93.1% verified purchases), with the attachment-security problem explained.
-- [Best Dyson Hair Dryer Alternatives in Canada (2026)](https://hairdryerlab.ca/best-hair-dryers/dyson-alternatives/): We analysed 8,261 Canadian hair dryer reviews. The median reported failure is just 5.5 months — here are the Dyson alternatives that actually last, from C$42 to C$160.
-- [Best Fast-Drying Hair Dryer](https://hairdryerlab.ca/best-hair-dryers/fast-drying/): Which hair dryers actually dry fastest, why airflow beats wattage, and six Canadian models compared using 8,261 reviews (93.1% verified purchases) and Amazon.ca data.
+- [Best Dyson Hair Dryer Alternatives in Canada (2026)](https://hairdryerlab.ca/best-hair-dryers/dyson-alternatives/): Compare Dyson hair dryer alternatives in Canada by price, attachments, voltage and warranty, with Canadian review evidence and clear limits on what we have tested.
+- [Best Fast-Drying Hair Dryer](https://hairdryerlab.ca/best-hair-dryers/fast-drying/): Compare high-airflow hair dryer options in Canada using buyer reports and listing data. See the trade-offs and why we cannot yet name a measured fastest dryer.
 - [Best Hair Dryers Under C$150](https://hairdryerlab.ca/best-hair-dryers/under-150/): Six hair dryers under C$150 in Canada, ranked on rating, seller structure and complaint rate by price band. Based on 8,261 reviews (93.1% verified purchases) and Amazon.ca data.
 
 ## Brand and model reviews
@@ -55,11 +55,11 @@ Contact: https://hairdryerlab.ca/contact/
 - [Best Hair Dryer for Frizzy Hair](https://hairdryerlab.ca/hair-types/frizzy-hair/): Which hair dryer reduces frizz, why ionic is the only feature claim our data supports, and five Canadian models compared using 8,261 reviews (93.1% verified purchases).
 - [Quiet Hair Dryer](https://hairdryerlab.ca/hair-types/quiet-hair-dryer/): Which hair dryers are genuinely quiet, why no brand publishes a measured dB figure, how to compare them yourself, and what 8,261 Canadian reviews say about noise.
 - [Best Hair Dryer for Thick and Coarse Hair](https://hairdryerlab.ca/hair-types/thick-hair/): Which hair dryer suits thick and coarse hair, why airflow beats wattage, and five Canadian models compared using 8,261 reviews (93.1% verified purchases).
-- [Best Travel Hair Dryer](https://hairdryerlab.ca/hair-types/travel-hair-dryer/): Which hair dryers actually work abroad, what a plug adapter cannot fix, and four Canadian models including dual-voltage and compact options.
+- [Best Travel Hair Dryer](https://hairdryerlab.ca/hair-types/travel-hair-dryer/): Compare travel hair dryers available in Canada. Check dual-voltage claims, compact models, attachments and warranty before choosing a dryer for your destination.
 
 ## Explainers
 
-- [Hair Dryer Diffuser](https://hairdryerlab.ca/guides/diffuser/): What a hair dryer diffuser does, how it differs from a concentrator, how to choose one that stays attached, and which Canadian dryers include one.
+- [Hair Dryer Diffuser](https://hairdryerlab.ca/guides/diffuser/): Learn what a hair dryer diffuser does, how to check attachment fit and how to use it. Find separate Canadian buying guides for diffuser dryers and curly hair.
 - [Dual Voltage Hair Dryer](https://hairdryerlab.ca/guides/dual-voltage/): What dual voltage actually means on a hair dryer, why an adapter is not a converter, what wattage a converter needs, and how to check a listing before you travel.
 - [Hair Dryer Care and Maintenance](https://hairdryerlab.ca/guides/hair-dryer-care/): How to clean a hair dryer filter, protect the cord junction, and read the warning signs. Based on the failure modes coded from 8,261 Canadian reviews (93.1% verified purchases).
 - [How Long Do Hair Dryers Actually Last?](https://hairdryerlab.ca/guides/how-long-does-a-hair-dryer-last/): We coded 552 reviews that named a specific failure month. The median is 5.5 months, the cord fails before the motor, and price band predicts reliability better than brand does.
