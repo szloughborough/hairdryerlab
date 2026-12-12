@@ -1,0 +1,90 @@
+[p2 "Reviews and Ratings - RTINGS.com" | space "Hair Dryer Lab Phase1 baseline"(2): 2 managed, 0 untracked — p1 "Laifen vs Dyson Hair Dryer: Which Is Worth It in Canada?", p2* "Reviews and Ratings - RTINGS.com"]
+root
+  container
+    container
+      anchor "Home Page" [ref=1, url=https://www.rtings.com/]
+        text ""
+      container
+        anchor [ref=2, loc=href:/product-categories, url=https://www.rtings.com/product-categories]
+          text "Products"
+          text ""
+        anchor [ref=3, loc=role:link[name="In The Lab "], url=https://www.rtings.com/research]
+          text "In The Lab"
+          text ""
+        anchor [ref=4, loc=href:/community, url=https://www.rtings.com/community]
+          text "Community"
+          container "New"
+        anchor [ref=5, loc=href:/deals, url=https://www.rtings.com/deals]
+          text "Deals"
+          container "New"
+      container
+        container [ref=6]
+          text ""
+        container [ref=7]
+          text ""
+        button [ref=8, loc=role:button[name="LOGIN"]]
+          text "LOGIN"
+        anchor [ref=9, loc=role:link[name="JOIN NOW $2.65/mo"], url=https://www.rtings.com/join]
+          text "JOIN NOW"
+          text "$2.65/mo"
+    container
+      container
+        text ""
+        container
+          text "Our scores answer to no brand."
+          container
+            text "Keep it that way"
+            text " for $2.65/month"
+        container
+          anchor [ref=10, loc=role:link[name="Why membership?"], url=https://www.rtings.com/company/revamping-our-membership-program]
+            text "Why membership?"
+          anchor [ref=11, url=https://www.rtings.com/join]
+            text "JOIN NOW"
+      text ""
+    container
+      container
+        container
+          heading
+            text "USED RTINGS FOR YEARS?"
+            text "HELP KEEP US GOING."
+          paragraph
+            text "Since 2011, we've bought every product we test at retail. Members keep our lab independent."
+          container
+            anchor [ref=12, loc=role:link[name="SUPPORT US"], url=https://www.rtings.com/join]
+              text "SUPPORT US"
+            container
+              text "$2.65"
+              text "/month"
+              text "billed yearly"
+        container
+          image
+          container
+            text "THE PEOPLE BEHIND EVERY SCORE"
+            text "The RTINGS team in our lab, December 2025"
+      container "What members fund"
+        heading
+          text "WHAT MEMBERS FUND"
+        container
+          anchor [ref=13, url=https://www.rtings.com/mattress]
+            image
+          anchor [ref=14, url=https://www.rtings.com/running-shoes]
+            image
+            container
+              text "RUNNING SHOES"
+              text "→"
+          anchor [ref=15, url=https://www.rtings.com/vacuum]
+            image
+            container
+              text "VACUUMS"
+              text "→"
+          anchor [ref=16, url=https://www.rtings.com/headphones]
+            image
+            container
+              text "HEADPHONES"
+              text "→"
+          anchor [ref=17, url=https://www.rtings.com/camera]
+            image
+            container
+              text "CAMERAS"
+              text "→"
+[more content below the viewport: scrollY=0, viewport 1000 / page 6171 px; scroll or use snapshot({ scope: "full_page" })]

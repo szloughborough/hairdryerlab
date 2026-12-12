@@ -1,0 +1,2 @@
+const task=await taskSpace(2),page=task.page('p2');const fs=await import('node:fs/promises');
+await page.goto('https://www.allure.com/',{timeout:45000});await page.cdp('Emulation.setDeviceMetricsOverride',{width:1440,height:1000,deviceScaleFactor:1,mobile:false});console.log(await page.snapshot());await page.screenshot({path:'H:/codex/hairdryingnote/screenshots/evidence/ref-allure.png'});await fs.writeFile('H:/codex/hairdryingnote/screenshots/evidence/ref-allure.txt',await page.snapshot());

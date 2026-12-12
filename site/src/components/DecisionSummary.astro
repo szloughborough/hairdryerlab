@@ -1,0 +1,8 @@
+---
+interface Props { bestFor?: string; skipIf?: string; comparison?: boolean; }
+const {bestFor,skipIf,comparison=false}=Astro.props;
+---
+{(bestFor || skipIf) && <section class="decision-summary" aria-label="Who this recommendation fits">
+  {bestFor && <div><h2>{comparison?'Consider the lower-cost option if':'A good fit if'}</h2><p>{bestFor}</p></div>}
+  {skipIf && <div><h2>{comparison?'Choose differently if':'Look elsewhere if'}</h2><p>{skipIf}</p></div>}
+</section>}

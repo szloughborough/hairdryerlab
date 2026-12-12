@@ -1,5 +1,7 @@
 # Hair Dryer Lab
 
+> Phase 2本地改造：现行设计以根目录`DESIGN.md`为准，品牌v1.0文档是历史参考。实施分支`redesign/decision-workbench`，生产基线`main:a003c47`。变更与QA见`DESIGN-COMPARISON.md`；尚未push或部署。Public Sans为本地托管，授权随字体保存。
+
 面向加拿大市场的吹风机评测站。内容建立在 **8,261 条已验证 Amazon.ca 评测的编码分析**
 与 listing 数据之上，不编造实测数值。站点用 Astro 构建为纯静态产物。
 

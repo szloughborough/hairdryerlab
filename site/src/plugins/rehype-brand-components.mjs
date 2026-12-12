@@ -149,7 +149,7 @@ function wrapTables(node) {
       if (!child.properties.className.includes('cmp-table')) {
         child.properties.className.push('cmp-table');
       }
-      node.children[i] = el('div', { className: ['table-scroll'] }, [child]);
+      node.children[i] = el('div', { className: ['table-scroll'], tabIndex: 0, role: 'region', ariaLabel: 'Comparison table; scroll horizontally for more columns' }, [child]);
     } else {
       wrapTables(child);
     }

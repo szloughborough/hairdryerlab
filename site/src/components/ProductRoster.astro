@@ -1,0 +1,39 @@
+---
+import {PRODUCT_DECISIONS} from '../data/product-decisions';
+import AffiliateCTA from './AffiliateCTA.astro';
+import { resolveAffiliateUrl } from '../data/affiliate.mjs';
+import {PRODUCT_IMAGES, PRODUCTS, approxPrice, PRICE_CHECKED} from '../data/products';
+interface Product {name:string;brand:string;asin:string;priceCAD:number;rating:number;ratingCount:number;affiliateUrl:string;}
+interface Props {products:Product[]; comparison?:boolean;}
+const {products,comparison=false}=Astro.props;
+const brands=[...new Set(products.map(p=>p.brand))];
+---
+<section class="product-roster" aria-labelledby="candidate-title" data-product-roster>
+  <div class="section-heading"><h2 id="candidate-title">{comparison?'Compare the models':'Models at a glance'}</h2><a href="#where-to-buy">Retailer links</a></div>
+  <p class="roster-note">{comparison?'Compare the exact models below, rather than treating every dryer from a brand as the same.':'Compare the exact models and observed prices.'} Figures checked {PRICE_CHECKED}.</p>
+  {products.length>3 && <div class="roster-filters" hidden>
+    <label>Price band <select data-budget><option value="all">All observed prices</option><option value="100">Under C$100</option><option value="150">Under C$150</option><option value="premium">C$150 and up</option></select></label>
+    {brands.length>1 && <label>Brand <select data-brand><option value="all">All brands</option>{brands.map(b=><option value={b}>{b}</option>)}</select></label>}
+    <button type="button" data-reset>Reset</button><span data-count role="status">{products.length} models</span>
+  </div>}
+  <p class="retailer-check"><strong>Before checking price:</strong> confirm the exact model, voltage, included attachments, seller and warranty.</p>
+  <div class="roster-list">
+    {products.map((p,index)=>{const image=PRODUCT_IMAGES[p.asin]; const record=PRODUCTS[p.asin];const href=resolveAffiliateUrl(p.affiliateUrl,p.asin);const decision=PRODUCT_DECISIONS[p.asin];return <article class="roster-row" data-price={p.priceCAD} data-brand={p.brand}>
+      <div class="roster-image">{image&&<img src={image.image} alt={image.imageAlt} width="600" height="600" loading={index===0?'eager':'lazy'} decoding="async" />}</div>
+      <div class="roster-model"><h3><a href={`#${p.asin}`}>{p.name}</a></h3><p>{p.brand} · {p.rating.toFixed(1)}★ from {p.ratingCount.toLocaleString('en-CA')} Amazon.ca ratings</p>{decision && <div class:list={['model-decision',{'not-recommended':decision.avoid}]}><p>{decision.reason}</p><p><strong>Watch for:</strong> {decision.caution}</p></div>}</div>
+      <div class="roster-price"><strong>{approxPrice(p.priceCAD)}</strong><span>{record?`${record.sellers} ${record.sellers===1?'seller':'sellers'} at last check`:'See model details below'}</span></div>
+      <div class="roster-action">{decision?.avoid && <span class="avoid-label">Not recommended</span>}<a class="roster-link" href={`#${p.asin}`}>Buying details<span class="sr-only"> for {p.name}</span></a>{!href.startsWith('#affiliate-pending') && <AffiliateCTA href={href} label="Check price" support="at Amazon.ca" />}</div>
+    </article>})}
+  </div>
+  <p class="roster-empty" hidden>No models in this price band. Try a different band or reset the filters.</p>
+  <p class="small muted">Approximate research prices, not live offers. Seller counts and Amazon.ca ratings are historical listing data, not our test scores. Bench testing is not yet complete. <a href="/how-we-test/">Evidence &amp; methods</a>.</p>
+</section>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-product-roster]').forEach(root=>{
+    const controls=root.querySelector<HTMLElement>('.roster-filters');if(!controls)return;controls.hidden=false;
+    const budget=root.querySelector<HTMLSelectElement>('[data-budget]')!,brand=root.querySelector<HTMLSelectElement>('[data-brand]');
+    const rows=Array.from(root.querySelectorAll<HTMLElement>('.roster-row'));
+    const update=()=>{let count=0;rows.forEach(row=>{const p=Number(row.dataset.price),b=budget.value;const match=(b==='all'||(b==='premium'?p>=150:p<Number(b)))&&(!brand||brand.value==='all'||brand.value===row.dataset.brand);row.hidden=!match;if(match)count++;});root.querySelector('[data-count]')!.textContent=`${count} ${count===1?'model':'models'}`;root.querySelector<HTMLElement>('.roster-empty')!.hidden=count>0;};
+    budget.addEventListener('change',update);brand?.addEventListener('change',update);root.querySelector('[data-reset]')!.addEventListener('click',()=>{budget.value='all';if(brand)brand.value='all';update();});
+  });
+</script>

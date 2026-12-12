@@ -1,0 +1,1993 @@
+[
+  {
+    "name": "home",
+    "route": "/",
+    "file": "home-1440.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "title": "Hair Dryer Lab — Independent Hair Dryer Reviews for Canada",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 4752,
+    "h1": "Find the right hair dryer.",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/home-1440-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/home-1440-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/home-1440-4000.png",
+        "y": 4000,
+        "height": 752
+      }
+    ]
+  },
+  {
+    "name": "home",
+    "route": "/",
+    "file": "home-768.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "title": "Hair Dryer Lab — Independent Hair Dryer Reviews for Canada",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 6902,
+    "h1": "Find the right hair dryer.",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/home-768-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/home-768-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/home-768-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/home-768-6000.png",
+        "y": 6000,
+        "height": 902
+      }
+    ]
+  },
+  {
+    "name": "home",
+    "route": "/",
+    "file": "home-390.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "title": "Hair Dryer Lab — Independent Hair Dryer Reviews for Canada",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 8974,
+    "h1": "Find the right hair dryer.",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/home-390-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/home-390-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/home-390-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/home-390-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/home-390-8000.png",
+        "y": 8000,
+        "height": 974
+      }
+    ]
+  },
+  {
+    "name": "ranking",
+    "route": "/best-hair-dryers/",
+    "file": "ranking-1440.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "title": "Best Hair Dryers in Canada (2026): 6 Picks Ranked by Durability",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 22180,
+    "h1": "Best Hair Dryers in Canada (2026)",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-1440-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-1440-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-1440-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-1440-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-1440-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-1440-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-1440-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-1440-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-1440-16000.png",
+        "y": 16000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-1440-18000.png",
+        "y": 18000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-1440-20000.png",
+        "y": 20000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-1440-22000.png",
+        "y": 22000,
+        "height": 180
+      }
+    ]
+  },
+  {
+    "name": "ranking",
+    "route": "/best-hair-dryers/",
+    "file": "ranking-768.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "title": "Best Hair Dryers in Canada (2026): 6 Picks Ranked by Durability",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 23575,
+    "h1": "Best Hair Dryers in Canada (2026)",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-768-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-768-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-768-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-768-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-768-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-768-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-768-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-768-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-768-16000.png",
+        "y": 16000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-768-18000.png",
+        "y": 18000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-768-20000.png",
+        "y": 20000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-768-22000.png",
+        "y": 22000,
+        "height": 1575
+      }
+    ]
+  },
+  {
+    "name": "ranking",
+    "route": "/best-hair-dryers/",
+    "file": "ranking-390.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "title": "Best Hair Dryers in Canada (2026): 6 Picks Ranked by Durability",
+    "width": 390,
+    "scrollWidth": 385,
+    "height": 36306,
+    "h1": "Best Hair Dryers in Canada (2026)",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-16000.png",
+        "y": 16000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-18000.png",
+        "y": 18000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-20000.png",
+        "y": 20000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-22000.png",
+        "y": 22000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-24000.png",
+        "y": 24000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-26000.png",
+        "y": 26000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-28000.png",
+        "y": 28000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-30000.png",
+        "y": 30000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-32000.png",
+        "y": 32000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-34000.png",
+        "y": 34000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/ranking-390-36000.png",
+        "y": 36000,
+        "height": 306
+      }
+    ]
+  },
+  {
+    "name": "review",
+    "route": "/reviews/laifen/",
+    "file": "review-1440.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "title": "Laifen Hair Dryer Review (2026): All 6 Canadian Models Compared",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 18295,
+    "h1": "Laifen Hair Dryer Review: All Models Compared",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-1440-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-1440-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-1440-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-1440-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-1440-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-1440-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-1440-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-1440-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-1440-16000.png",
+        "y": 16000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-1440-18000.png",
+        "y": 18000,
+        "height": 295
+      }
+    ]
+  },
+  {
+    "name": "review",
+    "route": "/reviews/laifen/",
+    "file": "review-768.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "title": "Laifen Hair Dryer Review (2026): All 6 Canadian Models Compared",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 19754,
+    "h1": "Laifen Hair Dryer Review: All Models Compared",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-768-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-768-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-768-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-768-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-768-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-768-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-768-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-768-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-768-16000.png",
+        "y": 16000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-768-18000.png",
+        "y": 18000,
+        "height": 1754
+      }
+    ]
+  },
+  {
+    "name": "review",
+    "route": "/reviews/laifen/",
+    "file": "review-390.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "title": "Laifen Hair Dryer Review (2026): All 6 Canadian Models Compared",
+    "width": 390,
+    "scrollWidth": 385,
+    "height": 29657,
+    "h1": "Laifen Hair Dryer Review: All Models Compared",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-390-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-390-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-390-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-390-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-390-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-390-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-390-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-390-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-390-16000.png",
+        "y": 16000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-390-18000.png",
+        "y": 18000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-390-20000.png",
+        "y": 20000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-390-22000.png",
+        "y": 22000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-390-24000.png",
+        "y": 24000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-390-26000.png",
+        "y": 26000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/review-390-28000.png",
+        "y": 28000,
+        "height": 1657
+      }
+    ]
+  },
+  {
+    "name": "comparison",
+    "route": "/comparisons/laifen-vs-dyson/",
+    "file": "comparison-1440.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "title": "Laifen vs Dyson Hair Dryer: Which Is Worth It in Canada?",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 18370,
+    "h1": "Laifen vs Dyson Hair Dryer",
+    "brokenImages": [
+      "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US600_.jpg",
+      "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US600_.jpg"
+    ],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-1440-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-1440-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-1440-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-1440-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-1440-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-1440-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-1440-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-1440-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-1440-16000.png",
+        "y": 16000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-1440-18000.png",
+        "y": 18000,
+        "height": 370
+      }
+    ]
+  },
+  {
+    "name": "comparison",
+    "route": "/comparisons/laifen-vs-dyson/",
+    "file": "comparison-768.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "title": "Laifen vs Dyson Hair Dryer: Which Is Worth It in Canada?",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 20831,
+    "h1": "Laifen vs Dyson Hair Dryer",
+    "brokenImages": [
+      "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US600_.jpg",
+      "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US600_.jpg"
+    ],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-768-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-768-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-768-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-768-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-768-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-768-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-768-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-768-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-768-16000.png",
+        "y": 16000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-768-18000.png",
+        "y": 18000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-768-20000.png",
+        "y": 20000,
+        "height": 831
+      }
+    ]
+  },
+  {
+    "name": "comparison",
+    "route": "/comparisons/laifen-vs-dyson/",
+    "file": "comparison-390.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "title": "Laifen vs Dyson Hair Dryer: Which Is Worth It in Canada?",
+    "width": 390,
+    "scrollWidth": 385,
+    "height": 31032,
+    "h1": "Laifen vs Dyson Hair Dryer",
+    "brokenImages": [
+      "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US600_.jpg",
+      "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US600_.jpg"
+    ],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-16000.png",
+        "y": 16000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-18000.png",
+        "y": 18000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-20000.png",
+        "y": 20000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-22000.png",
+        "y": 22000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-24000.png",
+        "y": 24000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-26000.png",
+        "y": 26000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-28000.png",
+        "y": 28000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/comparison-390-30000.png",
+        "y": 30000,
+        "height": 1032
+      }
+    ]
+  },
+  {
+    "name": "hair-type",
+    "route": "/hair-types/curly-hair/",
+    "file": "hair-type-1440.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "title": "Best Hair Dryer for Curly Hair in Canada (2026)",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 16917,
+    "h1": "Best Hair Dryer for Curly and Wavy Hair",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-1440-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-1440-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-1440-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-1440-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-1440-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-1440-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-1440-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-1440-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-1440-16000.png",
+        "y": 16000,
+        "height": 917
+      }
+    ]
+  },
+  {
+    "name": "hair-type",
+    "route": "/hair-types/curly-hair/",
+    "file": "hair-type-768.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "title": "Best Hair Dryer for Curly Hair in Canada (2026)",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 18209,
+    "h1": "Best Hair Dryer for Curly and Wavy Hair",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-768-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-768-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-768-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-768-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-768-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-768-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-768-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-768-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-768-16000.png",
+        "y": 16000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-768-18000.png",
+        "y": 18000,
+        "height": 209
+      }
+    ]
+  },
+  {
+    "name": "hair-type",
+    "route": "/hair-types/curly-hair/",
+    "file": "hair-type-390.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "title": "Best Hair Dryer for Curly Hair in Canada (2026)",
+    "width": 390,
+    "scrollWidth": 385,
+    "height": 26733,
+    "h1": "Best Hair Dryer for Curly and Wavy Hair",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-390-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-390-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-390-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-390-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-390-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-390-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-390-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-390-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-390-16000.png",
+        "y": 16000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-390-18000.png",
+        "y": 18000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-390-20000.png",
+        "y": 20000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-390-22000.png",
+        "y": 22000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-390-24000.png",
+        "y": 24000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/hair-type-390-26000.png",
+        "y": 26000,
+        "height": 733
+      }
+    ]
+  },
+  {
+    "name": "guide",
+    "route": "/guides/how-long-does-a-hair-dryer-last/",
+    "file": "guide-1440.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "title": "How Long Do Hair Dryers Last? What 8,261 Reviews Reveal",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 10892,
+    "h1": "How Long Do Hair Dryers Actually Last?",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-1440-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-1440-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-1440-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-1440-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-1440-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-1440-10000.png",
+        "y": 10000,
+        "height": 892
+      }
+    ]
+  },
+  {
+    "name": "guide",
+    "route": "/guides/how-long-does-a-hair-dryer-last/",
+    "file": "guide-768.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "title": "How Long Do Hair Dryers Last? What 8,261 Reviews Reveal",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 11329,
+    "h1": "How Long Do Hair Dryers Actually Last?",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-768-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-768-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-768-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-768-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-768-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-768-10000.png",
+        "y": 10000,
+        "height": 1329
+      }
+    ]
+  },
+  {
+    "name": "guide",
+    "route": "/guides/how-long-does-a-hair-dryer-last/",
+    "file": "guide-390.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "title": "How Long Do Hair Dryers Last? What 8,261 Reviews Reveal",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 17773,
+    "h1": "How Long Do Hair Dryers Actually Last?",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-390-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-390-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-390-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-390-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-390-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-390-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-390-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-390-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/guide-390-16000.png",
+        "y": 16000,
+        "height": 1773
+      }
+    ]
+  },
+  {
+    "name": "index",
+    "route": "/reviews/",
+    "file": "index-1440.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "title": "Hair Dryer Reviews | Hair Dryer Lab",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 5764,
+    "h1": "Hair Dryer Reviews",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/index-1440-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/index-1440-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/index-1440-4000.png",
+        "y": 4000,
+        "height": 1764
+      }
+    ]
+  },
+  {
+    "name": "index",
+    "route": "/reviews/",
+    "file": "index-768.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "title": "Hair Dryer Reviews | Hair Dryer Lab",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 6055,
+    "h1": "Hair Dryer Reviews",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/index-768-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/index-768-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/index-768-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/index-768-6000.png",
+        "y": 6000,
+        "height": 55
+      }
+    ]
+  },
+  {
+    "name": "index",
+    "route": "/reviews/",
+    "file": "index-390.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "title": "Hair Dryer Reviews | Hair Dryer Lab",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 9580,
+    "h1": "Hair Dryer Reviews",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/index-390-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/index-390-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/index-390-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/index-390-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/index-390-8000.png",
+        "y": 8000,
+        "height": 1580
+      }
+    ]
+  },
+  {
+    "name": "methodology",
+    "route": "/how-we-test/",
+    "file": "methodology-1440.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "title": "How We Test and Research Hair Dryers | Hair Dryer Lab",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 16288,
+    "h1": "How We Test and Research Hair Dryers",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-1440-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-1440-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-1440-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-1440-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-1440-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-1440-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-1440-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-1440-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-1440-16000.png",
+        "y": 16000,
+        "height": 288
+      }
+    ]
+  },
+  {
+    "name": "methodology",
+    "route": "/how-we-test/",
+    "file": "methodology-768.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "title": "How We Test and Research Hair Dryers | Hair Dryer Lab",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 16896,
+    "h1": "How We Test and Research Hair Dryers",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-768-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-768-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-768-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-768-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-768-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-768-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-768-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-768-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-768-16000.png",
+        "y": 16000,
+        "height": 896
+      }
+    ]
+  },
+  {
+    "name": "methodology",
+    "route": "/how-we-test/",
+    "file": "methodology-390.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "title": "How We Test and Research Hair Dryers | Hair Dryer Lab",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 27213,
+    "h1": "How We Test and Research Hair Dryers",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-390-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-390-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-390-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-390-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-390-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-390-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-390-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-390-14000.png",
+        "y": 14000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-390-16000.png",
+        "y": 16000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-390-18000.png",
+        "y": 18000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-390-20000.png",
+        "y": 20000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-390-22000.png",
+        "y": 22000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-390-24000.png",
+        "y": 24000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/methodology-390-26000.png",
+        "y": 26000,
+        "height": 1213
+      }
+    ]
+  },
+  {
+    "name": "policy",
+    "route": "/privacy-policy/",
+    "file": "policy-1440.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "title": "Privacy Policy | Hair Dryer Lab",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 9205,
+    "h1": "Privacy Policy",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-1440-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-1440-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-1440-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-1440-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-1440-8000.png",
+        "y": 8000,
+        "height": 1205
+      }
+    ]
+  },
+  {
+    "name": "policy",
+    "route": "/privacy-policy/",
+    "file": "policy-768.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "title": "Privacy Policy | Hair Dryer Lab",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 9554,
+    "h1": "Privacy Policy",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-768-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-768-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-768-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-768-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-768-8000.png",
+        "y": 8000,
+        "height": 1554
+      }
+    ]
+  },
+  {
+    "name": "policy",
+    "route": "/privacy-policy/",
+    "file": "policy-390.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "title": "Privacy Policy | Hair Dryer Lab",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 14559,
+    "h1": "Privacy Policy",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-390-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-390-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-390-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-390-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-390-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-390-10000.png",
+        "y": 10000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-390-12000.png",
+        "y": 12000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/policy-390-14000.png",
+        "y": 14000,
+        "height": 559
+      }
+    ]
+  },
+  {
+    "name": "contact",
+    "route": "/contact/",
+    "file": "contact-1440.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "title": "Contact Hair Dryer Lab | Corrections, Data Requests and Feedback",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 6785,
+    "h1": "Contact Hair Dryer Lab",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/contact-1440-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/contact-1440-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/contact-1440-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/contact-1440-6000.png",
+        "y": 6000,
+        "height": 785
+      }
+    ]
+  },
+  {
+    "name": "contact",
+    "route": "/contact/",
+    "file": "contact-768.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "title": "Contact Hair Dryer Lab | Corrections, Data Requests and Feedback",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 7134,
+    "h1": "Contact Hair Dryer Lab",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/contact-768-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/contact-768-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/contact-768-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/contact-768-6000.png",
+        "y": 6000,
+        "height": 1134
+      }
+    ]
+  },
+  {
+    "name": "contact",
+    "route": "/contact/",
+    "file": "contact-390.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "title": "Contact Hair Dryer Lab | Corrections, Data Requests and Feedback",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 10907,
+    "h1": "Contact Hair Dryer Lab",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/contact-390-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/contact-390-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/contact-390-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/contact-390-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/contact-390-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/contact-390-10000.png",
+        "y": 10000,
+        "height": 907
+      }
+    ]
+  },
+  {
+    "name": "author",
+    "route": "/authors/hair-dryer-lab-editorial/",
+    "file": "author-1440.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "title": "Hair Dryer Lab Editorial Team | Who Writes Our Reviews",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 6278,
+    "h1": "Hair Dryer Lab Editorial Team",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/author-1440-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/author-1440-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/author-1440-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/author-1440-6000.png",
+        "y": 6000,
+        "height": 278
+      }
+    ]
+  },
+  {
+    "name": "author",
+    "route": "/authors/hair-dryer-lab-editorial/",
+    "file": "author-768.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "title": "Hair Dryer Lab Editorial Team | Who Writes Our Reviews",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 6623,
+    "h1": "Hair Dryer Lab Editorial Team",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/author-768-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/author-768-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/author-768-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/author-768-6000.png",
+        "y": 6000,
+        "height": 623
+      }
+    ]
+  },
+  {
+    "name": "author",
+    "route": "/authors/hair-dryer-lab-editorial/",
+    "file": "author-390.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "title": "Hair Dryer Lab Editorial Team | Who Writes Our Reviews",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 10197,
+    "h1": "Hair Dryer Lab Editorial Team",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/author-390-0.png",
+        "y": 0,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/author-390-2000.png",
+        "y": 2000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/author-390-4000.png",
+        "y": 4000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/author-390-6000.png",
+        "y": 6000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/author-390-8000.png",
+        "y": 8000,
+        "height": 2000
+      },
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/author-390-10000.png",
+        "y": 10000,
+        "height": 197
+      }
+    ]
+  },
+  {
+    "name": "404",
+    "route": "/404.html",
+    "file": "404-1440.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "title": "Page not found | Hair Dryer Lab",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 1000,
+    "h1": "Page not found",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/404-1440-0.png",
+        "y": 0,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "name": "404",
+    "route": "/404.html",
+    "file": "404-768.png",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "title": "Page not found | Hair Dryer Lab",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 1164,
+    "h1": "Page not found",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/404-768-0.png",
+        "y": 0,
+        "height": 1164
+      }
+    ]
+  },
+  {
+    "name": "404",
+    "route": "/404.html",
+    "file": "404-390.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "title": "Page not found | Hair Dryer Lab",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 1647,
+    "h1": "Page not found",
+    "brokenImages": [],
+    "tiles": [
+      {
+        "path": "H:/codex/hairdryingnote/screenshots/evidence/tiles/404-390-0.png",
+        "y": 0,
+        "height": 1647
+      }
+    ]
+  }
+]

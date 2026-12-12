@@ -1,0 +1,1847 @@
+[
+  {
+    "path": "/",
+    "views": [
+      {
+        "width": 1440,
+        "client": 1425,
+        "scroll": 1425,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1425,
+          "height": 77,
+          "top": 0,
+          "right": 1425,
+          "bottom": 77,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 181.671875,
+            "h": 31.34375
+          },
+          {
+            "name": "Best Hair Dryers",
+            "w": 101.09375,
+            "h": 44
+          },
+          {
+            "name": "Reviews",
+            "w": 50.0625,
+            "h": 44
+          },
+          {
+            "name": "Comparisons",
+            "w": 80.109375,
+            "h": 44
+          },
+          {
+            "name": "Hair Types",
+            "w": 65.265625,
+            "h": 44
+          },
+          {
+            "name": "Guides",
+            "w": 42.75,
+            "h": 44
+          },
+          {
+            "name": "How We Test",
+            "w": 78.53125,
+            "h": 44
+          },
+          {
+            "name": "Search",
+            "w": 87.921875,
+            "h": 44
+          }
+        ],
+        "heads": [],
+        "ctas": [],
+        "overflow": []
+      },
+      {
+        "width": 768,
+        "client": 753,
+        "scroll": 753,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 753,
+          "height": 71.046875,
+          "top": 0,
+          "right": 753,
+          "bottom": 71.046875,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 181.671875,
+            "h": 31.34375
+          },
+          {
+            "name": "Menu",
+            "w": 74.25,
+            "h": 46.046875
+          },
+          {
+            "name": "Search",
+            "w": 87.921875,
+            "h": 44
+          }
+        ],
+        "heads": [],
+        "ctas": [],
+        "overflow": []
+      },
+      {
+        "width": 390,
+        "client": 375,
+        "scroll": 375,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 69,
+          "top": 0,
+          "right": 375,
+          "bottom": 69,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 149.15625,
+            "h": 26.390625
+          },
+          {
+            "name": "Menu",
+            "w": 55.84375,
+            "h": 44
+          },
+          {
+            "name": "Search",
+            "w": 88.640625,
+            "h": 44
+          }
+        ],
+        "heads": [],
+        "ctas": [],
+        "overflow": []
+      },
+      {
+        "width": 320,
+        "client": 305,
+        "scroll": 305,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 305,
+          "height": 69,
+          "top": 0,
+          "right": 305,
+          "bottom": 69,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 130.140625,
+            "h": 26
+          },
+          {
+            "name": "Menu",
+            "w": 55.84375,
+            "h": 44
+          },
+          {
+            "name": "Search",
+            "w": 38,
+            "h": 44
+          }
+        ],
+        "heads": [],
+        "ctas": [],
+        "overflow": []
+      }
+    ],
+    "logs": {
+      "logs": [
+        "%cstraggler%c \"2026-10-02.\" alone on the last of 3 lines (35% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%ctiny-text%c 11px body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%ctiny-text%c 11px body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%ctiny-text%c 11px body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"bench-tested.\" alone on the last of 8 lines (15% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"filter.\" alone on the last of 3 lines (11% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cunbalanced-heading%c last of 2 lines is 20% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]"
+      ],
+      "overlay": false
+    }
+  },
+  {
+    "path": "/best-hair-dryers/",
+    "views": [
+      {
+        "width": 1440,
+        "client": 1425,
+        "scroll": 1425,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1425,
+          "height": 77,
+          "top": 0,
+          "right": 1425,
+          "bottom": 77,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 181.671875,
+            "h": 31.34375
+          },
+          {
+            "name": "Best Hair Dryers",
+            "w": 101.09375,
+            "h": 44
+          },
+          {
+            "name": "Reviews",
+            "w": 50.0625,
+            "h": 44
+          },
+          {
+            "name": "Comparisons",
+            "w": 80.109375,
+            "h": 44
+          },
+          {
+            "name": "Hair Types",
+            "w": 65.265625,
+            "h": 44
+          },
+          {
+            "name": "Guides",
+            "w": 42.75,
+            "h": 44
+          },
+          {
+            "name": "How We Test",
+            "w": 78.53125,
+            "h": 44
+          },
+          {
+            "name": "Search",
+            "w": 87.921875,
+            "h": 44
+          }
+        ],
+        "heads": [
+          {
+            "text": "",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Laifen Air",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Laifen SE2",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Compare the exact models and observed prices. Figures checked 2026-10-02.",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "15px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          }
+        ],
+        "overflow": []
+      },
+      {
+        "width": 768,
+        "client": 753,
+        "scroll": 753,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 753,
+          "height": 71.046875,
+          "top": 0,
+          "right": 753,
+          "bottom": 71.046875,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 181.671875,
+            "h": 31.34375
+          },
+          {
+            "name": "Menu",
+            "w": 74.25,
+            "h": 46.046875
+          },
+          {
+            "name": "Search",
+            "w": 87.921875,
+            "h": 44
+          }
+        ],
+        "heads": [
+          {
+            "text": "",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Laifen Air",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Laifen SE2",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Compare the exact models and observed prices. Figures checked 2026-10-02.",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "15px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          }
+        ],
+        "overflow": []
+      },
+      {
+        "width": 390,
+        "client": 375,
+        "scroll": 375,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 69,
+          "top": 0,
+          "right": 375,
+          "bottom": 69,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 149.15625,
+            "h": 26.390625
+          },
+          {
+            "name": "Menu",
+            "w": 55.84375,
+            "h": 44
+          },
+          {
+            "name": "Search",
+            "w": 88.640625,
+            "h": 44
+          }
+        ],
+        "heads": [
+          {
+            "text": "",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Laifen Air",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Laifen SE2",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Compare the exact models and observed prices. Figures checked 2026-10-02.",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "15px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          }
+        ],
+        "overflow": []
+      },
+      {
+        "width": 320,
+        "client": 305,
+        "scroll": 305,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 305,
+          "height": 69,
+          "top": 0,
+          "right": 305,
+          "bottom": 69,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 130.140625,
+            "h": 26
+          },
+          {
+            "name": "Menu",
+            "w": 55.84375,
+            "h": 44
+          },
+          {
+            "name": "Search",
+            "w": 38,
+            "h": 44
+          }
+        ],
+        "heads": [
+          {
+            "text": "",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Laifen Air",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Laifen SE2",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Compare the exact models and observed prices. Figures checked 2026-10-02.",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "15px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          }
+        ],
+        "overflow": []
+      }
+    ],
+    "logs": {
+      "logs": [
+        "%cstraggler%c \"2026-10-02.\" alone on the last of 3 lines (36% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cunbalanced-heading%c last of 2 lines is 16% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+        "%cstraggler%c \"suggests.\" alone on the last of 19 lines (30% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"numbers.\" alone on the last of 8 lines (27% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"unhappy.\" alone on the last of 11 lines (26% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"resolve.\" alone on the last of 13 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cside-tab%c border-left: 3px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLQuoteElement]",
+        "%cstraggler%c \"listing\" alone on the last of 4 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cside-tab%c border-left: 3px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLQuoteElement]",
+        "%cstraggler%c \"problem.\" alone on the last of 4 lines (28% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+        "%cstraggler%c \"mode:\" alone on the last of 3 lines (18% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"you.\" alone on the last of 9 lines (12% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"band.\" alone on the last of 11 lines (16% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"compared.\" alone on the last of 8 lines (30% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"buy:\" alone on the last of 2 lines (14% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"both.\" alone on the last of 8 lines (15% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"arrival.\" alone on the last of 10 lines (20% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"receipt.\" alone on the last of 11 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"return.\" alone on the last of 5 lines (20% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cunbalanced-heading%c last of 2 lines is 31% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+        "%cunbalanced-heading%c last of 2 lines is 16% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]"
+      ],
+      "overlay": false
+    }
+  },
+  {
+    "path": "/comparisons/laifen-vs-dyson/",
+    "views": [
+      {
+        "width": 1440,
+        "client": 1425,
+        "scroll": 1425,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1425,
+          "height": 77,
+          "top": 0,
+          "right": 1425,
+          "bottom": 77,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 181.671875,
+            "h": 31.34375
+          },
+          {
+            "name": "Best Hair Dryers",
+            "w": 101.09375,
+            "h": 44
+          },
+          {
+            "name": "Reviews",
+            "w": 50.0625,
+            "h": 44
+          },
+          {
+            "name": "Comparisons",
+            "w": 80.109375,
+            "h": 44
+          },
+          {
+            "name": "Hair Types",
+            "w": 65.265625,
+            "h": 44
+          },
+          {
+            "name": "Guides",
+            "w": 42.75,
+            "h": 44
+          },
+          {
+            "name": "How We Test",
+            "w": 78.53125,
+            "h": 44
+          },
+          {
+            "name": "Search",
+            "w": 87.921875,
+            "h": 44
+          }
+        ],
+        "heads": [
+          {
+            "text": "Question",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Answer",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Compare the exact models below, rather than treating every dryer from a brand as the same. Figures checked 2026-10-02.",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "15px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Manufacturer claim",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgb(241, 243, 244)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Manufacturer claim",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgb(241, 243, 244)",
+            "fs": "11.5px"
+          }
+        ],
+        "overflow": []
+      },
+      {
+        "width": 768,
+        "client": 753,
+        "scroll": 753,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 753,
+          "height": 71.046875,
+          "top": 0,
+          "right": 753,
+          "bottom": 71.046875,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 181.671875,
+            "h": 31.34375
+          },
+          {
+            "name": "Menu",
+            "w": 74.25,
+            "h": 46.046875
+          },
+          {
+            "name": "Search",
+            "w": 87.921875,
+            "h": 44
+          }
+        ],
+        "heads": [
+          {
+            "text": "Question",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Answer",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Compare the exact models below, rather than treating every dryer from a brand as the same. Figures checked 2026-10-02.",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "15px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Manufacturer claim",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgb(241, 243, 244)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Manufacturer claim",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgb(241, 243, 244)",
+            "fs": "11.5px"
+          }
+        ],
+        "overflow": []
+      },
+      {
+        "width": 390,
+        "client": 375,
+        "scroll": 375,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 69,
+          "top": 0,
+          "right": 375,
+          "bottom": 69,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 149.15625,
+            "h": 26.390625
+          },
+          {
+            "name": "Menu",
+            "w": 55.84375,
+            "h": 44
+          },
+          {
+            "name": "Search",
+            "w": 88.640625,
+            "h": 44
+          }
+        ],
+        "heads": [
+          {
+            "text": "Question",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Answer",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Compare the exact models below, rather than treating every dryer from a brand as the same. Figures checked 2026-10-02.",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "15px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Manufacturer claim",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgb(241, 243, 244)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Manufacturer claim",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgb(241, 243, 244)",
+            "fs": "11.5px"
+          }
+        ],
+        "overflow": []
+      },
+      {
+        "width": 320,
+        "client": 305,
+        "scroll": 305,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 305,
+          "height": 69,
+          "top": 0,
+          "right": 305,
+          "bottom": 69,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 130.140625,
+            "h": 26
+          },
+          {
+            "name": "Menu",
+            "w": 55.84375,
+            "h": 44
+          },
+          {
+            "name": "Search",
+            "w": 38,
+            "h": 44
+          }
+        ],
+        "heads": [
+          {
+            "text": "Question",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Answer",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Compare the exact models below, rather than treating every dryer from a brand as the same. Figures checked 2026-10-02.",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "15px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Check price",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(150, 62, 71)",
+            "fs": "13px"
+          },
+          {
+            "text": "at Amazon.ca",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgba(0, 0, 0, 0)",
+            "fs": "12px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Manufacturer claim",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgb(241, 243, 244)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Manufacturer claim",
+            "c": "rgb(82, 100, 92)",
+            "b": "rgb(241, 243, 244)",
+            "fs": "11.5px"
+          }
+        ],
+        "overflow": []
+      }
+    ],
+    "logs": {
+      "logs": [
+        "%cstraggler%c \"price.\" alone on the last of 4 lines (15% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"2026-10-02.\" alone on the last of 4 lines (31% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"you.\" alone on the last of 6 lines (12% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"6.3×.\" alone on the last of 5 lines (15% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"decade.\" alone on the last of 13 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"aspirational.\" alone on the last of 9 lines (37% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"hair.\" alone on the last of 4 lines (13% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"C$400.\" alone on the last of 7 lines (21% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"overheating.\" alone on the last of 5 lines (38% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"junction.\" alone on the last of 11 lines (25% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"negative.\" alone on the last of 4 lines (29% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"unverified.\" alone on the last of 7 lines (31% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"close.\" alone on the last of 3 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"skip.\" alone on the last of 4 lines (14% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"motor:\" alone on the last of 3 lines (21% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"C$50.\" alone on the last of 8 lines (18% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"network.\" alone on the last of 11 lines (26% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"approach\" alone on the last of 3 lines (30% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+        "%cstraggler%c \"you\" alone on the last of 3 lines (12% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+        "%cstraggler%c \"warranty\" alone on the last of 3 lines (29% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+        "%cstraggler%c \"guide\" alone on the last of 4 lines (18% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"approach\" alone on the last of 5 lines (30% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+        "%cstraggler%c \"look.\" alone on the last of 3 lines (15% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"comparison\" alone on the last of 6 lines (37% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+        "%cstraggler%c \"purchase\" alone on the last of 6 lines (30% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+        "%cstraggler%c \"disappoint.\" alone on the last of 12 lines (32% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"price.\" alone on the last of 11 lines (16% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"Canadians.\" alone on the last of 3 lines (32% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cunbalanced-heading%c last of 2 lines is 31% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]"
+      ],
+      "overlay": false
+    }
+  },
+  {
+    "path": "/how-we-test/",
+    "views": [
+      {
+        "width": 1440,
+        "client": 1425,
+        "scroll": 1425,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1425,
+          "height": 77,
+          "top": 0,
+          "right": 1425,
+          "bottom": 77,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 181.671875,
+            "h": 31.34375
+          },
+          {
+            "name": "Best Hair Dryers",
+            "w": 101.09375,
+            "h": 44
+          },
+          {
+            "name": "Reviews",
+            "w": 50.0625,
+            "h": 44
+          },
+          {
+            "name": "Comparisons",
+            "w": 80.109375,
+            "h": 44
+          },
+          {
+            "name": "Hair Types",
+            "w": 65.265625,
+            "h": 44
+          },
+          {
+            "name": "Guides",
+            "w": 42.75,
+            "h": 44
+          },
+          {
+            "name": "How We Test",
+            "w": 78.53125,
+            "h": 44
+          },
+          {
+            "name": "Search",
+            "w": 87.921875,
+            "h": 44
+          }
+        ],
+        "heads": [
+          {
+            "text": "Model",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Price band",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Why it is in the first round",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          }
+        ],
+        "overflow": []
+      },
+      {
+        "width": 768,
+        "client": 753,
+        "scroll": 753,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 753,
+          "height": 71.046875,
+          "top": 0,
+          "right": 753,
+          "bottom": 71.046875,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 181.671875,
+            "h": 31.34375
+          },
+          {
+            "name": "Menu",
+            "w": 74.25,
+            "h": 46.046875
+          },
+          {
+            "name": "Search",
+            "w": 87.921875,
+            "h": 44
+          }
+        ],
+        "heads": [
+          {
+            "text": "Model",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Price band",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Why it is in the first round",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          }
+        ],
+        "overflow": []
+      },
+      {
+        "width": 390,
+        "client": 375,
+        "scroll": 375,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 69,
+          "top": 0,
+          "right": 375,
+          "bottom": 69,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 149.15625,
+            "h": 26.390625
+          },
+          {
+            "name": "Menu",
+            "w": 55.84375,
+            "h": 44
+          },
+          {
+            "name": "Search",
+            "w": 88.640625,
+            "h": 44
+          }
+        ],
+        "heads": [
+          {
+            "text": "Model",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Price band",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Why it is in the first round",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          }
+        ],
+        "overflow": []
+      },
+      {
+        "width": 320,
+        "client": 305,
+        "scroll": 305,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 305,
+          "height": 69,
+          "top": 0,
+          "right": 305,
+          "bottom": 69,
+          "left": 0
+        },
+        "controls": [
+          {
+            "name": "HAIR DRYER LAB",
+            "w": 130.140625,
+            "h": 26
+          },
+          {
+            "name": "Menu",
+            "w": 55.84375,
+            "h": 44
+          },
+          {
+            "name": "Search",
+            "w": 38,
+            "h": 44
+          }
+        ],
+        "heads": [
+          {
+            "text": "Model",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Price band",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          },
+          {
+            "text": "Why it is in the first round",
+            "c": "rgb(255, 255, 255)",
+            "b": "rgb(32, 59, 53)"
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          },
+          {
+            "text": "Review analysis",
+            "c": "rgb(32, 59, 53)",
+            "b": "rgb(237, 244, 239)",
+            "fs": "11.5px"
+          }
+        ],
+        "overflow": []
+      }
+    ],
+    "logs": {
+      "logs": [
+        "%cstraggler%c \"yet.\" alone on the last of 5 lines (11% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"limitations.\" alone on the last of 7 lines (31% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"model.\" alone on the last of 12 lines (20% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"publishing.\" alone on the last of 6 lines (34% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"results.\" alone on the last of 8 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"unit.\" alone on the last of 2 lines (14% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"unit.\" alone on the last of 2 lines (14% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"unit.\" alone on the last of 2 lines (14% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"estimate.\" alone on the last of 7 lines (28% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"unit.\" alone on the last of 2 lines (14% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"measurable.\" alone on the last of 15 lines (37% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"it.\" alone on the last of 13 lines (6% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"policy.\" alone on the last of 8 lines (20% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"so.\" alone on the last of 9 lines (8% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"test.\" alone on the last of 8 lines (15% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+        "%cstraggler%c \"conditions.\" alone on the last of 12 lines (32% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"rating.\" alone on the last of 9 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"rating.\" alone on the last of 12 lines (20% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"nowhere.\" alone on the last of 5 lines (30% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+        "%cstraggler%c \"appear.\" alone on the last of 10 lines (20% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]"
+      ],
+      "overlay": false
+    }
+  }
+]

@@ -1,0 +1,17 @@
+[p2 "请稍候…" | space "Hair Dryer Lab Phase1 baseline"(2): 2 managed, 0 untracked — p1 "Laifen vs Dyson Hair Dryer: Which Is Worth It in Canada?", p2* "请稍候…"]
+root
+  main
+    iframe "包含 Cloudflare 安全质询的小组件" [ref=18, url=https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/w6w72/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto]
+      root "Checking your Browser…"
+        container
+          svg_root
+          text "正在验证…"
+        container
+          anchor "Cloudflare，在新标签页中打开" [ref=19, loc=role:link[name="Cloudflare，在新标签页中打开"], url=https://www.cloudflare.com/products/turnstile/?utm_source=turnstile&utm_campaign=widget]
+            image "Cloudflare"
+          container
+            anchor "隐私，在新标签页中打开" [ref=20, loc=role:link[name="隐私，在新标签页中打开"], url=https://www.cloudflare.com/zh-cn/privacypolicy/]
+              text "隐私"
+            text "•"
+            anchor "帮助，在新标签页中打开" [ref=21, loc=role:link[name="帮助，在新标签页中打开"], url=https://challenges.cloudflare.com/cdn-cgi/challenge-platform/help]
+              text "帮助"

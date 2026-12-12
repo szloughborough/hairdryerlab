@@ -1,0 +1,86 @@
+[p2 "Allure — Beauty Tips, Trends & Product Reviews | Allure" | space "Hair Dryer Lab Phase1 baseline"(2): 2 managed, 0 untracked — p1 "Page not found | Hair Dryer Lab", p2* "Allure — Beauty Tips, Trends & Product Reviews | Allure"]
+root
+  container
+    container
+      container "Navigation Row"
+        container "Navigation Row"
+          container "Navigation Area"
+            anchor "Allure" [ref=50, loc=css:a[aria-label="Allure"], url=https://www.allure.com/]
+              image "Allure"
+                svg_root "Allure"
+          container "Navigation Area"
+            anchor "Opens in a new window" [ref=51, url=https://allurebeautybox.com/?utm_source=allure-online&utm_medium=cm-site&utm_campaign=abb-allure-global-nav-cta-join-now-DT-0-june-2026-v2]
+              text "JOIN NOW"
+            anchor [ref=52, loc=href:/newsletters?sourceCode=navbar, url=https://www.allure.com/newsletters?sourceCode=navbar]
+              text "NEWSLETTERS"
+            button [ref=53]
+              svg_root "Account"
+            button [ref=54]
+              text "MENU"
+              svg_root "Menu"
+      container "Navigation Row"
+        container "Navigation Row"
+          container "Navigation Area"
+            anchor [ref=55, url=https://www.allure.com/story/best-of-beauty-2026-winners]
+              text "BEST OF BEAUTY AWARDS 2026"
+            container [ref=56]
+              text "NEWS"
+            anchor [ref=57, loc=role:link[name="SKIN"], url=https://www.allure.com/skin-care]
+              text "SKIN"
+            anchor [ref=58, loc=role:link[name="MAKEUP"], url=https://www.allure.com/makeup-looks]
+              text "MAKEUP"
+            anchor [ref=59, loc=role:link[name="HAIR"], url=https://www.allure.com/hair-ideas]
+              text "HAIR"
+            anchor [ref=60, loc=role:link[name="NAILS"], url=https://www.allure.com/nails]
+              text "NAILS"
+            anchor [ref=61, loc=role:link[name="SHOPPING"], url=https://www.allure.com/shopping]
+              text "SHOPPING"
+            anchor [ref=62, loc=role:link[name="WELLNESS"], url=https://www.allure.com/wellness]
+              text "WELLNESS"
+            anchor [ref=63, loc=role:link[name="BEAUTY BOX"], url=https://allurebeautybox.com/]
+              text "BEAUTY BOX"
+      container "Navigation Row"
+        container "Navigation Row"
+          container "Navigation Area"
+            text "SHOP ALLURE"
+            container
+              anchor [ref=64, loc=href:/mini-mania-best-beauty-minis, url=https://www.allure.com/mini-mania-best-beauty-minis]
+                text "MINI MANIA"
+              anchor [ref=65, loc=href:/gallery/best-beauty-advent-calendars, url=https://www.allure.com/gallery/best-beauty-advent-calendars]
+                text "ADVENT CALENDARS"
+              anchor [ref=66, loc=role:link[name="BEAUTY GIFTS"], url=https://www.allure.com/holiday-gift-guides]
+                text "BEAUTY GIFTS"
+              anchor [ref=67, loc=href:/gallery/best-hair-dryer-brushes, url=https://www.allure.com/gallery/best-hair-dryer-brushes]
+                text "BEST BLOWOUT EVER"
+      container "Navigation Row"
+        container "Navigation Row"
+          container "Navigation Area"
+            iframe "Advertisement" [ref=68, url=about:blank]
+              root
+                container
+                  iframe "ad" [ref=69, url=about:srcdoc]
+                    root
+                  container
+                    svg_root
+                    button [ref=70]
+                      svg_root
+    container [ref=71]
+      container
+        button [ref=72]
+          container [ref=73]
+            image
+        button [ref=74]
+          container [ref=75]
+            image
+          container
+            text "NAILS"
+            anchor [ref=76, loc=href:/story/nail-color-trends-2027, url=https://www.allure.com/story/nail-color-trends-2027]
+              heading
+                text "The Top Nail Color Trends of 2027 Are Brighter Than Ever"
+            container
+              text "BY"
+              text "LOREN SAVINI"
+        button [ref=77]
+          container [ref=78]
+            image
+[more content below the viewport: scrollY=0, viewport 1000 / page 10866 px; scroll or use snapshot({ scope: "full_page" })]

@@ -1,0 +1,1 @@
+const task=await taskSpace(9);const page=task.page('p1');await page.cdp('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});await page.evaluate(()=>{document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,900);});await page.screenshot({path:'H:/codex/hairdryingnote/screenshots/after/a/matrix-final-mobile-detail.png'});

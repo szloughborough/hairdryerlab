@@ -1,0 +1,4 @@
+const task=await taskSpace(2),page=await task.newPage();const fs=await import('node:fs/promises');const out=[];
+for(const [id,url] of [['rtings','https://www.rtings.com/'],['byrdie','https://www.byrdie.com/'],['ikea','https://www.ikea.com/ca/en/']]){
+ try {await page.goto(url,{timeout:45000});await page.cdp('Emulation.setDeviceMetricsOverride',{width:1440,height:1000,deviceScaleFactor:1,mobile:false});const snap=await page.snapshot();await fs.writeFile(`H:/codex/hairdryingnote/screenshots/evidence/ref-${id}.txt`,snap);await page.screenshot({path:`H:/codex/hairdryingnote/screenshots/evidence/ref-${id}.png`});out.push({id,url,title:await page.title(),snapshot:snap.slice(0,4500)});console.log(id,out.at(-1));}catch(e){out.push({id,url,error:String(e)});console.log(id,String(e));}
+}await fs.writeFile('H:/codex/hairdryingnote/screenshots/evidence/references.json',JSON.stringify(out,null,2));

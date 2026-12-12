@@ -1,0 +1,116 @@
+[
+  {
+    "antipattern": "border-accent-on-rounded",
+    "name": "Border accent on rounded element",
+    "description": "Thick accent border on a rounded card — the border clashes with the rounded corners. Remove the border or the border-radius.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "H:\\codex\\hairdryingnote\\site\\src\\pages\\index.astro",
+    "line": 605,
+    "snippet": "border-top: 3px solid"
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "H:\\codex\\hairdryingnote\\site\\src\\styles\\fonts.css",
+    "line": 42,
+    "snippet": "font-family: 'Inter",
+    "importedBy": [
+      "Base.astro"
+    ]
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "H:\\codex\\hairdryingnote\\site\\src\\styles\\fonts.css",
+    "line": 53,
+    "snippet": "font-family: 'Inter",
+    "importedBy": [
+      "Base.astro"
+    ]
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "A bar down one side of a rounded box. Use a full border, a background tint, or a leading icon or label instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "H:\\codex\\hairdryingnote\\site\\src\\styles\\global.css",
+    "line": 180,
+    "snippet": "border-left: 3px solid var(--hdl-navy)",
+    "importedBy": [
+      "Base.astro"
+    ]
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "A bar down one side of a rounded box. Use a full border, a background tint, or a leading icon or label instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "H:\\codex\\hairdryingnote\\site\\src\\styles\\global.css",
+    "line": 513,
+    "snippet": "border-left: 3px solid var(--hdl-navy)",
+    "importedBy": [
+      "Base.astro"
+    ]
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "H:\\codex\\hairdryingnote\\site\\src\\styles\\global.css",
+    "line": 43,
+    "snippet": "font-family: 'Inter",
+    "importedBy": [
+      "Base.astro"
+    ]
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "H:\\codex\\hairdryingnote\\site\\src\\styles\\global.css",
+    "line": 290,
+    "snippet": "font-family: 'Inter",
+    "importedBy": [
+      "Base.astro"
+    ]
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "H:\\codex\\hairdryingnote\\site\\src\\styles\\global.css",
+    "line": 325,
+    "snippet": "font-family: 'Inter",
+    "importedBy": [
+      "Base.astro"
+    ]
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "H:\\codex\\hairdryingnote\\site\\src\\styles\\global.css",
+    "line": 404,
+    "snippet": "font-family: 'Inter",
+    "importedBy": [
+      "Base.astro"
+    ]
+  }
+]

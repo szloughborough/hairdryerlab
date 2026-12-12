@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T08:00:46.647045+00:00",
+  "title": "Design System: Hair Dryer Lab",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "ink",
+        "canonical": "#203B35",
+        "tonalRamp": [
+          "#1F2E2A",
+          "#2D534A",
+          "#3F7468",
+          "#519586",
+          "#74B4A6",
+          "#A2CDC3",
+          "#CDE4DF",
+          "#F0F5F4"
+        ]
+      },
+      "ink-strong": {
+        "role": "neutral",
+        "displayName": "ink-strong",
+        "canonical": "#152C26",
+        "tonalRamp": [
+          "#1D2F2A",
+          "#29564B",
+          "#3A7968",
+          "#4A9B86",
+          "#6EBAA6",
+          "#9ED1C4",
+          "#CBE6DF",
+          "#EFF5F4"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "paper",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#737373",
+          "#949494",
+          "#B8B8B8",
+          "#D9D9D9",
+          "#F2F2F2"
+        ]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "wash",
+        "canonical": "#EDF4EF",
+        "tonalRamp": [
+          "#202C24",
+          "#304F39",
+          "#446F50",
+          "#578E67",
+          "#7AAE89",
+          "#A6C9B0",
+          "#D0E2D5",
+          "#F0F4F1"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "text",
+        "canonical": "#222B28",
+        "tonalRamp": [
+          "#232927",
+          "#384742",
+          "#4F645D",
+          "#658077",
+          "#87A098",
+          "#AFC0BA",
+          "#D4DDDA",
+          "#F1F3F3"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "muted",
+        "canonical": "#52645C",
+        "tonalRamp": [
+          "#242927",
+          "#394640",
+          "#50625A",
+          "#677E74",
+          "#899E95",
+          "#B1BFB8",
+          "#D5DDD9",
+          "#F1F3F2"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "line",
+        "canonical": "#CEDAD3",
+        "tonalRamp": [
+          "#232A26",
+          "#37493E",
+          "#4D6657",
+          "#638370",
+          "#85A391",
+          "#AEC2B6",
+          "#D3DED8",
+          "#F1F3F2"
+        ]
+      },
+      "action": {
+        "role": "primary",
+        "displayName": "action",
+        "canonical": "#963E47",
+        "tonalRamp": [
+          "#311C1E",
+          "#5A252B",
+          "#7E343C",
+          "#A2434D",
+          "#C06771",
+          "#D59AA0",
+          "#E9C9CC",
+          "#F6EFF0"
+        ]
+      },
+      "action-hover": {
+        "role": "neutral",
+        "displayName": "action-hover",
+        "canonical": "#7C303A",
+        "tonalRamp": [
+          "#311B1E",
+          "#5C242B",
+          "#81323C",
+          "#A5404D",
+          "#C36571",
+          "#D798A0",
+          "#EAC8CC",
+          "#F6EFF0"
+        ]
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "focus",
+        "canonical": "#8C3545",
+        "tonalRamp": [
+          "#311B1F",
+          "#5C232E",
+          "#813140",
+          "#A63F52",
+          "#C46475",
+          "#D897A3",
+          "#EAC8CE",
+          "#F6EFF0"
+        ]
+      },
+      "positive": {
+        "role": "neutral",
+        "displayName": "positive",
+        "canonical": "#286449",
+        "tonalRamp": [
+          "#1C3127",
+          "#245B42",
+          "#33805D",
+          "#42A478",
+          "#66C298",
+          "#99D6BB",
+          "#C8E9DA",
+          "#EFF6F3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "display",
+        "purpose": "Page headings; context overrides documented in DESIGN.md."
+      },
+      "body": {
+        "displayName": "body",
+        "purpose": "Editorial reading."
+      },
+      "label": {
+        "displayName": "label",
+        "purpose": "Navigation and form labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-soft",
+        "value": "0 1px 2px rgba(24, 49, 83, 0.04)",
+        "purpose": "Retained global token; core workbench relies on borders."
+      }
+    ],
+    "motion": [
+      {
+        "name": "cta-background",
+        "value": "background .15s ease",
+        "purpose": "CTA hover; disabled for reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "370px"
+      },
+      {
+        "name": "mobile",
+        "value": "760px"
+      },
+      {
+        "name": "home-tablet",
+        "value": "1100px"
+      },
+      {
+        "name": "navigation",
+        "value": "1190px"
+      },
+      {
+        "name": "wide",
+        "value": "1700px"
+      }
+    ],
+    "focus": {
+      "declaredWorkbench": "3px solid #8C3545; outline-offset:4px",
+      "actualLinksButtonsSummary": "2px solid #963E47; outline-offset:2px (global.css selector specificity)",
+      "actualInputsSelects": "3px solid #8C3545; outline-offset:4px"
+    },
+    "tonalRampStatus": "Synthesized documentation ramps only; canonical values and production CSS remain authoritative.",
+    "sources": [
+      "site/src/styles/global.css",
+      "site/src/styles/workbench.css",
+      "site/src/styles/fonts.css",
+      "site/src/components/Header.astro",
+      "site/src/layouts/Article.astro"
+    ],
+    "snippetScope": "Static shadow DOM documentation previews only; no runtime product data or filtering implied."
+  },
+  "components": [
+    {
+      "name": "Commercial CTA",
+      "kind": "button",
+      "description": "Commercial CTA — actual workbench labels and styling, static documentation preview.",
+      "html": "<div class=\"ds-root\"><a class=\"ds-primary\" href=\"#where-to-buy\">Check price</a></div>",
+      "css": ".ds-root{font-family:'Public Sans',sans-serif;color:#203B35;line-height:1.65;}.ds-root a:focus-visible,.ds-root button:focus-visible,.ds-root summary:focus-visible{outline:2px solid #963E47;outline-offset:2px;border-radius:2px}.ds-root input:focus-visible{outline:3px solid #8C3545;outline-offset:4px}.ds-root a:hover{color:#7C303A}.ds-root a:active{color:#963E47}.ds-primary{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:46px;padding:10px 20px;border:1px solid #963E47;border-radius:4px;background:#963E47;color:#fff;font-size:15px;font-weight:700;text-decoration:none;transition:background .15s ease}.ds-primary:hover{background:#7C303A;color:#fff}.ds-primary:active{transform:translateY(1px)}@media(prefers-reduced-motion:reduce){.ds-primary{transition:none;transform:none}}",
+      "refersTo": "button-primary"
+    },
+    {
+      "name": "Secondary CTA",
+      "kind": "button",
+      "description": "Secondary CTA — actual workbench labels and styling, static documentation preview.",
+      "html": "<div class=\"ds-root\"><a class=\"ds-secondary\" href=\"#where-to-buy\">See how we test</a></div>",
+      "css": ".ds-root{font-family:'Public Sans',sans-serif;color:#203B35;line-height:1.65;}.ds-root a:focus-visible,.ds-root button:focus-visible,.ds-root summary:focus-visible{outline:2px solid #963E47;outline-offset:2px;border-radius:2px}.ds-root input:focus-visible{outline:3px solid #8C3545;outline-offset:4px}.ds-root a:hover{color:#7C303A}.ds-root a:active{color:#963E47}.ds-secondary{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:46px;padding:10px 20px;border:1px solid #203B35;border-radius:4px;background:transparent;color:#203B35;font-size:15px;font-weight:700;text-decoration:none;transition:background .15s ease}.ds-secondary:hover{background:#203B35;color:#fff}.ds-secondary:active{transform:translateY(1px)}@media(prefers-reduced-motion:reduce){.ds-secondary{transition:none;transform:none}}",
+      "refersTo": "button-secondary"
+    },
+    {
+      "name": "Search field",
+      "kind": "input",
+      "description": "Search field — actual workbench labels and styling, static documentation preview.",
+      "html": "<div class=\"ds-root\"><label class=\"ds-label\" for=\"ds-query\">Find a model, comparison or question</label><input class=\"ds-search\" id=\"ds-query\" type=\"search\" placeholder=\"Try Laifen, curly hair or travel\" /></div>",
+      "css": ".ds-root{font-family:'Public Sans',sans-serif;color:#203B35;line-height:1.65;}.ds-root a:focus-visible,.ds-root button:focus-visible,.ds-root summary:focus-visible{outline:2px solid #963E47;outline-offset:2px;border-radius:2px}.ds-root input:focus-visible{outline:3px solid #8C3545;outline-offset:4px}.ds-root a:hover{color:#7C303A}.ds-root a:active{color:#963E47}.ds-label{display:block;font-weight:700;margin-bottom:12px}.ds-search{box-sizing:border-box;width:100%;min-height:46px;padding:10px 14px;border:1px solid #83998D;border-radius:4px;background:#fff;color:#152C26;font:inherit;caret-color:#963E47}.ds-search:hover{border-color:#203B35}.ds-search:active{border-color:#963E47}"
+    },
+    {
+      "name": "Primary navigation",
+      "kind": "nav",
+      "description": "Primary navigation — actual workbench labels and styling, static documentation preview.",
+      "html": "<div class=\"ds-root\"><nav aria-label=\"Primary\"><ul class=\"ds-nav\"><li><a aria-current=\"page\" href=\"/reviews/\">Reviews</a></li><li><a href=\"/comparisons/\">Comparisons</a></li><li><a href=\"/how-we-test/\">How We Test</a></li></ul></nav></div>",
+      "css": ".ds-root{font-family:'Public Sans',sans-serif;color:#203B35;line-height:1.65;}.ds-root a:focus-visible,.ds-root button:focus-visible,.ds-root summary:focus-visible{outline:2px solid #963E47;outline-offset:2px;border-radius:2px}.ds-root input:focus-visible{outline:3px solid #8C3545;outline-offset:4px}.ds-root a:hover{color:#7C303A}.ds-root a:active{color:#963E47}.ds-nav{display:flex;flex-wrap:wrap;gap:20px;list-style:none;padding:0;margin:0}.ds-nav a{display:flex;align-items:center;min-height:44px;color:#203B35;font-size:13px;font-weight:600;text-decoration:none}.ds-nav a:hover,.ds-nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}"
+    },
+    {
+      "name": "Evidence badge",
+      "kind": "chip",
+      "description": "Evidence badge — actual workbench labels and styling, static documentation preview.",
+      "html": "<div class=\"ds-root\"><span class=\"ds-badge\">FIGURES CHECKED 2026-10-02</span></div>",
+      "css": ".ds-root{font-family:'Public Sans',sans-serif;color:#203B35;line-height:1.65;}.ds-root a:focus-visible,.ds-root button:focus-visible,.ds-root summary:focus-visible{outline:2px solid #963E47;outline-offset:2px;border-radius:2px}.ds-root input:focus-visible{outline:3px solid #8C3545;outline-offset:4px}.ds-root a:hover{color:#7C303A}.ds-root a:active{color:#963E47}.ds-badge{display:inline-block;font-size:12px;padding:3px 8px;background:#EDF4EF;color:#203B35;border-radius:2px;letter-spacing:0}",
+      "refersTo": "badge"
+    },
+    {
+      "name": "Affiliate disclosure",
+      "kind": "custom",
+      "description": "Affiliate disclosure — actual workbench labels and styling, static documentation preview.",
+      "html": "<div class=\"ds-root\"><aside class=\"ds-disclosure\"><strong>Affiliate disclosure:</strong> Hair Dryer Lab may earn a commission when you buy through links. This doesn’t affect how we test or review products. <a href=\"/affiliate-disclosure/\">Read the full disclosure</a>.</aside></div>",
+      "css": ".ds-root{font-family:'Public Sans',sans-serif;color:#203B35;line-height:1.65;}.ds-root a:focus-visible,.ds-root button:focus-visible,.ds-root summary:focus-visible{outline:2px solid #963E47;outline-offset:2px;border-radius:2px}.ds-root input:focus-visible{outline:3px solid #8C3545;outline-offset:4px}.ds-root a:hover{color:#7C303A}.ds-root a:active{color:#963E47}.ds-disclosure{border-radius:4px;font-size:13px;background:#EDF4EF;padding:12px 16px}.ds-disclosure a{color:#203B35;text-underline-offset:4px}"
+    },
+    {
+      "name": "Decision summary",
+      "kind": "custom",
+      "description": "Decision summary — actual workbench labels and styling, static documentation preview.",
+      "html": "<div class=\"ds-root\"><section class=\"ds-summary\" aria-label=\"Who this recommendation fits\"><div><h2>A good fit if</h2><p>Buyers who want high-speed drying at about C$100–145 from a brand-operated Canadian listing.</p></div><div><h2>Look elsewhere if</h2><p>You want proven long-term reliability, or you travel and need dual voltage.</p></div></section></div>",
+      "css": ".ds-root{font-family:'Public Sans',sans-serif;color:#203B35;line-height:1.65;}.ds-root a:focus-visible,.ds-root button:focus-visible,.ds-root summary:focus-visible{outline:2px solid #963E47;outline-offset:2px;border-radius:2px}.ds-root input:focus-visible{outline:3px solid #8C3545;outline-offset:4px}.ds-root a:hover{color:#7C303A}.ds-root a:active{color:#963E47}.ds-summary{background:#EDF4EF;padding:24px;border-top:2px solid #203B35}.ds-summary h2{font-size:17px;margin:0 0 8px}.ds-summary p{font-size:16px;margin:0}.ds-summary>div+div{border-top:1px solid #B9CCBF;padding-top:20px;margin-top:20px}",
+      "refersTo": "decision-summary"
+    },
+    {
+      "name": "Chapter navigation",
+      "kind": "nav",
+      "description": "Chapter navigation — actual workbench labels and styling, static documentation preview.",
+      "html": "<div class=\"ds-root\"><details class=\"ds-chapter\"><summary>On this page</summary><ol><li><a href=\"#where-to-buy\">Where to buy</a></li><li><a href=\"/how-we-test/\">Evidence &amp; methods</a></li></ol></details></div>",
+      "css": ".ds-root{font-family:'Public Sans',sans-serif;color:#203B35;line-height:1.65;}.ds-root a:focus-visible,.ds-root button:focus-visible,.ds-root summary:focus-visible{outline:2px solid #963E47;outline-offset:2px;border-radius:2px}.ds-root input:focus-visible{outline:3px solid #8C3545;outline-offset:4px}.ds-root a:hover{color:#7C303A}.ds-root a:active{color:#963E47}.ds-chapter{border-block:1px solid #CEDAD3;background:#fff}.ds-chapter summary{cursor:pointer;padding:16px 4px;font-weight:600;min-height:52px;box-sizing:border-box}.ds-chapter summary:hover{color:#7C303A}.ds-chapter summary:active{color:#963E47}.ds-chapter ol{font-size:14px;padding:8px 24px 20px;margin:0}.ds-chapter a{color:#203B35}"
+    }
+  ],
+  "narrative": {
+    "northStar": "加拿大选购工作台",
+    "overview": "已批准的「加拿大选购工作台」结合任务目录：用清楚的行列关系帮助读者理解适配、排除条件和证据范围，再进入精确型号的商家链接。Public Sans、石墨绿、白纸和浅薄荷形成研究阅读表面；深莓红承担商业行动。\n\n这是2026-12-12 Phase 2组件实现的现行记录，取代Phase 1待选提案。Phase 1原文件保留于 `screenshots/evidence/DESIGN-phase1.md`；方向合同见 `.impeccable/surfaces/decision-workbench.md`。首页为选购入口，商业文章为阅读与决策，指南和信任页为阅读。",
+    "keyCharacteristics": [
+      "Public Sans统一标题、正文和数字。",
+      "用分隔线、低圆角和对齐行组织候选。",
+      "适配与限制、研究状态、商业动作各自清楚可辨。"
+    ],
+    "rules": [],
+    "dos": [
+      "Do 使用 Public Sans 自托管字体和 17px 正文，正文行高 1.65。",
+      "Do 用 #203B35 标题、#EDF4EF 信息底色、#963E47 商业按钮，并保留可见键盘焦点。",
+      "Do 把精确型号、约价口径、限制和证据状态放在购买动作附近。",
+      "Do 保留语义标题、真实表头、原生表单与 details/summary；无脚本仍可阅读全部内容。"
+    ],
+    "donts": [
+      "Don't 将Phase 1的Manrope/Inter和珊瑚色当作现行规范。",
+      "Don't 虚构实测、专家、总分、实时价格或可用功能。",
+      "Don't 将历史Amazon.ca评分或评论失效时间写成本站测试分数或产品寿命。",
+      "Don't 为缩短页面删除正文、证据范围、准确商家目的地或联盟披露。"
+    ]
+  }
+}

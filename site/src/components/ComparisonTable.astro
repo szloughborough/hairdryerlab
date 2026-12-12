@@ -26,12 +26,12 @@ interface Props {
 const { columns, rows, caption, note } = Astro.props;
 ---
 
-<div class="table-scroll">
+<div class="table-scroll" tabindex="0" role="region" aria-label={caption ?? "Comparison table; scroll horizontally for more columns"}>
   <table class="cmp-table">
     {caption && <caption class="cmp-table__caption">{caption}</caption>}
     <thead>
       <tr>
-        <th scope="col"><span class="muted">Compare</span></th>
+        <th scope="col">Compare</th>
         {columns.map((c) => <th scope="col">{c}</th>)}
       </tr>
     </thead>

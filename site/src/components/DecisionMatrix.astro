@@ -1,0 +1,9 @@
+---
+interface Props { columns:string[]; rows:{label:string;values:string[]}[]; }
+const {columns,rows}=Astro.props;
+---
+<section class="decision-matrix" aria-labelledby="decision-matrix-title">
+  <h2 id="decision-matrix-title">The differences that change the decision</h2>
+  <p>From the comparison below. Feature descriptions are manufacturer claims; prices are historical research figures.</p>
+  <dl>{rows.map(row=><div class="decision-dimension"><dt>{row.label}</dt><div style={`--model-count:${columns.length}`}>{row.values.map((value,index)=><dd><span>{columns[index]}</span><strong>{value}</strong></dd>)}</div></div>)}</dl>
+</section>

@@ -1,0 +1,34 @@
+{
+  "output": [
+    {
+      "w": 1440,
+      "scroll": 1425,
+      "header": 77,
+      "font": "\"Public Sans\", sans-serif"
+    },
+    {
+      "w": 768,
+      "scroll": 753,
+      "header": 71.046875,
+      "font": "\"Public Sans\", sans-serif"
+    },
+    {
+      "w": 390,
+      "scroll": 375,
+      "header": 69,
+      "font": "\"Public Sans\", sans-serif"
+    }
+  ],
+  "opened": "true",
+  "closed": "false",
+  "results": {
+    "status": "4 pages found. Showing 4.",
+    "links": [
+      "/reviews/laifen/",
+      "/comparisons/laifen-vs-dyson/",
+      "/comparisons/",
+      "/reviews/"
+    ]
+  },
+  "empty": "No matching pages. Try a brand name, “travel” or “fine hair”."
+}

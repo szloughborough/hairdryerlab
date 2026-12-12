@@ -1,0 +1,12 @@
+---
+interface Props { items: {href:string;title:string;description:string}[]; }
+const {items}=Astro.props;
+---
+<section class="topic-directory" aria-label="Published pages" data-topic-directory>
+  <div class="directory-search" hidden><label for="directory-query">Find a published page</label><input type="search" id="directory-query" placeholder="Search this collection" /><p role="status" data-directory-count>{items.length} pages</p></div>
+  <ul>{items.map(item=><li data-directory-item><a href={item.href}><h2>{item.title}</h2><span aria-hidden="true">→</span></a><p>{item.description}</p></li>)}</ul>
+  <p data-directory-empty hidden>No matching pages. Try a broader term or clear the search.</p>
+</section>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-topic-directory]').forEach(root=>{root.querySelector<HTMLElement>('.directory-search')!.hidden=false;const input=root.querySelector<HTMLInputElement>('input')!,items=[...root.querySelectorAll<HTMLElement>('[data-directory-item]')];input.addEventListener('input',()=>{const terms=input.value.trim().toLowerCase().split(/\s+/);let count=0;items.forEach(item=>{const match=terms.every(t=>item.textContent!.toLowerCase().includes(t));item.hidden=!match;if(match)count++;});root.querySelector('[data-directory-count]')!.textContent=`${count} ${count===1?'page':'pages'}`;root.querySelector<HTMLElement>('[data-directory-empty]')!.hidden=count!==0;});});
+</script>

@@ -68,7 +68,7 @@ export async function GET() {
   L.push('# Hair Dryer Lab');
   L.push('');
   L.push('> Independent hair dryer research for Canadian buyers. Our guides are built from a coded');
-  L.push(`> analysis of ${DATASET.reviews} verified Amazon.ca reviews across ${DATASET.models} models`);
+  L.push(`> analysis of ${DATASET.reviews} Amazon.ca reviews (93.1% verified purchases) across ${DATASET.models} ASINs, including product variants`);
   L.push(`> (${DATASET.span}, ${DATASET.verified} verified purchases) plus current Amazon.ca listing data.`);
   L.push('> We label the source of every significant claim: Review analysis / Amazon.ca data /');
   L.push('> Buyer feedback / Manufacturer claim / Measured. We have not yet completed bench testing,');

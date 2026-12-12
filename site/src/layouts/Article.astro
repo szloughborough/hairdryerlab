@@ -6,15 +6,16 @@
  * §61 编辑元数据（作者 / 测试日期 / 更新日期 / 样品来源）
  */
 import Base from './Base.astro';
+import DecisionMatrix from '../components/DecisionMatrix.astro';
+import DecisionSummary from '../components/DecisionSummary.astro';
+import ProductRoster from '../components/ProductRoster.astro';
+import TopicDirectory from '../components/TopicDirectory.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Toc from '../components/Toc.astro';
 import JsonLd from '../components/JsonLd.astro';
 import AffiliateDisclosure from '../components/AffiliateDisclosure.astro';
-import ProductPicks from '../components/ProductPicks.astro';
 import ProductPick from '../components/ProductPick.astro';
-import ProductHero from '../components/ProductHero.astro';
 import LabTestCard from '../components/LabTestCard.astro';
-import BestForSkipIf from '../components/BestForSkipIf.astro';
 import CategoryRatings from '../components/CategoryRatings.astro';
 import MethodologyBox from '../components/MethodologyBox.astro';
 import RelatedContent from '../components/RelatedContent.astro';
@@ -31,8 +32,10 @@ interface Props {
   canonical: string;
   /** §55(18) related 的 URL 已由页面层解析成标题 */
   relatedResolved?: { href: string; label: string; kind?: string }[];
+  quickComparison?:{columns:string[];rows:{label:string;values:string[]}[]};
+  directoryItems?: {href:string; title:string; description:string}[];
 }
-const { entry, headings, route, canonical, relatedResolved = [] } = Astro.props;
+const { entry, headings, route, canonical, relatedResolved = [], directoryItems = [], quickComparison } = Astro.props;
 const d = entry.data;
 const collection = entry.collection as string;
 
@@ -45,9 +48,11 @@ const crumbs = [
 
 // §42(4) 商业页判定。`for`（发质页）也纳入 —— 它们同样含联盟外链并推荐产品，
 // §37 要求披露出现在页首或正文前，页脚披露属弱合规。
-const isCommercial = ['best', 'review', 'compare', 'ca', 'for'].includes(collection);
+const isCommercial = ['best', 'review', 'compare', 'ca', 'for'].includes(collection) && !directoryItems.length;
+const comparison = collection === 'compare';
+const products = d.products ?? [];
+const ContentFrame = directoryItems.length ? 'details' : 'div';
 // §18 对比类内容使用 1080px，其余编辑内容 780px
-const widthClass = collection === 'compare' ? 'wrap-compare' : 'wrap-article';
 
 /**
  * §29 Lab Test Card 的缺省行 —— 我们尚未完成任何台架实测，
@@ -102,10 +107,12 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
     />
   </Fragment>
 
-  <div class={widthClass}>
+  <div class:list={['article-shell', {reading: !isCommercial && !directoryItems.length}]} data-page-kind={directoryItems.length?'directory':collection}>
     <Breadcrumbs items={crumbs} />
 
-    <main>
+    <main id="main-content" tabindex="-1">
+      <div class:list={["article-opening", {"has-decision":isCommercial && (d.bestFor || d.skipIf)}]}><div>
+      <header class="article-heading">
       {/* §42(2) H1 */}
       <h1>{d.h1}</h1>
 
@@ -124,6 +131,8 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
         {d.updated && <> <TestedBadge kind="updated" text={`Updated ${d.updated}`} /></>}
       </p>
 
+      </header>
+
       {/* §42(4) 联盟披露（§37 标准文案） */}
       {isCommercial && <AffiliateDisclosure />}
 
@@ -134,44 +143,26 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
         —— 自相矛盾，且把研究方法错标为商品来源。署名现由页尾 AuthorBox 承担。
       */}
       {d.source && <p class="meta-line meta-line--method">{d.source}</p>}
+      </div>{isCommercial && <DecisionSummary bestFor={d.bestFor} skipIf={d.skipIf} comparison={comparison} />}</div>
 
-      {/* §42(5) Product Hero —— 首选产品块（§41：首屏内要看到产品名与价格 CTA） */}
-      {isCommercial && d.products?.length ? (
-        <ProductHero
-          name={d.products[0].name}
-          asin={d.products[0].asin}
-          priceCAD={d.products[0].priceCAD}
-          rating={d.products[0].rating}
-          ratingCount={d.products[0].ratingCount}
-          bestFor={d.bestFor}
-          eyebrow={d.products[0].bestFor ?? 'Our pick'}
-          affiliateUrl={d.products[0].affiliateUrl}
-        />
-      ) : null}
+      {directoryItems.length > 0 && <TopicDirectory items={directoryItems} />}
+      {isCommercial && <>
+        {comparison && Boolean(quickComparison?.rows.length) && <DecisionMatrix columns={quickComparison.columns} rows={quickComparison.rows} />}
 
-      {/* §42(6) Best for / Skip if —— 替代「Overall Winner」（§32） */}
-      {d.bestFor && d.skipIf ? <BestForSkipIf bestFor={d.bestFor} skipIf={d.skipIf} /> : null}
+        {products.length > 0 && <ProductRoster products={products} comparison={comparison} />}
+      </>}
 
-      {/* §29 Lab Test Card —— 品牌标志性 UI 元素。无实测数据时诚实标注未测 */}
-      {isCommercial ? (
-        <LabTestCard
-          product={d.labTest?.product ?? d.h1}
-          metrics={d.labTest?.metrics ?? DEFAULT_LAB_METRICS}
-          tested={d.labTest?.tested}
-        />
-      ) : null}
-
-      {/* §31 分类结论 —— 替代数字总分，有实测值时同时给出数值 */}
-      {d.ratings?.length ? <CategoryRatings items={d.ratings} /> : null}
-
-      {/* §26 产品图卡：让用户在首屏内看到产品与关键数值（§41） */}
-      {isCommercial && d.products?.length ? <ProductPicks products={d.products} /> : null}
-
+      <ContentFrame class={directoryItems.length ? "directory-background" : "reading-content"}>
+      {directoryItems.length > 0 && <summary>Editorial standards, FAQs and the complete reference directory</summary>}
       <Toc headings={headings} />
 
-      <article>
+      {(entry.body?.includes('5.5') || d.verdict?.includes('5.5')) && <p class="sample-scope"><strong>Reading the failure statistics:</strong> the 5.5-month median is from 552 reviews that named a failure month, not from all 8,261 reviews and not an estimate of a typical dryer’s lifespan. <a href="/how-we-test/">See the sample limitations</a>.</p>}
+      <article class="article-body">
         <slot />
       </article>
+      </ContentFrame>
+
+      {isCommercial && <details class="article-details"><summary>Research ratings and planned bench measurements</summary>{d.ratings?.length && <CategoryRatings items={d.ratings} />}<LabTestCard product={d.labTest?.product ?? d.h1} metrics={d.labTest?.metrics ?? DEFAULT_LAB_METRICS} tested={d.labTest?.tested} /></details>}
 
       {/*
         §31 / §42 商业 CALL TO ACTION 与编辑结论分离。
@@ -189,6 +180,7 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
             commission if you buy through these links; see our
             <a href="/affiliate-disclosure/">affiliate disclosure</a>.
           </p>
+          <aside class="buying-check"><h3>Before you leave for the retailer</h3><p>Confirm the exact model and included attachments, voltage range, seller, return terms and warranty. Historical prices and ratings may have changed.</p></aside>
           {d.products.map((p: any) => (
             <ProductPick
               asin={p.asin}

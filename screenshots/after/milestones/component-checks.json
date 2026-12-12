@@ -1,0 +1,671 @@
+{
+  "out": [
+    {
+      "name": "ranking",
+      "width": 1440,
+      "title": "Best Hair Dryers in Canada (2026): 6 Picks Ranked by Durability",
+      "h1": 1,
+      "client": 1425,
+      "scroll": 1425,
+      "rows": 6,
+      "directory": 0,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": [
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0CFQ3R4CQ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0CFQ3R4CQ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0CFQ3R4CQ?tag=baldselect06b-20"
+      ]
+    },
+    {
+      "name": "ranking",
+      "width": 768,
+      "title": "Best Hair Dryers in Canada (2026): 6 Picks Ranked by Durability",
+      "h1": 1,
+      "client": 753,
+      "scroll": 753,
+      "rows": 6,
+      "directory": 0,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": [
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0CFQ3R4CQ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0CFQ3R4CQ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0CFQ3R4CQ?tag=baldselect06b-20"
+      ]
+    },
+    {
+      "name": "ranking",
+      "width": 390,
+      "title": "Best Hair Dryers in Canada (2026): 6 Picks Ranked by Durability",
+      "h1": 1,
+      "client": 375,
+      "scroll": 375,
+      "rows": 6,
+      "directory": 0,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": [
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0CFQ3R4CQ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0CFQ3R4CQ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0CFQ3R4CQ?tag=baldselect06b-20"
+      ]
+    },
+    {
+      "name": "review",
+      "width": 1440,
+      "title": "Laifen Hair Dryer Review (2026): All 6 Canadian Models Compared",
+      "h1": 1,
+      "client": 1425,
+      "scroll": 1425,
+      "rows": 6,
+      "directory": 0,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": [
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0D141Q8ZF?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=41edZ4YamePIQVnpf6s0wqJ_avpVoiZvVBCgy5DNjxvtvAKRLIEbsvJNy8TaMNGSEsnGjET0JWQ_aStWhn9UdLT8ZchOel&aa_creativeid=8e84IxnendUS_bG21SyGcNKXWKXGoTZIAOoRtJLGkjnPjogs_c",
+        "https://www.amazon.ca/dp/B0D13MYLJC?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=19b8tyTQ2KUq67nnojFh0_aaqssjFC3it6E1Raik1UQGf2_a6ZFiuEbWziT5mtRmSjdqwHHqfmVbmiFXSZ2un4FnwN3tfa&aa_creativeid=b3b03PB9zeUg4Ps01cN1u3H1nC8kbGbxC7HHqn3eZwjEq_a0_c",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0D141Q8ZF?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=41edZ4YamePIQVnpf6s0wqJ_avpVoiZvVBCgy5DNjxvtvAKRLIEbsvJNy8TaMNGSEsnGjET0JWQ_aStWhn9UdLT8ZchOel&aa_creativeid=8e84IxnendUS_bG21SyGcNKXWKXGoTZIAOoRtJLGkjnPjogs_c",
+        "https://www.amazon.ca/dp/B0D13MYLJC?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=19b8tyTQ2KUq67nnojFh0_aaqssjFC3it6E1Raik1UQGf2_a6ZFiuEbWziT5mtRmSjdqwHHqfmVbmiFXSZ2un4FnwN3tfa&aa_creativeid=b3b03PB9zeUg4Ps01cN1u3H1nC8kbGbxC7HHqn3eZwjEq_a0_c",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0D141Q8ZF?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=41edZ4YamePIQVnpf6s0wqJ_avpVoiZvVBCgy5DNjxvtvAKRLIEbsvJNy8TaMNGSEsnGjET0JWQ_aStWhn9UdLT8ZchOel&aa_creativeid=8e84IxnendUS_bG21SyGcNKXWKXGoTZIAOoRtJLGkjnPjogs_c",
+        "https://www.amazon.ca/dp/B0D13MYLJC?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=19b8tyTQ2KUq67nnojFh0_aaqssjFC3it6E1Raik1UQGf2_a6ZFiuEbWziT5mtRmSjdqwHHqfmVbmiFXSZ2un4FnwN3tfa&aa_creativeid=b3b03PB9zeUg4Ps01cN1u3H1nC8kbGbxC7HHqn3eZwjEq_a0_c"
+      ]
+    },
+    {
+      "name": "review",
+      "width": 768,
+      "title": "Laifen Hair Dryer Review (2026): All 6 Canadian Models Compared",
+      "h1": 1,
+      "client": 753,
+      "scroll": 753,
+      "rows": 6,
+      "directory": 0,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": [
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0D141Q8ZF?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=41edZ4YamePIQVnpf6s0wqJ_avpVoiZvVBCgy5DNjxvtvAKRLIEbsvJNy8TaMNGSEsnGjET0JWQ_aStWhn9UdLT8ZchOel&aa_creativeid=8e84IxnendUS_bG21SyGcNKXWKXGoTZIAOoRtJLGkjnPjogs_c",
+        "https://www.amazon.ca/dp/B0D13MYLJC?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=19b8tyTQ2KUq67nnojFh0_aaqssjFC3it6E1Raik1UQGf2_a6ZFiuEbWziT5mtRmSjdqwHHqfmVbmiFXSZ2un4FnwN3tfa&aa_creativeid=b3b03PB9zeUg4Ps01cN1u3H1nC8kbGbxC7HHqn3eZwjEq_a0_c",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0D141Q8ZF?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=41edZ4YamePIQVnpf6s0wqJ_avpVoiZvVBCgy5DNjxvtvAKRLIEbsvJNy8TaMNGSEsnGjET0JWQ_aStWhn9UdLT8ZchOel&aa_creativeid=8e84IxnendUS_bG21SyGcNKXWKXGoTZIAOoRtJLGkjnPjogs_c",
+        "https://www.amazon.ca/dp/B0D13MYLJC?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=19b8tyTQ2KUq67nnojFh0_aaqssjFC3it6E1Raik1UQGf2_a6ZFiuEbWziT5mtRmSjdqwHHqfmVbmiFXSZ2un4FnwN3tfa&aa_creativeid=b3b03PB9zeUg4Ps01cN1u3H1nC8kbGbxC7HHqn3eZwjEq_a0_c",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0D141Q8ZF?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=41edZ4YamePIQVnpf6s0wqJ_avpVoiZvVBCgy5DNjxvtvAKRLIEbsvJNy8TaMNGSEsnGjET0JWQ_aStWhn9UdLT8ZchOel&aa_creativeid=8e84IxnendUS_bG21SyGcNKXWKXGoTZIAOoRtJLGkjnPjogs_c",
+        "https://www.amazon.ca/dp/B0D13MYLJC?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=19b8tyTQ2KUq67nnojFh0_aaqssjFC3it6E1Raik1UQGf2_a6ZFiuEbWziT5mtRmSjdqwHHqfmVbmiFXSZ2un4FnwN3tfa&aa_creativeid=b3b03PB9zeUg4Ps01cN1u3H1nC8kbGbxC7HHqn3eZwjEq_a0_c"
+      ]
+    },
+    {
+      "name": "review",
+      "width": 390,
+      "title": "Laifen Hair Dryer Review (2026): All 6 Canadian Models Compared",
+      "h1": 1,
+      "client": 375,
+      "scroll": 375,
+      "rows": 6,
+      "directory": 0,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": [
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0D141Q8ZF?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=41edZ4YamePIQVnpf6s0wqJ_avpVoiZvVBCgy5DNjxvtvAKRLIEbsvJNy8TaMNGSEsnGjET0JWQ_aStWhn9UdLT8ZchOel&aa_creativeid=8e84IxnendUS_bG21SyGcNKXWKXGoTZIAOoRtJLGkjnPjogs_c",
+        "https://www.amazon.ca/dp/B0D13MYLJC?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=19b8tyTQ2KUq67nnojFh0_aaqssjFC3it6E1Raik1UQGf2_a6ZFiuEbWziT5mtRmSjdqwHHqfmVbmiFXSZ2un4FnwN3tfa&aa_creativeid=b3b03PB9zeUg4Ps01cN1u3H1nC8kbGbxC7HHqn3eZwjEq_a0_c",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0D141Q8ZF?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=41edZ4YamePIQVnpf6s0wqJ_avpVoiZvVBCgy5DNjxvtvAKRLIEbsvJNy8TaMNGSEsnGjET0JWQ_aStWhn9UdLT8ZchOel&aa_creativeid=8e84IxnendUS_bG21SyGcNKXWKXGoTZIAOoRtJLGkjnPjogs_c",
+        "https://www.amazon.ca/dp/B0D13MYLJC?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=19b8tyTQ2KUq67nnojFh0_aaqssjFC3it6E1Raik1UQGf2_a6ZFiuEbWziT5mtRmSjdqwHHqfmVbmiFXSZ2un4FnwN3tfa&aa_creativeid=b3b03PB9zeUg4Ps01cN1u3H1nC8kbGbxC7HHqn3eZwjEq_a0_c",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0D141Q8ZF?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=41edZ4YamePIQVnpf6s0wqJ_avpVoiZvVBCgy5DNjxvtvAKRLIEbsvJNy8TaMNGSEsnGjET0JWQ_aStWhn9UdLT8ZchOel&aa_creativeid=8e84IxnendUS_bG21SyGcNKXWKXGoTZIAOoRtJLGkjnPjogs_c",
+        "https://www.amazon.ca/dp/B0D13MYLJC?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=19b8tyTQ2KUq67nnojFh0_aaqssjFC3it6E1Raik1UQGf2_a6ZFiuEbWziT5mtRmSjdqwHHqfmVbmiFXSZ2un4FnwN3tfa&aa_creativeid=b3b03PB9zeUg4Ps01cN1u3H1nC8kbGbxC7HHqn3eZwjEq_a0_c"
+      ]
+    },
+    {
+      "name": "comparison",
+      "width": 1440,
+      "title": "Laifen vs Dyson Hair Dryer: Which Is Worth It in Canada?",
+      "h1": 1,
+      "client": 1425,
+      "scroll": 1425,
+      "rows": 4,
+      "directory": 0,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": [
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0GHZMFY9W?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0FHJFTZ57?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0GHZMFY9W?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0FHJFTZ57?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0GHZMFY9W?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0FHJFTZ57?tag=baldselect06b-20"
+      ]
+    },
+    {
+      "name": "comparison",
+      "width": 768,
+      "title": "Laifen vs Dyson Hair Dryer: Which Is Worth It in Canada?",
+      "h1": 1,
+      "client": 753,
+      "scroll": 753,
+      "rows": 4,
+      "directory": 0,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": [
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0GHZMFY9W?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0FHJFTZ57?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0GHZMFY9W?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0FHJFTZ57?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0GHZMFY9W?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0FHJFTZ57?tag=baldselect06b-20"
+      ]
+    },
+    {
+      "name": "comparison",
+      "width": 390,
+      "title": "Laifen vs Dyson Hair Dryer: Which Is Worth It in Canada?",
+      "h1": 1,
+      "client": 375,
+      "scroll": 375,
+      "rows": 4,
+      "directory": 0,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": [
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0GHZMFY9W?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0FHJFTZ57?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0GHZMFY9W?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0FHJFTZ57?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+        "https://www.amazon.ca/dp/B0FPMBBG2J?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=ebc6U2RHAy_bpxsaI6D9yXrO4MNMY7Bmv8kkBzBBtoC18zWLVG8_bsIOMP4jnqRYLDB9TgSc6EpBfXw7fRYgvQrNcm0HzU&aa_creativeid=21adQcslTW_aK_b3qYppgh0Nwj8GfpA1rSYIjZ1Wvk8LTaxYg_c",
+        "https://www.amazon.ca/dp/B0GHZMFY9W?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0FHJFTZ57?tag=baldselect06b-20"
+      ]
+    },
+    {
+      "name": "index",
+      "width": 1440,
+      "title": "Hair Dryer Reviews | Hair Dryer Lab",
+      "h1": 1,
+      "client": 1425,
+      "scroll": 1425,
+      "rows": 0,
+      "directory": 10,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": []
+    },
+    {
+      "name": "index",
+      "width": 768,
+      "title": "Hair Dryer Reviews | Hair Dryer Lab",
+      "h1": 1,
+      "client": 753,
+      "scroll": 753,
+      "rows": 0,
+      "directory": 10,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": []
+    },
+    {
+      "name": "index",
+      "width": 390,
+      "title": "Hair Dryer Reviews | Hair Dryer Lab",
+      "h1": 1,
+      "client": 375,
+      "scroll": 375,
+      "rows": 0,
+      "directory": 10,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": []
+    },
+    {
+      "name": "guide",
+      "width": 1440,
+      "title": "Dual Voltage Hair Dryer: What It Means and What an Adapter Cannot Do",
+      "h1": 1,
+      "client": 1425,
+      "scroll": 1425,
+      "rows": 0,
+      "directory": 0,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": []
+    },
+    {
+      "name": "guide",
+      "width": 768,
+      "title": "Dual Voltage Hair Dryer: What It Means and What an Adapter Cannot Do",
+      "h1": 1,
+      "client": 753,
+      "scroll": 753,
+      "rows": 0,
+      "directory": 0,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": []
+    },
+    {
+      "name": "guide",
+      "width": 390,
+      "title": "Dual Voltage Hair Dryer: What It Means and What an Adapter Cannot Do",
+      "h1": 1,
+      "client": 375,
+      "scroll": 375,
+      "rows": 0,
+      "directory": 0,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": []
+    },
+    {
+      "name": "hair-type",
+      "width": 1440,
+      "title": "Best Hair Dryer for Curly Hair in Canada (2026)",
+      "h1": 1,
+      "client": 1425,
+      "scroll": 1425,
+      "rows": 5,
+      "directory": 0,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": [
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20"
+      ]
+    },
+    {
+      "name": "hair-type",
+      "width": 768,
+      "title": "Best Hair Dryer for Curly Hair in Canada (2026)",
+      "h1": 1,
+      "client": 753,
+      "scroll": 753,
+      "rows": 5,
+      "directory": 0,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": [
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20"
+      ]
+    },
+    {
+      "name": "hair-type",
+      "width": 390,
+      "title": "Best Hair Dryer for Curly Hair in Canada (2026)",
+      "h1": 1,
+      "client": 375,
+      "scroll": 375,
+      "rows": 5,
+      "directory": 0,
+      "table": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgb(32, 59, 53)"
+        }
+      ],
+      "affiliate": [
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20",
+        "https://www.amazon.ca/dp/B0GWHGTBDY?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=98472lbBUUgtP8cscUrKTTmtWYzG2K_bKQKGMl_anvBqzPfSnKozlu784_a7il7oo_a8odKDaq65SMAC5QVD_aBASSLUFJXeB&aa_creativeid=c72ccJzbOB99dLFcZxUkilmoQsG08YFqAHibAI_bAhuCljTo_c",
+        "https://www.amazon.ca/dp/B0FKBFZNHK?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=a8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=696dFAvo_bpi3PTI35IqohA0QsiiN9YlbY_a0h2Ph9aM8Kcq6asUTVfwx57B6mifkfL4W50oCSZztI8Z0XvHzvBfHDVfgl&aa_creativeid=ab41hzEyrKgLKV_bY_b3_aTyW2AZFBfkOEyq49YeatCdca5k1g_c",
+        "https://www.amazon.ca/dp/B0F8QH8XHV?maas=maas_adg_api_578817692788623583_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1b66bc77733d6640b5c8c8e10435948e&aa_adgroupid=f25bned_bUqC83aC6wzqH0mDYNVP_apRdOqQlFrr2k_aP35CT8UM9ZbkiM_aS2OckiDf64wianIJlG5pLtlHWk_aI_atWFHQoV&aa_creativeid=2656ZEgOTb2kEESIVC2nXcu4KRfa7GdF2aXC4wD6Ne20cDo_c",
+        "https://www.amazon.ca/dp/B0C3M9WBQF?maas=maas_adg_api_578993458372363058_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_IhxS8uNrpZBGl7UTlc&aa_adgroupid=lv_vNChND4qn8U6627eTY&aa_creativeid=lv_DKNvvTK3J0Nwflv7zA&m=A2DVI9WSWI6EJE",
+        "https://www.amazon.ca/dp/B09JZ18GLJ?tag=baldselect06b-20"
+      ]
+    }
+  ],
+  "filtered": {
+    "count": "4 models",
+    "prices": [
+      "99.99",
+      "42.99",
+      "39.99",
+      "39.97"
+    ]
+  },
+  "reset": 6,
+  "directory": {
+    "count": "1 page",
+    "titles": [
+      "Laifen Hair Dryer Review: All Models Compared"
+    ]
+  }
+}

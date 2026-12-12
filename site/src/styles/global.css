@@ -7,18 +7,18 @@
 
 :root {
   /* ---- §14 品牌设计 tokens（不得改动数值） ---- */
-  --hdl-navy: #183153;
-  --hdl-ice: #EAF3F7;
-  --hdl-background: #FAFAF8;
-  --hdl-text: #202427;
-  --hdl-text-secondary: #66727A;
-  --hdl-accent: #E85D4A;
-  --hdl-positive: #27745B;
-  --hdl-border: #DDE3E6;
+  --hdl-navy: #203B35;
+  --hdl-ice: #EDF4EF;
+  --hdl-background: #FFFFFF;
+  --hdl-text: #222B28;
+  --hdl-text-secondary: #52645C;
+  --hdl-accent: #963E47;
+  --hdl-positive: #286449;
+  --hdl-border: #CEDAD3;
   --hdl-white: #FFFFFF;
 
-  --hdl-radius-sm: 8px;
-  --hdl-radius-md: 12px;
+  --hdl-radius-sm: 4px;
+  --hdl-radius-md: 4px;
   --hdl-radius-pill: 999px;
 
   --hdl-content-width: 1200px;
@@ -40,7 +40,7 @@ body {
   margin: 0;
   background: var(--hdl-background);
   color: var(--hdl-text);
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: 'Public Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 17px;
   line-height: 1.7;
   font-weight: 400;
@@ -48,7 +48,7 @@ body {
 }
 
 h1, h2, h3, h4, .metric, .num {
-  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: 'Public Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   color: var(--hdl-navy);
   letter-spacing: -0.015em;
 }
@@ -167,7 +167,7 @@ th, td {
 }
 th {
   background: var(--hdl-navy); color: var(--hdl-white);
-  font-family: 'Manrope', sans-serif; font-weight: 700; font-size: 14px;
+  font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 14px;
   white-space: nowrap;
 }
 tbody tr:nth-child(even) { background: var(--hdl-white); }
@@ -191,7 +191,7 @@ blockquote p:last-child { margin-bottom: 0; }
 /* 这里曾经匹配 .toc h2，把「On this page」这个真 <h2> 渲染成 13px。
    它已改为 <p class="toc__title"> —— 是导航区块的标签，不是文档章节。 */
 .toc__title {
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Public Sans', sans-serif;
   font-size: 12px; margin: 0 0 var(--s3); text-transform: uppercase;
   letter-spacing: 0.1em; color: var(--hdl-text-secondary); font-weight: 700;
 }
@@ -211,13 +211,13 @@ blockquote p:last-child { margin-bottom: 0; }
   margin: var(--s5) 0 var(--s6);
 }
 .lab-test__label {
-  font-family: 'Manrope', sans-serif; font-weight: 700; font-size: 12px;
+  font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 12px;
   letter-spacing: 0.14em; text-transform: uppercase; color: var(--hdl-navy);
   margin: 0 0 var(--s3);
 }
 .lab-test__rule { border: 0; border-top: 1px solid var(--hdl-border); margin: 0 0 var(--s4); }
 .lab-test__product {
-  font-family: 'Manrope', sans-serif; font-weight: 700; font-size: 20px;
+  font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 20px;
   color: var(--hdl-navy); margin: 0 0 var(--s4);
 }
 .lab-test__rows { display: grid; gap: var(--s2); margin: 0 0 var(--s4); }
@@ -229,7 +229,7 @@ blockquote p:last-child { margin-bottom: 0; }
 .lab-test__row:last-child { border-bottom: 0; padding-bottom: 0; }
 .lab-test__k { color: var(--hdl-text-secondary); }
 .lab-test__v {
-  font-family: 'Manrope', sans-serif; font-weight: 700;
+  font-family: 'Public Sans', sans-serif; font-weight: 700;
   color: var(--hdl-navy); font-variant-numeric: tabular-nums; white-space: nowrap;
 }
 .lab-test__meta { font-size: 14px; color: var(--hdl-text-secondary); margin: 0 0 var(--s2); }
@@ -246,7 +246,7 @@ blockquote p:last-child { margin-bottom: 0; }
 .verdict-split__box--best { border-left: 3px solid var(--hdl-positive); }
 .verdict-split__box--skip { border-left: 3px solid var(--hdl-text-secondary); }
 .verdict-split__label {
-  font-family: 'Manrope', sans-serif; font-size: 12px; font-weight: 700;
+  font-family: 'Public Sans', sans-serif; font-size: 12px; font-weight: 700;
   letter-spacing: 0.12em; text-transform: uppercase; color: var(--hdl-text-secondary);
   margin: 0 0 var(--s2);
 }
@@ -262,7 +262,7 @@ blockquote p:last-child { margin-bottom: 0; }
   padding: var(--s3) 0; border-bottom: 1px solid var(--hdl-border); font-size: 16px;
 }
 .ratings__k { color: var(--hdl-text); }
-.ratings__v { font-family: 'Manrope', sans-serif; font-weight: 700; color: var(--hdl-navy); }
+.ratings__v { font-family: 'Public Sans', sans-serif; font-weight: 700; color: var(--hdl-navy); }
 .ratings__v--excellent { color: var(--hdl-positive); }
 
 /* ============================================================
@@ -287,7 +287,7 @@ blockquote p:last-child { margin-bottom: 0; }
    §47 Badge（克制的小徽章）
    ============================================================ */
 .badge {
-  display: inline-block; font-family: 'Inter', sans-serif;
+  display: inline-block; font-family: 'Public Sans', sans-serif;
   font-size: 11.5px; font-weight: 600; letter-spacing: 0.06em;
   text-transform: uppercase; padding: 2px var(--s3);
   border-radius: var(--hdl-radius-pill);
@@ -314,7 +314,7 @@ blockquote p:last-child { margin-bottom: 0; }
   color: var(--hdl-text-secondary); margin: 0 0 var(--s1);
 }
 .price-box__amount {
-  font-family: 'Manrope', sans-serif; font-weight: 700; font-size: 26px;
+  font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 26px;
   color: var(--hdl-navy); margin: 0; font-variant-numeric: tabular-nums;
 }
 .price-box__retailer { font-size: 14px; color: var(--hdl-text-secondary); margin: var(--s1) 0 0; }
@@ -322,7 +322,7 @@ blockquote p:last-child { margin-bottom: 0; }
 
 /* ---------------- §35 CTA ---------------- */
 .cta {
-  display: inline-block; font-family: 'Inter', sans-serif;
+  display: inline-block; font-family: 'Public Sans', sans-serif;
   font-size: 15px; font-weight: 600; text-decoration: none;
   padding: var(--s3) var(--s5); border-radius: var(--hdl-radius-sm);
   background: var(--hdl-accent); color: var(--hdl-white);
@@ -363,7 +363,7 @@ blockquote p:last-child { margin-bottom: 0; }
 .pick-card-media img { width: 100%; height: 100%; object-fit: contain; }
 .pick-card-body { padding: var(--s3); display: flex; flex-direction: column; gap: var(--s1); }
 /* 3 列布局后卡片标题有空间了；14px 在 227px 卡里勉强，在 390px 卡里过小。 */
-.pick-card-body strong { font-family: 'Manrope', sans-serif; font-size: 20px; line-height: 1.25; color: var(--hdl-navy); }
+.pick-card-body strong { font-family: 'Public Sans', sans-serif; font-size: 20px; line-height: 1.25; color: var(--hdl-navy); }
 @media (max-width: 900px) { .picks-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .picks-grid { grid-template-columns: 1fr; } }
 
@@ -391,7 +391,7 @@ blockquote p:last-child { margin-bottom: 0; }
 .faq { margin: var(--s5) 0 var(--s6); }
 .faq details { border-bottom: 1px solid var(--hdl-border); padding: var(--s3) 0; }
 .faq summary {
-  font-family: 'Manrope', sans-serif; font-weight: 700; font-size: 17px;
+  font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 17px;
   cursor: pointer; color: var(--hdl-navy);
 }
 .faq .answer { padding-top: var(--s2); }
@@ -401,7 +401,7 @@ blockquote p:last-child { margin-bottom: 0; }
   display: inline-block; font-size: 11.5px; font-weight: 600;
   padding: 1px var(--s2); border-radius: var(--hdl-radius-pill);
   margin-left: var(--s2); vertical-align: 1px; white-space: nowrap;
-  font-family: 'Inter', sans-serif;
+  font-family: 'Public Sans', sans-serif;
 }
 .ev-analysis { background: var(--hdl-ice); color: var(--hdl-navy); }
 .ev-amazon   { background: #E8F3ED; color: var(--hdl-positive); }
@@ -431,7 +431,7 @@ blockquote p:last-child { margin-bottom: 0; }
 /* 这里曾经匹配 .footer-cols h3，把三个页脚 <h3> 渲染成 12px。
    它们已改为 <p class="footer-col__title">，导航组用 <nav aria-labelledby>。 */
 .footer-col__title {
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Public Sans', sans-serif;
   font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em;
   color: var(--hdl-text-secondary); margin: 0 0 var(--s3); font-weight: 700;
 }
@@ -519,12 +519,12 @@ blockquote p:last-child { margin-bottom: 0; }
 .product-hero__media { margin: 0; }
 .product-hero__media img { width: 100%; height: auto; border-radius: var(--hdl-radius-sm); display: block; }
 .product-hero__eyebrow {
-  font-family: 'Manrope', sans-serif; font-size: 12px; font-weight: 700;
+  font-family: 'Public Sans', sans-serif; font-size: 12px; font-weight: 700;
   letter-spacing: 0.12em; text-transform: uppercase; color: var(--hdl-text-secondary);
   margin: 0 0 var(--s2);
 }
 .product-hero__name {
-  font-family: 'Manrope', sans-serif; font-size: 24px; font-weight: 800;
+  font-family: 'Public Sans', sans-serif; font-size: 24px; font-weight: 800;
   color: var(--hdl-navy); margin: 0 0 var(--s2); line-height: 1.2;
 }
 .product-hero__verdict { font-size: 16px; margin: 0 0 var(--s3); }
@@ -532,7 +532,7 @@ blockquote p:last-child { margin-bottom: 0; }
   display: flex; flex-wrap: wrap; gap: var(--s2) var(--s4);
   font-size: 14px; color: var(--hdl-text-secondary); margin: 0 0 var(--s3);
 }
-.product-hero__facts .num { color: var(--hdl-navy); font-weight: 700; font-family: 'Manrope', sans-serif; }
+.product-hero__facts .num { color: var(--hdl-navy); font-weight: 700; font-family: 'Public Sans', sans-serif; }
 
 /* ---- §55(9) Comparison Table -------------------------------------------
    组件渲染用 .cmp-table；markdown 表格由 rehype 插件套上 .table-scroll 外壳。 */
@@ -544,13 +544,13 @@ blockquote p:last-child { margin-bottom: 0; }
   vertical-align: top;
 }
 .cmp-table thead th {
-  font-family: 'Manrope', sans-serif; font-weight: 700; color: var(--hdl-navy);
+  font-family: 'Public Sans', sans-serif; font-weight: 700; color: var(--hdl-navy);
   border-bottom: 2px solid var(--hdl-navy); white-space: nowrap;
 }
 .cmp-table tbody th { font-weight: 600; color: var(--hdl-text); }
 .cmp-table__note { font-size: 13px; color: var(--hdl-text-secondary); margin: var(--s2) 0 0; }
 .cmp-table__caption {
-  font-family: 'Manrope', sans-serif; font-weight: 700; font-size: 15px;
+  font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 15px;
   color: var(--hdl-navy); margin: 0 0 var(--s3);
 }
 
@@ -565,7 +565,7 @@ blockquote p:last-child { margin-bottom: 0; }
   font-size: 15px;
 }
 .method-box__label {
-  font-family: 'Manrope', sans-serif; font-size: 12px; font-weight: 700;
+  font-family: 'Public Sans', sans-serif; font-size: 12px; font-weight: 700;
   letter-spacing: 0.12em; text-transform: uppercase; color: var(--hdl-navy);
   margin: 0 0 var(--s2);
 }
@@ -590,7 +590,7 @@ blockquote p:last-child { margin-bottom: 0; }
 .tile__media { margin: 0 0 var(--s3); }
 .tile__media img { width: 100%; height: auto; border-radius: var(--hdl-radius-sm); display: block; }
 .tile__name {
-  font-family: 'Manrope', sans-serif; font-size: 17px; font-weight: 700;
+  font-family: 'Public Sans', sans-serif; font-size: 17px; font-weight: 700;
   color: var(--hdl-navy); margin: 0 0 var(--s2);
 }
 .tile__blurb { font-size: 14px; color: var(--hdl-text-secondary); margin: 0; }
@@ -600,7 +600,7 @@ blockquote p:last-child { margin-bottom: 0; }
 /* ---- §55(18) Related Content ------------------------------------------- */
 .related { border-top: 1px solid var(--hdl-border); margin-top: var(--s8); padding-top: var(--s5); }
 .related__title {
-  font-family: 'Manrope', sans-serif; font-size: 18px; font-weight: 700;
+  font-family: 'Public Sans', sans-serif; font-size: 18px; font-weight: 700;
   color: var(--hdl-navy); margin: 0 0 var(--s4);
 }
 .related__list { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s2); }
@@ -616,12 +616,12 @@ blockquote p:last-child { margin-bottom: 0; }
   margin: var(--s7) 0 0; font-size: 15px;
 }
 .authorbox__label {
-  font-family: 'Manrope', sans-serif; font-size: 12px; font-weight: 700;
+  font-family: 'Public Sans', sans-serif; font-size: 12px; font-weight: 700;
   letter-spacing: 0.12em; text-transform: uppercase; color: var(--hdl-text-secondary);
   margin: 0 0 var(--s2);
 }
 .authorbox__name {
-  font-family: 'Manrope', sans-serif; font-size: 17px; font-weight: 700;
+  font-family: 'Public Sans', sans-serif; font-size: 17px; font-weight: 700;
   color: var(--hdl-navy); margin: 0 0 var(--s2);
 }
 .authorbox__text { margin: 0 0 var(--s2); color: var(--hdl-text-secondary); }
@@ -635,7 +635,7 @@ blockquote p:last-child { margin-bottom: 0; }
   background: var(--hdl-ice); padding: var(--s5); margin: var(--s7) 0 0;
 }
 .signup__title {
-  font-family: 'Manrope', sans-serif; font-size: 18px; font-weight: 700;
+  font-family: 'Public Sans', sans-serif; font-size: 18px; font-weight: 700;
   color: var(--hdl-navy); margin: 0 0 var(--s2);
 }
 .signup__text { font-size: 15px; margin: 0; color: var(--hdl-text-secondary); }
@@ -676,7 +676,7 @@ blockquote p:last-child { margin-bottom: 0; }
   background: var(--hdl-ice);
 }
 .fig__slot-text {
-  font-family: 'Manrope', sans-serif; font-size: 12px; font-weight: 700;
+  font-family: 'Public Sans', sans-serif; font-size: 12px; font-weight: 700;
   letter-spacing: 0.12em; text-transform: uppercase;
   color: var(--hdl-text-secondary);
 }

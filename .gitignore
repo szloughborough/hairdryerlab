@@ -57,3 +57,7 @@ temp/
 # ---- 临时克隆（用于验证干净环境构建）--------------------------------------
 _clonetest/
 _buildtest/
+
+# Local pixel tiles duplicate delivered full-page review PNGs.
+screenshots/evidence/tiles/
+screenshots/after/tiles/

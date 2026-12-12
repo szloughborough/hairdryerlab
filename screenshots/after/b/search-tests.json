@@ -1,0 +1,15 @@
+{
+  "search": {
+    "status": "4 pages found. Showing 4.",
+    "focus": "search-query"
+  },
+  "noSearch": "No matching pages. Try a brand name, “travel” or “fine hair”.",
+  "esc": {
+    "hidden": true,
+    "focus": "search-control"
+  },
+  "menu": {
+    "expanded": "false",
+    "focus": "menu-control"
+  }
+}

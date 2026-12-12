@@ -1,0 +1,32 @@
+[
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "A bar down one side of a rounded box. Use a full border, a background tint, or a leading icon or label instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "H:\\codex\\hairdryingnote\\site\\src\\styles\\global.css",
+    "line": 180,
+    "snippet": "border-left: 3px solid var(--hdl-navy)"
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "A bar down one side of a rounded box. Use a full border, a background tint, or a leading icon or label instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "H:\\codex\\hairdryingnote\\site\\src\\styles\\global.css",
+    "line": 513,
+    "snippet": "border-left: 3px solid var(--hdl-navy)"
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "A bar down one side of a rounded box. Use a full border, a background tint, or a leading icon or label instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "H:\\codex\\hairdryingnote\\site\\src\\styles\\workbench.css",
+    "line": 157,
+    "snippet": "border-left-width:1px"
+  }
+]

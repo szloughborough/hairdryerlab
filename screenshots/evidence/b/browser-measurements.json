@@ -1,0 +1,2570 @@
+[
+  {
+    "path": "/",
+    "views": [
+      {
+        "width": 1440,
+        "scroll": 1425,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1425,
+          "height": 61.890625,
+          "top": 0,
+          "right": 1425,
+          "bottom": 61.890625,
+          "left": 0
+        },
+        "controls": [
+          {
+            "text": "Hair Dryer Lab — home",
+            "rect": {
+              "x": 136.5,
+              "y": 15.4375,
+              "width": 280.78125,
+              "height": 30,
+              "top": 15.4375,
+              "right": 417.28125,
+              "bottom": 45.4375,
+              "left": 136.5
+            }
+          },
+          {
+            "text": "Best Hair Dryers",
+            "rect": {
+              "x": 592.609375,
+              "y": 21,
+              "width": 117.015625,
+              "height": 19,
+              "top": 21,
+              "right": 709.625,
+              "bottom": 40,
+              "left": 592.609375
+            }
+          },
+          {
+            "text": "Reviews",
+            "rect": {
+              "x": 733.625,
+              "y": 21,
+              "width": 59.53125,
+              "height": 19,
+              "top": 21,
+              "right": 793.15625,
+              "bottom": 40,
+              "left": 733.625
+            }
+          },
+          {
+            "text": "Comparisons",
+            "rect": {
+              "x": 817.15625,
+              "y": 21,
+              "width": 95.265625,
+              "height": 19,
+              "top": 21,
+              "right": 912.421875,
+              "bottom": 40,
+              "left": 817.15625
+            }
+          },
+          {
+            "text": "Hair Types",
+            "rect": {
+              "x": 936.421875,
+              "y": 21,
+              "width": 76.921875,
+              "height": 19,
+              "top": 21,
+              "right": 1013.34375,
+              "bottom": 40,
+              "left": 936.421875
+            }
+          },
+          {
+            "text": "Guides",
+            "rect": {
+              "x": 1037.34375,
+              "y": 21,
+              "width": 50.1875,
+              "height": 19,
+              "top": 21,
+              "right": 1087.53125,
+              "bottom": 40,
+              "left": 1037.34375
+            }
+          },
+          {
+            "text": "How We Test",
+            "rect": {
+              "x": 1119.53125,
+              "y": 13.6875,
+              "width": 101.4375,
+              "height": 33.5,
+              "top": 13.6875,
+              "right": 1220.96875,
+              "bottom": 47.1875,
+              "left": 1119.53125
+            }
+          },
+          {
+            "text": "Search",
+            "rect": {
+              "x": 1232.96875,
+              "y": 17.9375,
+              "width": 55.53125,
+              "height": 25,
+              "top": 17.9375,
+              "right": 1288.5,
+              "bottom": 42.9375,
+              "left": 1232.96875
+            }
+          }
+        ],
+        "tables": [],
+        "ctas": [
+          {
+            "text": "Find Your Hair Dryer",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 136.5,
+              "y": 425.140625,
+              "width": 196.1875,
+              "height": 51.5,
+              "top": 425.140625,
+              "right": 332.6875,
+              "bottom": 476.640625,
+              "left": 136.5
+            }
+          },
+          {
+            "text": "See How We Test",
+            "color": "rgb(24, 49, 83)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 344.6875,
+              "y": 425.140625,
+              "width": 176.078125,
+              "height": 51.5,
+              "top": 425.140625,
+              "right": 520.765625,
+              "bottom": 476.640625,
+              "left": 344.6875
+            }
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": false
+          }
+        ],
+        "logs": [
+          "%clow-contrast%c 3.4:1 (need 4.5:1) — text #ffffff on #e85d4a color: oklch(84% 0.19 80.46); font-weight: bold color: inherit http://127.0.0.1:4321/best-hair-dryers/",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #eaf3f7 (and 8 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLSpanElement]",
+          "%cunbalanced-heading%c last of 2 lines is 17% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"placement.\" alone on the last of 4 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%coverused-font%c Primary font: inter (60% of text) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLBodyElement]",
+          "%ckicker-above-heading%c kicker \"Tested & Compared\" above h2 \"Three dryers, three price bands\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%ckicker-above-heading%c kicker \"Start With Your Hair\" above h2 \"What matters depends on your hair\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%ckicker-above-heading%c kicker \"Start With What Matters\" above h2 \"Or start with the thing you actually need\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%ckicker-above-heading%c kicker \"Start Here\" above h2 \"The three pages most people need\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%ckicker-above-heading%c kicker \"How We Work\" above h2 \"Read this before you trust anything above\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]"
+        ]
+      },
+      {
+        "width": 768,
+        "scroll": 753,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 753,
+          "height": 58.5,
+          "top": 0,
+          "right": 753,
+          "bottom": 58.5,
+          "left": 0
+        },
+        "controls": [
+          {
+            "text": "Hair Dryer Lab — home",
+            "rect": {
+              "x": 24,
+              "y": 13.75,
+              "width": 280.78125,
+              "height": 30,
+              "top": 13.75,
+              "right": 304.78125,
+              "bottom": 43.75,
+              "left": 24
+            }
+          },
+          {
+            "text": "Menu",
+            "rect": {
+              "x": 336.78125,
+              "y": 15.25,
+              "width": 63.359375,
+              "height": 27,
+              "top": 15.25,
+              "right": 400.140625,
+              "bottom": 42.25,
+              "left": 336.78125
+            }
+          },
+          {
+            "text": "How We Test",
+            "rect": {
+              "x": 432.140625,
+              "y": 12,
+              "width": 101.4375,
+              "height": 33.5,
+              "top": 12,
+              "right": 533.578125,
+              "bottom": 45.5,
+              "left": 432.140625
+            }
+          },
+          {
+            "text": "Search",
+            "rect": {
+              "x": 545.578125,
+              "y": 16.25,
+              "width": 55.53125,
+              "height": 25,
+              "top": 16.25,
+              "right": 601.109375,
+              "bottom": 41.25,
+              "left": 545.578125
+            }
+          }
+        ],
+        "tables": [],
+        "ctas": [
+          {
+            "text": "Find Your Hair Dryer",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 24,
+              "y": 309.375,
+              "width": 196.1875,
+              "height": 51.5,
+              "top": 309.375,
+              "right": 220.1875,
+              "bottom": 360.875,
+              "left": 24
+            }
+          },
+          {
+            "text": "See How We Test",
+            "color": "rgb(24, 49, 83)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 232.1875,
+              "y": 309.375,
+              "width": 176.078125,
+              "height": 51.5,
+              "top": 309.375,
+              "right": 408.265625,
+              "bottom": 360.875,
+              "left": 232.1875
+            }
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": false
+          }
+        ],
+        "logs": [
+          "%clow-contrast%c 3.4:1 (need 4.5:1) — text #ffffff on #e85d4a color: oklch(84% 0.19 80.46); font-weight: bold color: inherit http://127.0.0.1:4321/best-hair-dryers/",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #eaf3f7 (and 8 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLSpanElement]",
+          "%cunbalanced-heading%c last of 2 lines is 17% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"placement.\" alone on the last of 4 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%coverused-font%c Primary font: inter (60% of text) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLBodyElement]",
+          "%ckicker-above-heading%c kicker \"Tested & Compared\" above h2 \"Three dryers, three price bands\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%ckicker-above-heading%c kicker \"Start With Your Hair\" above h2 \"What matters depends on your hair\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%ckicker-above-heading%c kicker \"Start With What Matters\" above h2 \"Or start with the thing you actually need\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%ckicker-above-heading%c kicker \"Start Here\" above h2 \"The three pages most people need\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%ckicker-above-heading%c kicker \"How We Work\" above h2 \"Read this before you trust anything above\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]"
+        ]
+      },
+      {
+        "width": 390,
+        "scroll": 375,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 108.5625,
+          "top": 0,
+          "right": 375,
+          "bottom": 108.5625,
+          "left": 0
+        },
+        "controls": [
+          {
+            "text": "Hair Dryer Lab — home",
+            "rect": {
+              "x": 24,
+              "y": 40.78125,
+              "width": 91.953125,
+              "height": 26,
+              "top": 40.78125,
+              "right": 115.953125,
+              "bottom": 66.78125,
+              "left": 24
+            }
+          },
+          {
+            "text": "Menu",
+            "rect": {
+              "x": 147.953125,
+              "y": 40.28125,
+              "width": 63.359375,
+              "height": 27,
+              "top": 40.28125,
+              "right": 211.3125,
+              "bottom": 67.28125,
+              "left": 147.953125
+            }
+          },
+          {
+            "text": "How We Test",
+            "rect": {
+              "x": 243.3125,
+              "y": 12,
+              "width": 40.15625,
+              "height": 83.5625,
+              "top": 12,
+              "right": 283.46875,
+              "bottom": 95.5625,
+              "left": 243.3125
+            }
+          },
+          {
+            "text": "Search",
+            "rect": {
+              "x": 295.46875,
+              "y": 41.28125,
+              "width": 55.53125,
+              "height": 25,
+              "top": 41.28125,
+              "right": 351,
+              "bottom": 66.28125,
+              "left": 295.46875
+            }
+          }
+        ],
+        "tables": [],
+        "ctas": [
+          {
+            "text": "Find Your Hair Dryer",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 24,
+              "y": 379.765625,
+              "width": 327,
+              "height": 51.1875,
+              "top": 379.765625,
+              "right": 351,
+              "bottom": 430.953125,
+              "left": 24
+            }
+          },
+          {
+            "text": "See How We Test",
+            "color": "rgb(24, 49, 83)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 24,
+              "y": 442.953125,
+              "width": 327,
+              "height": 51.1875,
+              "top": 442.953125,
+              "right": 351,
+              "bottom": 494.140625,
+              "left": 24
+            }
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": false
+          }
+        ],
+        "logs": [
+          "%clow-contrast%c 3.4:1 (need 4.5:1) — text #ffffff on #e85d4a color: oklch(84% 0.19 80.46); font-weight: bold color: inherit http://127.0.0.1:4321/best-hair-dryers/",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #eaf3f7 (and 8 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLSpanElement]",
+          "%cunbalanced-heading%c last of 2 lines is 17% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"placement.\" alone on the last of 4 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%coverused-font%c Primary font: inter (60% of text) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLBodyElement]",
+          "%ckicker-above-heading%c kicker \"Tested & Compared\" above h2 \"Three dryers, three price bands\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%ckicker-above-heading%c kicker \"Start With Your Hair\" above h2 \"What matters depends on your hair\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%ckicker-above-heading%c kicker \"Start With What Matters\" above h2 \"Or start with the thing you actually need\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%ckicker-above-heading%c kicker \"Start Here\" above h2 \"The three pages most people need\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%ckicker-above-heading%c kicker \"How We Work\" above h2 \"Read this before you trust anything above\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/best-hair-dryers/",
+    "views": [
+      {
+        "width": 1440,
+        "scroll": 1425,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1425,
+          "height": 61.890625,
+          "top": 0,
+          "right": 1425,
+          "bottom": 61.890625,
+          "left": 0
+        },
+        "controls": [
+          {
+            "text": "Hair Dryer Lab — home",
+            "rect": {
+              "x": 136.5,
+              "y": 15.4375,
+              "width": 280.78125,
+              "height": 30,
+              "top": 15.4375,
+              "right": 417.28125,
+              "bottom": 45.4375,
+              "left": 136.5
+            }
+          },
+          {
+            "text": "Best Hair Dryers",
+            "rect": {
+              "x": 592.609375,
+              "y": 21,
+              "width": 117.015625,
+              "height": 19,
+              "top": 21,
+              "right": 709.625,
+              "bottom": 40,
+              "left": 592.609375
+            }
+          },
+          {
+            "text": "Reviews",
+            "rect": {
+              "x": 733.625,
+              "y": 21,
+              "width": 59.53125,
+              "height": 19,
+              "top": 21,
+              "right": 793.15625,
+              "bottom": 40,
+              "left": 733.625
+            }
+          },
+          {
+            "text": "Comparisons",
+            "rect": {
+              "x": 817.15625,
+              "y": 21,
+              "width": 95.265625,
+              "height": 19,
+              "top": 21,
+              "right": 912.421875,
+              "bottom": 40,
+              "left": 817.15625
+            }
+          },
+          {
+            "text": "Hair Types",
+            "rect": {
+              "x": 936.421875,
+              "y": 21,
+              "width": 76.921875,
+              "height": 19,
+              "top": 21,
+              "right": 1013.34375,
+              "bottom": 40,
+              "left": 936.421875
+            }
+          },
+          {
+            "text": "Guides",
+            "rect": {
+              "x": 1037.34375,
+              "y": 21,
+              "width": 50.1875,
+              "height": 19,
+              "top": 21,
+              "right": 1087.53125,
+              "bottom": 40,
+              "left": 1037.34375
+            }
+          },
+          {
+            "text": "How We Test",
+            "rect": {
+              "x": 1119.53125,
+              "y": 13.6875,
+              "width": 101.4375,
+              "height": 33.5,
+              "top": 13.6875,
+              "right": 1220.96875,
+              "bottom": 47.1875,
+              "left": 1119.53125
+            }
+          },
+          {
+            "text": "Search",
+            "rect": {
+              "x": 1232.96875,
+              "y": 17.9375,
+              "width": 55.53125,
+              "height": 25,
+              "top": 17.9375,
+              "right": 1288.5,
+              "bottom": 42.9375,
+              "left": 1232.96875
+            }
+          }
+        ],
+        "tables": [
+          {
+            "w": 732,
+            "scroll": 871,
+            "tab": -1
+          },
+          {
+            "w": 732,
+            "scroll": 732,
+            "tab": -1
+          },
+          {
+            "w": 732,
+            "scroll": 732,
+            "tab": -1
+          },
+          {
+            "w": 732,
+            "scroll": 732,
+            "tab": -1
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 565.5,
+              "y": 755.96875,
+              "width": 137.109375,
+              "height": 51.5,
+              "top": 755.96875,
+              "right": 702.609375,
+              "bottom": 807.46875,
+              "left": 565.5
+            }
+          },
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 527.5,
+              "y": 18542.109375,
+              "width": 137.109375,
+              "height": 51.5,
+              "top": 18542.109375,
+              "right": 664.609375,
+              "bottom": 18593.609375,
+              "left": 527.5
+            }
+          },
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 527.5,
+              "y": 18947.0625,
+              "width": 137.109375,
+              "height": 51.5,
+              "top": 18947.0625,
+              "right": 664.609375,
+              "bottom": 18998.5625,
+              "left": 527.5
+            }
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://images-na.ssl-images-amazon.com/images/I/61K2CN-F2iL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://images-na.ssl-images-amazon.com/images/I/413UbvFqxSL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://images-na.ssl-images-amazon.com/images/I/61K2CN-F2iL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://images-na.ssl-images-amazon.com/images/I/413UbvFqxSL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": false
+          }
+        ],
+        "logs": [
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLElement]",
+          "%cstraggler%c \"prices.\" alone on the last of 4 lines (21% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%clow-contrast%c 3.4:1 (need 4.5:1) — text #ffffff on #e85d4a (and 6 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #eaf3f7 (and 6 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLSpanElement]",
+          "%cstraggler%c \"breaks\" alone on the last of 2 lines (20% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"budget?\" alone on the last of 2 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"type?\" alone on the last of 2 lines (18% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"questions\" alone on the last of 2 lines (29% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cside-tab%c border-left: 3px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLQuoteElement]",
+          "%cstraggler%c \"launch.\" alone on the last of 7 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #f1f3f4 (and 6 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLSpanElement]",
+          "%cunbalanced-heading%c last of 3 lines is 15% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"reviews.\" alone on the last of 7 lines (21% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 3 lines is 25% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"sellers)\" alone on the last of 3 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 2 lines is 24% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%clow-contrast%c 1.0:1 (need 4.5:1) — text #183153 on #183153 (and 9 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLTableCellElement]",
+          "%cside-tab%c border-left: 3px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLQuoteElement]",
+          "%cstraggler%c \"failed:\" alone on the last of 3 lines (15% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"arrival.\" alone on the last of 8 lines (17% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"sellers\" alone on the last of 6 lines (18% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"reviews\" alone on the last of 4 lines (21% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cunbalanced-heading%c last of 3 lines is 20% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"negative\" alone on the last of 4 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"that.\" alone on the last of 11 lines (11% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"compared.\" alone on the last of 7 lines (28% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"alternative.\" alone on the last of 9 lines (28% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"detail.\" alone on the last of 9 lines (15% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"warranty\" alone on the last of 3 lines (24% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"9.6%.\" alone on the last of 8 lines (14% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"receipt.\" alone on the last of 9 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"analysis)\" alone on the last of 5 lines (25% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"→\" alone on the last of 2 lines (5% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%coverused-font%c Primary font: inter (83% of text) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLBodyElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]"
+        ]
+      },
+      {
+        "width": 768,
+        "scroll": 753,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 753,
+          "height": 58.5,
+          "top": 0,
+          "right": 753,
+          "bottom": 58.5,
+          "left": 0
+        },
+        "controls": [
+          {
+            "text": "Hair Dryer Lab — home",
+            "rect": {
+              "x": 24,
+              "y": 13.75,
+              "width": 280.78125,
+              "height": 30,
+              "top": 13.75,
+              "right": 304.78125,
+              "bottom": 43.75,
+              "left": 24
+            }
+          },
+          {
+            "text": "Menu",
+            "rect": {
+              "x": 336.78125,
+              "y": 15.25,
+              "width": 63.359375,
+              "height": 27,
+              "top": 15.25,
+              "right": 400.140625,
+              "bottom": 42.25,
+              "left": 336.78125
+            }
+          },
+          {
+            "text": "How We Test",
+            "rect": {
+              "x": 432.140625,
+              "y": 12,
+              "width": 101.4375,
+              "height": 33.5,
+              "top": 12,
+              "right": 533.578125,
+              "bottom": 45.5,
+              "left": 432.140625
+            }
+          },
+          {
+            "text": "Search",
+            "rect": {
+              "x": 545.578125,
+              "y": 16.25,
+              "width": 55.53125,
+              "height": 25,
+              "top": 16.25,
+              "right": 601.109375,
+              "bottom": 41.25,
+              "left": 545.578125
+            }
+          }
+        ],
+        "tables": [
+          {
+            "w": 705,
+            "scroll": 871,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 243,
+              "y": 783.09375,
+              "width": 137.109375,
+              "height": 51.5,
+              "top": 783.09375,
+              "right": 380.109375,
+              "bottom": 834.59375,
+              "left": 243
+            }
+          },
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 205,
+              "y": 19672.15625,
+              "width": 137.109375,
+              "height": 51.5,
+              "top": 19672.15625,
+              "right": 342.109375,
+              "bottom": 19723.65625,
+              "left": 205
+            }
+          },
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 205,
+              "y": 20077.109375,
+              "width": 137.109375,
+              "height": 51.5,
+              "top": 20077.109375,
+              "right": 342.109375,
+              "bottom": 20128.609375,
+              "left": 205
+            }
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://images-na.ssl-images-amazon.com/images/I/61K2CN-F2iL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://images-na.ssl-images-amazon.com/images/I/413UbvFqxSL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://images-na.ssl-images-amazon.com/images/I/61K2CN-F2iL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://images-na.ssl-images-amazon.com/images/I/413UbvFqxSL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": false
+          }
+        ],
+        "logs": [
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLElement]",
+          "%cstraggler%c \"prices.\" alone on the last of 4 lines (21% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%clow-contrast%c 3.4:1 (need 4.5:1) — text #ffffff on #e85d4a (and 6 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #eaf3f7 (and 6 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLSpanElement]",
+          "%cstraggler%c \"breaks\" alone on the last of 2 lines (20% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"budget?\" alone on the last of 2 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"type?\" alone on the last of 2 lines (18% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"questions\" alone on the last of 2 lines (29% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cside-tab%c border-left: 3px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLQuoteElement]",
+          "%cstraggler%c \"launch.\" alone on the last of 7 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #f1f3f4 (and 6 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLSpanElement]",
+          "%cunbalanced-heading%c last of 3 lines is 15% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"reviews.\" alone on the last of 7 lines (21% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 3 lines is 25% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"sellers)\" alone on the last of 3 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 2 lines is 24% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%clow-contrast%c 1.0:1 (need 4.5:1) — text #183153 on #183153 (and 9 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLTableCellElement]",
+          "%cside-tab%c border-left: 3px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLQuoteElement]",
+          "%cstraggler%c \"failed:\" alone on the last of 3 lines (15% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"arrival.\" alone on the last of 8 lines (17% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"sellers\" alone on the last of 6 lines (18% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"reviews\" alone on the last of 4 lines (21% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cunbalanced-heading%c last of 3 lines is 20% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"negative\" alone on the last of 4 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"that.\" alone on the last of 11 lines (11% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"compared.\" alone on the last of 7 lines (28% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"alternative.\" alone on the last of 9 lines (28% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"detail.\" alone on the last of 9 lines (15% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"warranty\" alone on the last of 3 lines (24% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"9.6%.\" alone on the last of 8 lines (14% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"receipt.\" alone on the last of 9 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"analysis)\" alone on the last of 5 lines (25% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"→\" alone on the last of 2 lines (5% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%coverused-font%c Primary font: inter (83% of text) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLBodyElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]"
+        ]
+      },
+      {
+        "width": 390,
+        "scroll": 387,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 108.5625,
+          "top": 0,
+          "right": 375,
+          "bottom": 108.5625,
+          "left": 0
+        },
+        "controls": [
+          {
+            "text": "Hair Dryer Lab — home",
+            "rect": {
+              "x": 24,
+              "y": 40.78125,
+              "width": 91.953125,
+              "height": 26,
+              "top": 40.78125,
+              "right": 115.953125,
+              "bottom": 66.78125,
+              "left": 24
+            }
+          },
+          {
+            "text": "Menu",
+            "rect": {
+              "x": 147.953125,
+              "y": 40.28125,
+              "width": 63.359375,
+              "height": 27,
+              "top": 40.28125,
+              "right": 211.3125,
+              "bottom": 67.28125,
+              "left": 147.953125
+            }
+          },
+          {
+            "text": "How We Test",
+            "rect": {
+              "x": 243.3125,
+              "y": 12,
+              "width": 40.15625,
+              "height": 83.5625,
+              "top": 12,
+              "right": 283.46875,
+              "bottom": 95.5625,
+              "left": 243.3125
+            }
+          },
+          {
+            "text": "Search",
+            "rect": {
+              "x": 295.46875,
+              "y": 41.28125,
+              "width": 55.53125,
+              "height": 25,
+              "top": 41.28125,
+              "right": 351,
+              "bottom": 66.28125,
+              "left": 295.46875
+            }
+          }
+        ],
+        "tables": [
+          {
+            "w": 327,
+            "scroll": 871,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 327,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 348,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 483,
+            "tab": -1
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 51,
+              "y": 1254.40625,
+              "width": 137.109375,
+              "height": 51.1875,
+              "top": 1254.40625,
+              "right": 188.109375,
+              "bottom": 1305.59375,
+              "left": 51
+            }
+          },
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 145,
+              "y": 31364.234375,
+              "width": 137.109375,
+              "height": 51.1875,
+              "top": 31364.234375,
+              "right": 282.109375,
+              "bottom": 31415.421875,
+              "left": 145
+            }
+          },
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 145,
+              "y": 31816,
+              "width": 137.109375,
+              "height": 51.1875,
+              "top": 31816,
+              "right": 282.109375,
+              "bottom": 31867.1875,
+              "left": 145
+            }
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://images-na.ssl-images-amazon.com/images/I/61K2CN-F2iL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://images-na.ssl-images-amazon.com/images/I/413UbvFqxSL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://images-na.ssl-images-amazon.com/images/I/61K2CN-F2iL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://images-na.ssl-images-amazon.com/images/I/413UbvFqxSL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": false
+          }
+        ],
+        "logs": [
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLElement]",
+          "%cstraggler%c \"prices.\" alone on the last of 4 lines (21% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%clow-contrast%c 3.4:1 (need 4.5:1) — text #ffffff on #e85d4a (and 6 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #eaf3f7 (and 6 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLSpanElement]",
+          "%cstraggler%c \"breaks\" alone on the last of 2 lines (20% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"budget?\" alone on the last of 2 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"type?\" alone on the last of 2 lines (18% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"questions\" alone on the last of 2 lines (29% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cside-tab%c border-left: 3px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLQuoteElement]",
+          "%cstraggler%c \"launch.\" alone on the last of 7 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #f1f3f4 (and 6 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLSpanElement]",
+          "%cunbalanced-heading%c last of 3 lines is 15% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"reviews.\" alone on the last of 7 lines (21% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 3 lines is 25% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"sellers)\" alone on the last of 3 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 2 lines is 24% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%clow-contrast%c 1.0:1 (need 4.5:1) — text #183153 on #183153 (and 9 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLTableCellElement]",
+          "%cside-tab%c border-left: 3px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLQuoteElement]",
+          "%cstraggler%c \"failed:\" alone on the last of 3 lines (15% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"arrival.\" alone on the last of 8 lines (17% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"sellers\" alone on the last of 6 lines (18% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"reviews\" alone on the last of 4 lines (21% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cunbalanced-heading%c last of 3 lines is 20% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"negative\" alone on the last of 4 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"that.\" alone on the last of 11 lines (11% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"compared.\" alone on the last of 7 lines (28% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"alternative.\" alone on the last of 9 lines (28% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"detail.\" alone on the last of 9 lines (15% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"warranty\" alone on the last of 3 lines (24% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"9.6%.\" alone on the last of 8 lines (14% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"receipt.\" alone on the last of 9 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"analysis)\" alone on the last of 5 lines (25% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"→\" alone on the last of 2 lines (5% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%coverused-font%c Primary font: inter (83% of text) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLBodyElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/comparisons/laifen-vs-dyson/",
+    "views": [
+      {
+        "width": 1440,
+        "scroll": 1425,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1425,
+          "height": 61.890625,
+          "top": 0,
+          "right": 1425,
+          "bottom": 61.890625,
+          "left": 0
+        },
+        "controls": [
+          {
+            "text": "Hair Dryer Lab — home",
+            "rect": {
+              "x": 136.5,
+              "y": 15.4375,
+              "width": 280.78125,
+              "height": 30,
+              "top": 15.4375,
+              "right": 417.28125,
+              "bottom": 45.4375,
+              "left": 136.5
+            }
+          },
+          {
+            "text": "Best Hair Dryers",
+            "rect": {
+              "x": 592.609375,
+              "y": 21,
+              "width": 117.015625,
+              "height": 19,
+              "top": 21,
+              "right": 709.625,
+              "bottom": 40,
+              "left": 592.609375
+            }
+          },
+          {
+            "text": "Reviews",
+            "rect": {
+              "x": 733.625,
+              "y": 21,
+              "width": 59.53125,
+              "height": 19,
+              "top": 21,
+              "right": 793.15625,
+              "bottom": 40,
+              "left": 733.625
+            }
+          },
+          {
+            "text": "Comparisons",
+            "rect": {
+              "x": 817.15625,
+              "y": 21,
+              "width": 95.265625,
+              "height": 19,
+              "top": 21,
+              "right": 912.421875,
+              "bottom": 40,
+              "left": 817.15625
+            }
+          },
+          {
+            "text": "Hair Types",
+            "rect": {
+              "x": 936.421875,
+              "y": 21,
+              "width": 76.921875,
+              "height": 19,
+              "top": 21,
+              "right": 1013.34375,
+              "bottom": 40,
+              "left": 936.421875
+            }
+          },
+          {
+            "text": "Guides",
+            "rect": {
+              "x": 1037.34375,
+              "y": 21,
+              "width": 50.1875,
+              "height": 19,
+              "top": 21,
+              "right": 1087.53125,
+              "bottom": 40,
+              "left": 1037.34375
+            }
+          },
+          {
+            "text": "How We Test",
+            "rect": {
+              "x": 1119.53125,
+              "y": 13.6875,
+              "width": 101.4375,
+              "height": 33.5,
+              "top": 13.6875,
+              "right": 1220.96875,
+              "bottom": 47.1875,
+              "left": 1119.53125
+            }
+          },
+          {
+            "text": "Search",
+            "rect": {
+              "x": 1232.96875,
+              "y": 17.9375,
+              "width": 55.53125,
+              "height": 25,
+              "top": 17.9375,
+              "right": 1288.5,
+              "bottom": 42.9375,
+              "left": 1232.96875
+            }
+          }
+        ],
+        "tables": [
+          {
+            "w": 1032,
+            "scroll": 1032,
+            "tab": -1
+          },
+          {
+            "w": 1032,
+            "scroll": 1032,
+            "tab": -1
+          },
+          {
+            "w": 1032,
+            "scroll": 1032,
+            "tab": -1
+          },
+          {
+            "w": 1032,
+            "scroll": 1032,
+            "tab": -1
+          },
+          {
+            "w": 1032,
+            "scroll": 1032,
+            "tab": -1
+          },
+          {
+            "w": 1032,
+            "scroll": 1032,
+            "tab": -1
+          },
+          {
+            "w": 1032,
+            "scroll": 1032,
+            "tab": -1
+          },
+          {
+            "w": 1032,
+            "scroll": 1032,
+            "tab": -1
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 415.5,
+              "y": 668.984375,
+              "width": 137.109375,
+              "height": 51.5,
+              "top": 668.984375,
+              "right": 552.609375,
+              "bottom": 720.484375,
+              "left": 415.5
+            }
+          },
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 377.5,
+              "y": 15619.046875,
+              "width": 137.109375,
+              "height": 51.5,
+              "top": 15619.046875,
+              "right": 514.609375,
+              "bottom": 15670.546875,
+              "left": 377.5
+            }
+          },
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 377.5,
+              "y": 16024,
+              "width": 137.109375,
+              "height": 51.5,
+              "top": 16024,
+              "right": 514.609375,
+              "bottom": 16075.5,
+              "left": 377.5
+            }
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/21xKwL1kaCL._SX600_SY600_CR,0,0,600,600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/21xKwL1kaCL._SX600_SY600_CR,0,0,600,600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": true
+          }
+        ],
+        "logs": [
+          "%cunbalanced-heading%c last of 2 lines is 27% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLElement]",
+          "%clow-contrast%c 3.4:1 (need 4.5:1) — text #ffffff on #e85d4a (and 4 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cstraggler%c \"price.\" alone on the last of 4 lines (15% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #eaf3f7 (and 6 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLSpanElement]",
+          "%cstraggler%c \"Dyson\" alone on the last of 2 lines (21% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"Dyson\" alone on the last of 2 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"considering\" alone on the last of 2 lines (34% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%clow-contrast%c 1.0:1 (need 4.5:1) — text #183153 on #183153 (and 18 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLTableCellElement]",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #f1f3f4 (and 11 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLSpanElement]",
+          "%cstraggler%c \"estimates.\" alone on the last of 5 lines (25% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 2 lines is 25% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"protocol.\" alone on the last of 9 lines (22% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"C$400.\" alone on the last of 6 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 2 lines is 28% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cunbalanced-heading%c last of 2 lines is 25% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"network.\" alone on the last of 9 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"approach\" alone on the last of 4 lines (26% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"C$200\" alone on the last of 2 lines (20% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"disappoint.\" alone on the last of 10 lines (27% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"technology.\" alone on the last of 8 lines (29% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 2 lines is 27% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"Supersonic.\" alone on the last of 4 lines (35% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"analysis)\" alone on the last of 5 lines (25% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"→\" alone on the last of 2 lines (5% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%coverused-font%c Primary font: inter (82% of text) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLBodyElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]"
+        ]
+      },
+      {
+        "width": 768,
+        "scroll": 753,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 753,
+          "height": 58.5,
+          "top": 0,
+          "right": 753,
+          "bottom": 58.5,
+          "left": 0
+        },
+        "controls": [
+          {
+            "text": "Hair Dryer Lab — home",
+            "rect": {
+              "x": 24,
+              "y": 13.75,
+              "width": 280.78125,
+              "height": 30,
+              "top": 13.75,
+              "right": 304.78125,
+              "bottom": 43.75,
+              "left": 24
+            }
+          },
+          {
+            "text": "Menu",
+            "rect": {
+              "x": 336.78125,
+              "y": 15.25,
+              "width": 63.359375,
+              "height": 27,
+              "top": 15.25,
+              "right": 400.140625,
+              "bottom": 42.25,
+              "left": 336.78125
+            }
+          },
+          {
+            "text": "How We Test",
+            "rect": {
+              "x": 432.140625,
+              "y": 12,
+              "width": 101.4375,
+              "height": 33.5,
+              "top": 12,
+              "right": 533.578125,
+              "bottom": 45.5,
+              "left": 432.140625
+            }
+          },
+          {
+            "text": "Search",
+            "rect": {
+              "x": 545.578125,
+              "y": 16.25,
+              "width": 55.53125,
+              "height": 25,
+              "top": 16.25,
+              "right": 601.109375,
+              "bottom": 41.25,
+              "left": 545.578125
+            }
+          }
+        ],
+        "tables": [
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 726,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 243,
+              "y": 697.390625,
+              "width": 137.109375,
+              "height": 51.5,
+              "top": 697.390625,
+              "right": 380.109375,
+              "bottom": 748.890625,
+              "left": 243
+            }
+          },
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 205,
+              "y": 17738.234375,
+              "width": 137.109375,
+              "height": 51.5,
+              "top": 17738.234375,
+              "right": 342.109375,
+              "bottom": 17789.734375,
+              "left": 205
+            }
+          },
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 205,
+              "y": 18143.1875,
+              "width": 137.109375,
+              "height": 51.5,
+              "top": 18143.1875,
+              "right": 342.109375,
+              "bottom": 18194.6875,
+              "left": 205
+            }
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/21xKwL1kaCL._SX600_SY600_CR,0,0,600,600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/21xKwL1kaCL._SX600_SY600_CR,0,0,600,600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": true
+          }
+        ],
+        "logs": [
+          "%cunbalanced-heading%c last of 2 lines is 27% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLElement]",
+          "%clow-contrast%c 3.4:1 (need 4.5:1) — text #ffffff on #e85d4a (and 4 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cstraggler%c \"price.\" alone on the last of 4 lines (15% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #eaf3f7 (and 6 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLSpanElement]",
+          "%cstraggler%c \"Dyson\" alone on the last of 2 lines (21% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"Dyson\" alone on the last of 2 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"considering\" alone on the last of 2 lines (34% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%clow-contrast%c 1.0:1 (need 4.5:1) — text #183153 on #183153 (and 18 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLTableCellElement]",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #f1f3f4 (and 11 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLSpanElement]",
+          "%cstraggler%c \"estimates.\" alone on the last of 5 lines (25% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 2 lines is 25% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"protocol.\" alone on the last of 9 lines (22% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"C$400.\" alone on the last of 6 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 2 lines is 28% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cunbalanced-heading%c last of 2 lines is 25% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"network.\" alone on the last of 9 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"approach\" alone on the last of 4 lines (26% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"C$200\" alone on the last of 2 lines (20% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"disappoint.\" alone on the last of 10 lines (27% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"technology.\" alone on the last of 8 lines (29% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 2 lines is 27% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"Supersonic.\" alone on the last of 4 lines (35% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"analysis)\" alone on the last of 5 lines (25% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"→\" alone on the last of 2 lines (5% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%coverused-font%c Primary font: inter (82% of text) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLBodyElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]"
+        ]
+      },
+      {
+        "width": 390,
+        "scroll": 387,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 108.5625,
+          "top": 0,
+          "right": 375,
+          "bottom": 108.5625,
+          "left": 0
+        },
+        "controls": [
+          {
+            "text": "Hair Dryer Lab — home",
+            "rect": {
+              "x": 24,
+              "y": 40.78125,
+              "width": 91.953125,
+              "height": 26,
+              "top": 40.78125,
+              "right": 115.953125,
+              "bottom": 66.78125,
+              "left": 24
+            }
+          },
+          {
+            "text": "Menu",
+            "rect": {
+              "x": 147.953125,
+              "y": 40.28125,
+              "width": 63.359375,
+              "height": 27,
+              "top": 40.28125,
+              "right": 211.3125,
+              "bottom": 67.28125,
+              "left": 147.953125
+            }
+          },
+          {
+            "text": "How We Test",
+            "rect": {
+              "x": 243.3125,
+              "y": 12,
+              "width": 40.15625,
+              "height": 83.5625,
+              "top": 12,
+              "right": 283.46875,
+              "bottom": 95.5625,
+              "left": 243.3125
+            }
+          },
+          {
+            "text": "Search",
+            "rect": {
+              "x": 295.46875,
+              "y": 41.28125,
+              "width": 55.53125,
+              "height": 25,
+              "top": 41.28125,
+              "right": 351,
+              "bottom": 66.28125,
+              "left": 295.46875
+            }
+          }
+        ],
+        "tables": [
+          {
+            "w": 327,
+            "scroll": 327,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 726,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 327,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 327,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 327,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 428,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 327,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 427,
+            "tab": -1
+          }
+        ],
+        "ctas": [
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 51,
+              "y": 1288.5625,
+              "width": 137.109375,
+              "height": 51.1875,
+              "top": 1288.5625,
+              "right": 188.109375,
+              "bottom": 1339.75,
+              "left": 51
+            }
+          },
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 145,
+              "y": 26962.375,
+              "width": 137.109375,
+              "height": 51.1875,
+              "top": 26962.375,
+              "right": 282.109375,
+              "bottom": 27013.5625,
+              "left": 145
+            }
+          },
+          {
+            "text": "Check price",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgb(232, 93, 74)",
+            "rect": {
+              "x": 145,
+              "y": 27414.140625,
+              "width": 137.109375,
+              "height": 51.1875,
+              "top": 27414.140625,
+              "right": 282.109375,
+              "bottom": 27465.328125,
+              "left": 145
+            }
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/21xKwL1kaCL._SX600_SY600_CR,0,0,600,600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US600_.jpg",
+            "ok": true
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/21xKwL1kaCL._SX600_SY600_CR,0,0,600,600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US600_.jpg",
+            "ok": false
+          },
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": true
+          }
+        ],
+        "logs": [
+          "%cunbalanced-heading%c last of 2 lines is 27% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLElement]",
+          "%clow-contrast%c 3.4:1 (need 4.5:1) — text #ffffff on #e85d4a (and 4 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cstraggler%c \"price.\" alone on the last of 4 lines (15% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cside-tab%c border-left: 3px + border-radius: 12px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #eaf3f7 (and 6 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLSpanElement]",
+          "%cstraggler%c \"Dyson\" alone on the last of 2 lines (21% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"Dyson\" alone on the last of 2 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"considering\" alone on the last of 2 lines (34% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%clow-contrast%c 1.0:1 (need 4.5:1) — text #183153 on #183153 (and 18 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLTableCellElement]",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #f1f3f4 (and 11 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLSpanElement]",
+          "%cstraggler%c \"estimates.\" alone on the last of 5 lines (25% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 2 lines is 25% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"protocol.\" alone on the last of 9 lines (22% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"C$400.\" alone on the last of 6 lines (19% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 2 lines is 28% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cunbalanced-heading%c last of 2 lines is 25% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"network.\" alone on the last of 9 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"approach\" alone on the last of 4 lines (26% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"C$200\" alone on the last of 2 lines (20% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"disappoint.\" alone on the last of 10 lines (27% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"technology.\" alone on the last of 8 lines (29% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 2 lines is 27% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"Supersonic.\" alone on the last of 4 lines (35% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"analysis)\" alone on the last of 5 lines (25% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"→\" alone on the last of 2 lines (5% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%coverused-font%c Primary font: inter (82% of text) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLBodyElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]",
+          "%cnested-cards%c Card inside card color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLDivElement]"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/how-we-test/",
+    "views": [
+      {
+        "width": 1440,
+        "scroll": 1425,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1425,
+          "height": 61.890625,
+          "top": 0,
+          "right": 1425,
+          "bottom": 61.890625,
+          "left": 0
+        },
+        "controls": [
+          {
+            "text": "Hair Dryer Lab — home",
+            "rect": {
+              "x": 136.5,
+              "y": 15.4375,
+              "width": 280.78125,
+              "height": 30,
+              "top": 15.4375,
+              "right": 417.28125,
+              "bottom": 45.4375,
+              "left": 136.5
+            }
+          },
+          {
+            "text": "Best Hair Dryers",
+            "rect": {
+              "x": 592.609375,
+              "y": 21,
+              "width": 117.015625,
+              "height": 19,
+              "top": 21,
+              "right": 709.625,
+              "bottom": 40,
+              "left": 592.609375
+            }
+          },
+          {
+            "text": "Reviews",
+            "rect": {
+              "x": 733.625,
+              "y": 21,
+              "width": 59.53125,
+              "height": 19,
+              "top": 21,
+              "right": 793.15625,
+              "bottom": 40,
+              "left": 733.625
+            }
+          },
+          {
+            "text": "Comparisons",
+            "rect": {
+              "x": 817.15625,
+              "y": 21,
+              "width": 95.265625,
+              "height": 19,
+              "top": 21,
+              "right": 912.421875,
+              "bottom": 40,
+              "left": 817.15625
+            }
+          },
+          {
+            "text": "Hair Types",
+            "rect": {
+              "x": 936.421875,
+              "y": 21,
+              "width": 76.921875,
+              "height": 19,
+              "top": 21,
+              "right": 1013.34375,
+              "bottom": 40,
+              "left": 936.421875
+            }
+          },
+          {
+            "text": "Guides",
+            "rect": {
+              "x": 1037.34375,
+              "y": 21,
+              "width": 50.1875,
+              "height": 19,
+              "top": 21,
+              "right": 1087.53125,
+              "bottom": 40,
+              "left": 1037.34375
+            }
+          },
+          {
+            "text": "How We Test",
+            "rect": {
+              "x": 1119.53125,
+              "y": 13.6875,
+              "width": 101.4375,
+              "height": 33.5,
+              "top": 13.6875,
+              "right": 1220.96875,
+              "bottom": 47.1875,
+              "left": 1119.53125
+            }
+          },
+          {
+            "text": "Search",
+            "rect": {
+              "x": 1232.96875,
+              "y": 17.9375,
+              "width": 55.53125,
+              "height": 25,
+              "top": 17.9375,
+              "right": 1288.5,
+              "bottom": 42.9375,
+              "left": 1232.96875
+            }
+          }
+        ],
+        "tables": [
+          {
+            "w": 732,
+            "scroll": 732,
+            "tab": -1
+          },
+          {
+            "w": 732,
+            "scroll": 732,
+            "tab": -1
+          },
+          {
+            "w": 732,
+            "scroll": 732,
+            "tab": -1
+          },
+          {
+            "w": 732,
+            "scroll": 732,
+            "tab": -1
+          },
+          {
+            "w": 732,
+            "scroll": 732,
+            "tab": -1
+          },
+          {
+            "w": 732,
+            "scroll": 732,
+            "tab": -1
+          },
+          {
+            "w": 732,
+            "scroll": 732,
+            "tab": -1
+          },
+          {
+            "w": 732,
+            "scroll": 732,
+            "tab": -1
+          },
+          {
+            "w": 732,
+            "scroll": 732,
+            "tab": -1
+          },
+          {
+            "w": 732,
+            "scroll": 732,
+            "tab": -1
+          }
+        ],
+        "ctas": [],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": true
+          },
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": false
+          }
+        ],
+        "logs": [
+          "%cstraggler%c \"test\" alone on the last of 2 lines (11% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"checks\" alone on the last of 3 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"prices\" alone on the last of 3 lines (18% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cunbalanced-heading%c last of 3 lines is 24% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%clow-contrast%c 1.0:1 (need 4.5:1) — text #183153 on #183153 (and 22 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLTableCellElement]",
+          "%cstraggler%c \"model.\" alone on the last of 11 lines (17% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"publishing.\" alone on the last of 5 lines (28% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"dryer.\" alone on the last of 5 lines (14% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 3 lines is 6% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"round.\" alone on the last of 9 lines (16% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 2 lines is 24% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"us.\" alone on the last of 4 lines (7% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"so.\" alone on the last of 8 lines (7% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"criticism.\" alone on the last of 4 lines (25% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"conditions.\" alone on the last of 9 lines (28% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"criticism.\" alone on the last of 9 lines (22% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #eaf3f7 (and 1 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"yet.\" alone on the last of 5 lines (9% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"2026-10-05\" alone on the last of 2 lines (27% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%coverused-font%c Primary font: inter (84% of text) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLBodyElement]"
+        ]
+      },
+      {
+        "width": 768,
+        "scroll": 753,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 753,
+          "height": 58.5,
+          "top": 0,
+          "right": 753,
+          "bottom": 58.5,
+          "left": 0
+        },
+        "controls": [
+          {
+            "text": "Hair Dryer Lab — home",
+            "rect": {
+              "x": 24,
+              "y": 13.75,
+              "width": 280.78125,
+              "height": 30,
+              "top": 13.75,
+              "right": 304.78125,
+              "bottom": 43.75,
+              "left": 24
+            }
+          },
+          {
+            "text": "Menu",
+            "rect": {
+              "x": 336.78125,
+              "y": 15.25,
+              "width": 63.359375,
+              "height": 27,
+              "top": 15.25,
+              "right": 400.140625,
+              "bottom": 42.25,
+              "left": 336.78125
+            }
+          },
+          {
+            "text": "How We Test",
+            "rect": {
+              "x": 432.140625,
+              "y": 12,
+              "width": 101.4375,
+              "height": 33.5,
+              "top": 12,
+              "right": 533.578125,
+              "bottom": 45.5,
+              "left": 432.140625
+            }
+          },
+          {
+            "text": "Search",
+            "rect": {
+              "x": 545.578125,
+              "y": 16.25,
+              "width": 55.53125,
+              "height": 25,
+              "top": 16.25,
+              "right": 601.109375,
+              "bottom": 41.25,
+              "left": 545.578125
+            }
+          }
+        ],
+        "tables": [
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          },
+          {
+            "w": 705,
+            "scroll": 705,
+            "tab": -1
+          }
+        ],
+        "ctas": [],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": true
+          },
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": false
+          }
+        ],
+        "logs": [
+          "%cstraggler%c \"test\" alone on the last of 2 lines (11% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"checks\" alone on the last of 3 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"prices\" alone on the last of 3 lines (18% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cunbalanced-heading%c last of 3 lines is 24% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%clow-contrast%c 1.0:1 (need 4.5:1) — text #183153 on #183153 (and 22 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLTableCellElement]",
+          "%cstraggler%c \"model.\" alone on the last of 11 lines (17% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"publishing.\" alone on the last of 5 lines (28% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"dryer.\" alone on the last of 5 lines (14% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 3 lines is 6% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"round.\" alone on the last of 9 lines (16% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 2 lines is 24% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"us.\" alone on the last of 4 lines (7% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"so.\" alone on the last of 8 lines (7% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"criticism.\" alone on the last of 4 lines (25% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"conditions.\" alone on the last of 9 lines (28% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"criticism.\" alone on the last of 9 lines (22% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #eaf3f7 (and 1 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"yet.\" alone on the last of 5 lines (9% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"2026-10-05\" alone on the last of 2 lines (27% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%coverused-font%c Primary font: inter (84% of text) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLBodyElement]"
+        ]
+      },
+      {
+        "width": 390,
+        "scroll": 375,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 108.5625,
+          "top": 0,
+          "right": 375,
+          "bottom": 108.5625,
+          "left": 0
+        },
+        "controls": [
+          {
+            "text": "Hair Dryer Lab — home",
+            "rect": {
+              "x": 24,
+              "y": 40.78125,
+              "width": 91.953125,
+              "height": 26,
+              "top": 40.78125,
+              "right": 115.953125,
+              "bottom": 66.78125,
+              "left": 24
+            }
+          },
+          {
+            "text": "Menu",
+            "rect": {
+              "x": 147.953125,
+              "y": 40.28125,
+              "width": 63.359375,
+              "height": 27,
+              "top": 40.28125,
+              "right": 211.3125,
+              "bottom": 67.28125,
+              "left": 147.953125
+            }
+          },
+          {
+            "text": "How We Test",
+            "rect": {
+              "x": 243.3125,
+              "y": 12,
+              "width": 40.15625,
+              "height": 83.5625,
+              "top": 12,
+              "right": 283.46875,
+              "bottom": 95.5625,
+              "left": 243.3125
+            }
+          },
+          {
+            "text": "Search",
+            "rect": {
+              "x": 295.46875,
+              "y": 41.28125,
+              "width": 55.53125,
+              "height": 25,
+              "top": 41.28125,
+              "right": 351,
+              "bottom": 66.28125,
+              "left": 295.46875
+            }
+          }
+        ],
+        "tables": [
+          {
+            "w": 327,
+            "scroll": 534,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 327,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 327,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 327,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 327,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 327,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 541,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 350,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 327,
+            "tab": -1
+          },
+          {
+            "w": 327,
+            "scroll": 453,
+            "tab": -1
+          }
+        ],
+        "ctas": [],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": true
+          },
+          {
+            "src": "http://127.0.0.1:4321/brand/logo-lockup.png",
+            "ok": false
+          }
+        ],
+        "logs": [
+          "%cstraggler%c \"test\" alone on the last of 2 lines (11% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"checks\" alone on the last of 3 lines (23% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"prices\" alone on the last of 3 lines (18% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cunbalanced-heading%c last of 3 lines is 24% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%clow-contrast%c 1.0:1 (need 4.5:1) — text #183153 on #183153 (and 22 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLTableCellElement]",
+          "%cstraggler%c \"model.\" alone on the last of 11 lines (17% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"publishing.\" alone on the last of 5 lines (28% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"dryer.\" alone on the last of 5 lines (14% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 3 lines is 6% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"round.\" alone on the last of 9 lines (16% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cunbalanced-heading%c last of 2 lines is 24% as wide as the line above color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLHeadingElement]",
+          "%cstraggler%c \"us.\" alone on the last of 4 lines (7% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"so.\" alone on the last of 8 lines (7% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"criticism.\" alone on the last of 4 lines (25% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLLIElement]",
+          "%cstraggler%c \"conditions.\" alone on the last of 9 lines (28% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"criticism.\" alone on the last of 9 lines (22% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%clow-contrast%c 4.4:1 (need 4.5:1) — text #66727a on #eaf3f7 (and 1 more) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"yet.\" alone on the last of 5 lines (9% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%cstraggler%c \"2026-10-05\" alone on the last of 2 lines (27% of the measure) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLParagraphElement]",
+          "%coverused-font%c Primary font: inter (84% of text) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit [object HTMLBodyElement]"
+        ]
+      }
+    ]
+  }
+]

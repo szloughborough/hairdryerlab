@@ -1,0 +1,596 @@
+{
+  "pages": 45,
+  "route_set_preserved": true,
+  "issues": [],
+  "broken_internal_links": [],
+  "reviewed_metadata_schema_changes": [
+    {
+      "page": "404.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "about/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "affiliate-disclosure/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "authors/hair-dryer-lab-editorial/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "best-hair-dryers/best-hair-dryer-canada/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "best-hair-dryers/best-hair-dryer-canada/index.html",
+      "schema_copy": "/0/@graph/6/mainEntity/3/acceptedAnswer/text"
+    },
+    {
+      "page": "best-hair-dryers/best-hair-dryer-with-diffuser/index.html",
+      "meta": "og:description"
+    },
+    {
+      "page": "best-hair-dryers/best-hair-dryer-with-diffuser/index.html",
+      "meta": "description"
+    },
+    {
+      "page": "best-hair-dryers/best-hair-dryer-with-diffuser/index.html",
+      "meta": "twitter:description"
+    },
+    {
+      "page": "best-hair-dryers/best-hair-dryer-with-diffuser/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "best-hair-dryers/best-hair-dryer-with-diffuser/index.html",
+      "schema_copy": "/0/@graph/4/description"
+    },
+    {
+      "page": "best-hair-dryers/dyson-alternatives/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "best-hair-dryers/dyson-alternatives/index.html",
+      "schema_copy": "/0/@graph/6/mainEntity/3/acceptedAnswer/text"
+    },
+    {
+      "page": "best-hair-dryers/fast-drying/index.html",
+      "meta": "og:description"
+    },
+    {
+      "page": "best-hair-dryers/fast-drying/index.html",
+      "meta": "description"
+    },
+    {
+      "page": "best-hair-dryers/fast-drying/index.html",
+      "meta": "twitter:description"
+    },
+    {
+      "page": "best-hair-dryers/fast-drying/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "best-hair-dryers/fast-drying/index.html",
+      "schema_copy": "/0/@graph/4/description"
+    },
+    {
+      "page": "best-hair-dryers/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "best-hair-dryers/under-150/index.html",
+      "meta": "og:description"
+    },
+    {
+      "page": "best-hair-dryers/under-150/index.html",
+      "meta": "description"
+    },
+    {
+      "page": "best-hair-dryers/under-150/index.html",
+      "meta": "twitter:description"
+    },
+    {
+      "page": "best-hair-dryers/under-150/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "best-hair-dryers/under-150/index.html",
+      "schema_copy": "/0/@graph/4/description"
+    },
+    {
+      "page": "best-hair-dryers/under-150/index.html",
+      "schema_copy": "/0/@graph/6/mainEntity/4/acceptedAnswer/text"
+    },
+    {
+      "page": "comparisons/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "comparisons/laifen-vs-dyson/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "comparisons/shark-vs-dyson/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "contact/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "editorial-policy/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "guides/diffuser/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "guides/dual-voltage/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "guides/hair-dryer-care/index.html",
+      "meta": "og:description"
+    },
+    {
+      "page": "guides/hair-dryer-care/index.html",
+      "meta": "description"
+    },
+    {
+      "page": "guides/hair-dryer-care/index.html",
+      "meta": "twitter:description"
+    },
+    {
+      "page": "guides/hair-dryer-care/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "guides/hair-dryer-care/index.html",
+      "schema_copy": "/0/@graph/4/description"
+    },
+    {
+      "page": "guides/how-long-does-a-hair-dryer-last/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "guides/how-many-watts/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "guides/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "guides/index.html",
+      "schema_copy": "/0/@graph/4/mainEntity/4/acceptedAnswer/text"
+    },
+    {
+      "page": "guides/ionic-vs-ceramic/index.html",
+      "meta": "og:description"
+    },
+    {
+      "page": "guides/ionic-vs-ceramic/index.html",
+      "meta": "description"
+    },
+    {
+      "page": "guides/ionic-vs-ceramic/index.html",
+      "meta": "twitter:description"
+    },
+    {
+      "page": "guides/ionic-vs-ceramic/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "guides/ionic-vs-ceramic/index.html",
+      "schema_copy": "/0/@graph/4/description"
+    },
+    {
+      "page": "hair-types/curly-hair/index.html",
+      "meta": "og:description"
+    },
+    {
+      "page": "hair-types/curly-hair/index.html",
+      "meta": "description"
+    },
+    {
+      "page": "hair-types/curly-hair/index.html",
+      "meta": "twitter:description"
+    },
+    {
+      "page": "hair-types/curly-hair/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "hair-types/curly-hair/index.html",
+      "schema_copy": "/0/@graph/4/description"
+    },
+    {
+      "page": "hair-types/damaged-hair/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "hair-types/fine-hair/index.html",
+      "meta": "og:description"
+    },
+    {
+      "page": "hair-types/fine-hair/index.html",
+      "meta": "description"
+    },
+    {
+      "page": "hair-types/fine-hair/index.html",
+      "meta": "twitter:description"
+    },
+    {
+      "page": "hair-types/fine-hair/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "hair-types/fine-hair/index.html",
+      "schema_copy": "/0/@graph/4/description"
+    },
+    {
+      "page": "hair-types/frizzy-hair/index.html",
+      "meta": "og:description"
+    },
+    {
+      "page": "hair-types/frizzy-hair/index.html",
+      "meta": "description"
+    },
+    {
+      "page": "hair-types/frizzy-hair/index.html",
+      "meta": "twitter:description"
+    },
+    {
+      "page": "hair-types/frizzy-hair/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "hair-types/frizzy-hair/index.html",
+      "schema_copy": "/0/@graph/4/description"
+    },
+    {
+      "page": "hair-types/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "hair-types/quiet-hair-dryer/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "hair-types/thick-hair/index.html",
+      "meta": "og:description"
+    },
+    {
+      "page": "hair-types/thick-hair/index.html",
+      "meta": "description"
+    },
+    {
+      "page": "hair-types/thick-hair/index.html",
+      "meta": "twitter:description"
+    },
+    {
+      "page": "hair-types/thick-hair/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "hair-types/thick-hair/index.html",
+      "schema_copy": "/0/@graph/4/description"
+    },
+    {
+      "page": "hair-types/travel-hair-dryer/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "hair-types/travel-hair-dryer/index.html",
+      "schema_copy": "/0/@graph/6/mainEntity/0/acceptedAnswer/text"
+    },
+    {
+      "page": "how-we-test/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "how-we-test/index.html",
+      "schema_copy": "/0/@graph/5/mainEntity/0/acceptedAnswer/text"
+    },
+    {
+      "page": "how-we-test/index.html",
+      "schema_copy": "/0/@graph/5/mainEntity/1/acceptedAnswer/text"
+    },
+    {
+      "page": "index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "privacy-policy/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "reviews/aina/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "reviews/aina/index.html",
+      "schema_copy": "/0/@graph/4/mainEntity/2/acceptedAnswer/text"
+    },
+    {
+      "page": "reviews/conair/index.html",
+      "meta": "og:description"
+    },
+    {
+      "page": "reviews/conair/index.html",
+      "meta": "description"
+    },
+    {
+      "page": "reviews/conair/index.html",
+      "meta": "twitter:description"
+    },
+    {
+      "page": "reviews/conair/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "reviews/conair/index.html",
+      "schema_copy": "/0/@graph/4/description"
+    },
+    {
+      "page": "reviews/dreame/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "reviews/dreame/index.html",
+      "schema_copy": "/0/@graph/4/mainEntity/1/acceptedAnswer/text"
+    },
+    {
+      "page": "reviews/dyson/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "reviews/dyson/index.html",
+      "schema_copy": "/0/@graph/6/mainEntity/3/acceptedAnswer/text"
+    },
+    {
+      "page": "reviews/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "reviews/laifen/index.html",
+      "meta": "og:description"
+    },
+    {
+      "page": "reviews/laifen/index.html",
+      "meta": "description"
+    },
+    {
+      "page": "reviews/laifen/index.html",
+      "meta": "twitter:description"
+    },
+    {
+      "page": "reviews/laifen/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "reviews/laifen/index.html",
+      "schema_copy": "/0/@graph/4/description"
+    },
+    {
+      "page": "reviews/remington/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "reviews/remington/index.html",
+      "schema_copy": "/0/@graph/4/mainEntity/3/acceptedAnswer/text"
+    },
+    {
+      "page": "reviews/remington/index.html",
+      "schema_copy": "/0/@graph/4/mainEntity/5/acceptedAnswer/text"
+    },
+    {
+      "page": "reviews/revlon/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "reviews/shark/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "reviews/shark/index.html",
+      "schema_copy": "/0/@graph/4/mainEntity/4/acceptedAnswer/text"
+    },
+    {
+      "page": "reviews/slopehill/index.html",
+      "meta": "og:description"
+    },
+    {
+      "page": "reviews/slopehill/index.html",
+      "meta": "description"
+    },
+    {
+      "page": "reviews/slopehill/index.html",
+      "meta": "twitter:description"
+    },
+    {
+      "page": "reviews/slopehill/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "reviews/slopehill/index.html",
+      "schema_copy": "/0/@graph/4/description"
+    },
+    {
+      "page": "reviews/slopehill/index.html",
+      "schema_copy": "/0/@graph/6/mainEntity/5/acceptedAnswer/text"
+    },
+    {
+      "page": "reviews/wavytalk/index.html",
+      "meta": "theme-color"
+    },
+    {
+      "page": "terms/index.html",
+      "meta": "theme-color"
+    }
+  ],
+  "commercial": [
+    {
+      "page": "best-hair-dryers/best-hair-dryer-canada/index.html",
+      "destinations": 4,
+      "links_before": 9,
+      "links_after": 12
+    },
+    {
+      "page": "best-hair-dryers/best-hair-dryer-with-diffuser/index.html",
+      "destinations": 6,
+      "links_before": 13,
+      "links_after": 18
+    },
+    {
+      "page": "best-hair-dryers/dyson-alternatives/index.html",
+      "destinations": 5,
+      "links_before": 11,
+      "links_after": 15
+    },
+    {
+      "page": "best-hair-dryers/fast-drying/index.html",
+      "destinations": 6,
+      "links_before": 13,
+      "links_after": 18
+    },
+    {
+      "page": "best-hair-dryers/index.html",
+      "destinations": 6,
+      "links_before": 13,
+      "links_after": 18
+    },
+    {
+      "page": "best-hair-dryers/under-150/index.html",
+      "destinations": 6,
+      "links_before": 13,
+      "links_after": 18
+    },
+    {
+      "page": "comparisons/laifen-vs-dyson/index.html",
+      "destinations": 4,
+      "links_before": 9,
+      "links_after": 12
+    },
+    {
+      "page": "comparisons/shark-vs-dyson/index.html",
+      "destinations": 3,
+      "links_before": 7,
+      "links_after": 9
+    },
+    {
+      "page": "hair-types/curly-hair/index.html",
+      "destinations": 5,
+      "links_before": 11,
+      "links_after": 15
+    },
+    {
+      "page": "hair-types/damaged-hair/index.html",
+      "destinations": 5,
+      "links_before": 11,
+      "links_after": 15
+    },
+    {
+      "page": "hair-types/fine-hair/index.html",
+      "destinations": 5,
+      "links_before": 11,
+      "links_after": 15
+    },
+    {
+      "page": "hair-types/frizzy-hair/index.html",
+      "destinations": 5,
+      "links_before": 11,
+      "links_after": 15
+    },
+    {
+      "page": "hair-types/quiet-hair-dryer/index.html",
+      "destinations": 5,
+      "links_before": 11,
+      "links_after": 15
+    },
+    {
+      "page": "hair-types/thick-hair/index.html",
+      "destinations": 5,
+      "links_before": 11,
+      "links_after": 15
+    },
+    {
+      "page": "hair-types/travel-hair-dryer/index.html",
+      "destinations": 4,
+      "links_before": 9,
+      "links_after": 12
+    },
+    {
+      "page": "reviews/aina/index.html",
+      "destinations": 1,
+      "links_before": 3,
+      "links_after": 3
+    },
+    {
+      "page": "reviews/conair/index.html",
+      "destinations": 3,
+      "links_before": 7,
+      "links_after": 9
+    },
+    {
+      "page": "reviews/dreame/index.html",
+      "destinations": 1,
+      "links_before": 3,
+      "links_after": 3
+    },
+    {
+      "page": "reviews/dyson/index.html",
+      "destinations": 2,
+      "links_before": 5,
+      "links_after": 6
+    },
+    {
+      "page": "reviews/laifen/index.html",
+      "destinations": 6,
+      "links_before": 13,
+      "links_after": 18
+    },
+    {
+      "page": "reviews/remington/index.html",
+      "destinations": 2,
+      "links_before": 5,
+      "links_after": 6
+    },
+    {
+      "page": "reviews/revlon/index.html",
+      "destinations": 1,
+      "links_before": 2,
+      "links_after": 2
+    },
+    {
+      "page": "reviews/shark/index.html",
+      "destinations": 1,
+      "links_before": 3,
+      "links_after": 3
+    },
+    {
+      "page": "reviews/slopehill/index.html",
+      "destinations": 3,
+      "links_before": 7,
+      "links_after": 9
+    },
+    {
+      "page": "reviews/wavytalk/index.html",
+      "destinations": 1,
+      "links_before": 3,
+      "links_after": 3
+    }
+  ],
+  "protected_files": [
+    "site/src/data/affiliate-links.mjs",
+    "site/src/data/affiliate-products.mjs",
+    "site/src/data/products.ts",
+    "site/src/components/Analytics.astro",
+    "site/src/components/JsonLd.astro",
+    "site/src/components/Seo.astro"
+  ]
+}

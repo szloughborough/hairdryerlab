@@ -25,6 +25,7 @@ if (missing.length) {
 
 export default defineConfig({
   site: SITE,
+  devToolbar: { enabled: false },
   trailingSlash: 'always',
   integrations: [
     mdx(),

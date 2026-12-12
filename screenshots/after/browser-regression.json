@@ -1,0 +1,1360 @@
+{
+  "pages": 45,
+  "viewports": 135,
+  "issues": [],
+  "measurements": [
+    {
+      "route": "/404.html",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/404/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/404.html",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/404/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/404.html",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/404/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/about/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/about/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/about/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/about/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/affiliate-disclosure/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/affiliate-disclosure/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/affiliate-disclosure/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/affiliate-disclosure/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/affiliate-disclosure/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/affiliate-disclosure/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/authors/hair-dryer-lab-editorial/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/authors/hair-dryer-lab-editorial/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/authors/hair-dryer-lab-editorial/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/authors/hair-dryer-lab-editorial/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/authors/hair-dryer-lab-editorial/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/authors/hair-dryer-lab-editorial/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/best-hair-dryer-canada/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-canada/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/best-hair-dryer-canada/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-canada/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/best-hair-dryer-canada/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-canada/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-with-diffuser/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-with-diffuser/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-with-diffuser/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/dyson-alternatives/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/dyson-alternatives/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/dyson-alternatives/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/dyson-alternatives/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/dyson-alternatives/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/dyson-alternatives/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/fast-drying/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/fast-drying/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/fast-drying/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/fast-drying/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/fast-drying/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/fast-drying/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/under-150/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/under-150/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/under-150/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/under-150/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/best-hair-dryers/under-150/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/best-hair-dryers/under-150/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/comparisons/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/comparisons/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/comparisons/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/comparisons/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/comparisons/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/comparisons/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/comparisons/laifen-vs-dyson/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/comparisons/laifen-vs-dyson/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/comparisons/laifen-vs-dyson/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/comparisons/laifen-vs-dyson/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/comparisons/laifen-vs-dyson/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/comparisons/laifen-vs-dyson/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/comparisons/shark-vs-dyson/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/comparisons/shark-vs-dyson/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/comparisons/shark-vs-dyson/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/comparisons/shark-vs-dyson/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/comparisons/shark-vs-dyson/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/comparisons/shark-vs-dyson/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/contact/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/contact/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/contact/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/contact/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/contact/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/contact/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/editorial-policy/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/editorial-policy/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/editorial-policy/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/editorial-policy/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/editorial-policy/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/editorial-policy/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/diffuser/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/diffuser/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/diffuser/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/diffuser/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/diffuser/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/diffuser/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/dual-voltage/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/dual-voltage/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/dual-voltage/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/dual-voltage/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/dual-voltage/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/dual-voltage/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/hair-dryer-care/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/hair-dryer-care/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/hair-dryer-care/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/hair-dryer-care/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/hair-dryer-care/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/hair-dryer-care/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/how-long-does-a-hair-dryer-last/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/how-long-does-a-hair-dryer-last/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/how-long-does-a-hair-dryer-last/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/how-long-does-a-hair-dryer-last/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/how-long-does-a-hair-dryer-last/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/how-long-does-a-hair-dryer-last/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/how-many-watts/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/how-many-watts/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/how-many-watts/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/how-many-watts/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/how-many-watts/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/how-many-watts/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/ionic-vs-ceramic/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/ionic-vs-ceramic/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/ionic-vs-ceramic/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/ionic-vs-ceramic/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/guides/ionic-vs-ceramic/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/guides/ionic-vs-ceramic/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/curly-hair/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/curly-hair/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/curly-hair/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/curly-hair/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/curly-hair/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/curly-hair/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/damaged-hair/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/damaged-hair/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/damaged-hair/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/damaged-hair/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/damaged-hair/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/damaged-hair/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/fine-hair/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/fine-hair/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/fine-hair/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/fine-hair/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/fine-hair/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/fine-hair/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/frizzy-hair/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/frizzy-hair/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/frizzy-hair/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/frizzy-hair/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/frizzy-hair/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/frizzy-hair/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/quiet-hair-dryer/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/quiet-hair-dryer/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/quiet-hair-dryer/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/quiet-hair-dryer/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/quiet-hair-dryer/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/quiet-hair-dryer/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/thick-hair/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/thick-hair/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/thick-hair/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/thick-hair/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/thick-hair/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/thick-hair/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/travel-hair-dryer/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/travel-hair-dryer/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/travel-hair-dryer/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/travel-hair-dryer/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/hair-types/travel-hair-dryer/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/hair-types/travel-hair-dryer/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/how-we-test/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/how-we-test/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/how-we-test/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/how-we-test/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/how-we-test/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/how-we-test/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/privacy-policy/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/privacy-policy/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/privacy-policy/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/privacy-policy/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/privacy-policy/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/privacy-policy/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/aina/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/aina/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/aina/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/aina/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/aina/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/aina/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/conair/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/conair/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/conair/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/conair/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/conair/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/conair/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/dreame/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/dreame/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/dreame/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/dreame/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/dreame/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/dreame/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/dyson/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/dyson/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/dyson/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/dyson/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/dyson/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/dyson/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/laifen/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/laifen/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/laifen/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/laifen/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/laifen/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/laifen/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/remington/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/remington/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/remington/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/remington/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/remington/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/remington/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/revlon/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/revlon/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/revlon/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/revlon/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/revlon/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/revlon/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/shark/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/shark/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/shark/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/shark/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/shark/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/shark/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/slopehill/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/slopehill/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/slopehill/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/slopehill/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/slopehill/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/slopehill/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/wavytalk/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/wavytalk/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/wavytalk/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/wavytalk/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/reviews/wavytalk/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/reviews/wavytalk/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/terms/",
+      "width": 1440,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/terms/",
+      "client": 1425,
+      "scroll": 1425,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/terms/",
+      "width": 390,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/terms/",
+      "client": 375,
+      "scroll": 375,
+      "main": true,
+      "unnamedButtons": 0
+    },
+    {
+      "route": "/terms/",
+      "width": 320,
+      "h1": 1,
+      "canonical": "https://hairdryerlab.ca/terms/",
+      "client": 305,
+      "scroll": 305,
+      "main": true,
+      "unnamedButtons": 0
+    }
+  ],
+  "networkError": "Search could not load. Try again, or browse Reviews and Guides from the menu.",
+  "retry": "4 pages found. Showing 4.",
+  "missingRouteStatus": 404
+}

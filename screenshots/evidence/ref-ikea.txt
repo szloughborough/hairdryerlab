@@ -1,0 +1,115 @@
+[p2 "Shop Furniture & Home Décor - Bring Home To Life - IKEA CA" | space "Hair Dryer Lab Phase1 baseline"(2): 2 managed, 0 untracked — p1 "Best Hair Dryer for Curly Hair in Canada (2026)", p2* "Shop Furniture & Home Décor - Bring Home To Life - IKEA CA"]
+root
+  container
+    container
+      button "EN CA English, Change language or country/region, current language is English" [ref=22]
+        svg_root
+        text "CA"
+        text "English"
+      anchor [ref=23, url=https://www.ikea.com/ca/en/customer-service/shopping-at-ikea/remote-shopping/]
+        svg_root
+        text "Order by phone"
+      container
+        button "Enter postal code" [ref=24, loc=css:button[aria-label="Enter postal code"]]
+          svg_root
+          text "Enter postal code"
+        button "Select store" [ref=25, loc=css:button[aria-label="Select store"]]
+          svg_root
+          text "Select store"
+    container
+      anchor "IKEA logotype, go to start page" [ref=26, loc=css:a[aria-label="IKEA logotype, go to start page"], url=https://www.ikea.com/ca/en/]
+        image
+      container "Open the navigation menu"
+        button [ref=27, loc=href:/ca/en/cat/products-products/, url=https://www.ikea.com/ca/en/cat/products-products/]
+          text "Products"
+        button [ref=28, loc=role:button[name="Rooms"], url=https://www.ikea.com/ca/en/rooms/]
+          text "Rooms"
+        button [ref=29, loc=role:button[name="Deals"], url=https://www.ikea.com/ca/en/offers/]
+          text "Deals"
+        button [ref=30, loc=role:button[name="Ideas & design"], url=https://www.ikea.com/ca/en/ideas/]
+          text "Ideas & design"
+        button [ref=31, loc=role:button[name="Services"], url=https://www.ikea.com/ca/en/customer-service/services/]
+          text "Services"
+      search
+        svg_root
+        comboboxgrouping "Search for products, inspiration or new arrivals" [ref=32, loc=css:input[name="q"]]
+          text "Search IKEA.ca"
+      container "Shopping links"
+        unordered_list
+          list_item
+            anchor [ref=33, loc=href:/ca/en/profile/login/, url=https://www.ikea.com/ca/en/profile/login/]
+              svg_root
+              text "Hej!"
+              text "Log in or join"
+          list_item
+            anchor [ref=34, url=https://www.ikea.com/ca/en/favourites/]
+              svg_root
+          list_item
+            anchor [ref=35, loc=href:/ca/en/shoppingcart/, url=https://www.ikea.com/ca/en/shoppingcart/]
+              svg_root
+  container
+    container [ref=36]
+      list [ref=37]
+        listitem
+          anchor [ref=38, loc=role:link[name="Deals"], url=https://www.ikea.com/ca/en/offers/]
+            svg_root
+            text "Deals"
+        listitem
+          anchor [ref=39, loc=href:/ca/en/cat/winter-holiday-shop-wt001/, url=https://www.ikea.com/ca/en/cat/winter-holiday-shop-wt001/]
+            image
+            text "Winter holiday shop"
+        listitem
+          anchor [ref=40, loc=href:/ca/en/cat/beds-mattresses-bm001/, url=https://www.ikea.com/ca/en/cat/beds-mattresses-bm001/]
+            image
+            text "Beds & mattresses"
+        listitem
+          anchor [ref=41, loc=href:/ca/en/cat/storage-furniture-st001/, url=https://www.ikea.com/ca/en/cat/storage-furniture-st001/]
+            image
+            text "Storage furniture"
+        listitem
+          anchor [ref=42, loc=href:/ca/en/cat/small-storage-st007/, url=https://www.ikea.com/ca/en/cat/small-storage-st007/]
+            image
+            text "Small storage"
+        listitem
+          anchor [ref=43, loc=role:link[name="Lighting"], url=https://www.ikea.com/ca/en/cat/lighting-li001/]
+            image
+            text "Lighting"
+        listitem
+          anchor [ref=44, loc=href:/ca/en/cat/sofas-armchairs-700640/, url=https://www.ikea.com/ca/en/cat/sofas-armchairs-700640/]
+            image
+            text "Sofas & armchairs"
+    container
+      heading
+        text "Hej! Welcome to IKEA Canada"
+      paragraph
+        text ""Hej" is how we say hello in Swedish"
+    container
+      container
+        anchor [ref=45, loc=role:link[name="Winter Sale"], url=https://www.ikea.com/ca/en/offers/limited-time-offers/]
+          heading
+            text "Winter Sale"
+        paragraph
+          text "save up to 50% on select products*"
+      container
+        anchor [ref=46, loc=role:link[name="IKEA Family price 20% off food storage*"], url=https://www.ikea.com/ca/en/cat/food-storage-organizing-15937/]
+          container
+            text "IKEA Family price"
+            container
+              heading
+                text "20% off food storage*"
+              svg_root
+        image
+      container
+        anchor [ref=47, loc=href:/ca/en/cat/dinnerware-18860/, url=https://www.ikea.com/ca/en/cat/dinnerware-18860/]
+          container
+            heading
+              text "Set the table for every gathering"
+            svg_root
+        image
+      container
+        anchor [ref=48, loc=href:/ca/en/cat/kitchen-accessories-kt002/, url=https://www.ikea.com/ca/en/cat/kitchen-accessories-kt002/]
+        image
+      container
+        anchor [ref=49, loc=href:/ca/en/cat/soft-toys-18740/, url=https://www.ikea.com/ca/en/cat/soft-toys-18740/]
+        image
+[more content below the viewport: scrollY=0, viewport 1000 / page 10625 px; scroll or use snapshot({ scope: "full_page" })]

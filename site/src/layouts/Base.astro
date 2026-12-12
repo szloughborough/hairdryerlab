@@ -7,6 +7,7 @@ import Footer from '../components/Footer.astro';
 // 保证 @font-face 先于使用字体的规则被解析。
 import '../styles/fonts.css';
 import '../styles/global.css';
+import '../styles/workbench.css';
 
 interface Props {
   title: string;
@@ -31,13 +32,13 @@ const { title, description, canonical, ogType, published, updated, image } = Ast
     <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <!-- §13 Lab Navy -->
-    <meta name="theme-color" content="#183153" />
+    <meta name="theme-color" content="#203B35" />
 
     <!-- §16 字体 Manrope（标题/数字）+ Inter（正文）为自托管，见 styles/fonts.css。
          不使用 Google 的字体 CDN，也不预连接它 —— 该第三方请求已移除，理由：
          它会把访客 IP 与 User-Agent 发给 Google，而隐私政策未披露这一点。 -->
-    <link rel="preload" href="/fonts/manrope-variable-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/inter-variable-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/public-sans/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+
 
     <Seo
       title={title}

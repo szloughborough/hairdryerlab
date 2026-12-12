@@ -3,8 +3,8 @@
 export const SITE_URL = 'https://hairdryerlab.ca';
 export const SITE_NAME = 'Hair Dryer Lab';
 /** §3 / §80 */
-export const SITE_TAGLINE = 'Tested. Compared. Explained.';
-export const SITE_POSITIONING = 'Find the right hair dryer. Based on testing, not hype.';
+export const SITE_TAGLINE = 'Researched. Compared. Explained.';
+export const SITE_POSITIONING = 'Find the right hair dryer. Research and trade-offs, explained.';
 export const SITE_DESCRIPTION =
   'Independent hair dryer reviews and comparisons for Canadian shoppers.';
 /** 首页 meta description（§SEO 150–160 字符；可见文案仍用 SITE_DESCRIPTION） */
@@ -13,7 +13,7 @@ export const SITE_META_DESCRIPTION =
 
 /** §3 主品牌陈述 */
 export const BRAND_STATEMENT =
-  'Independent hair dryer reviews, comparisons and real-world testing for Canadian shoppers.';
+  'Independent hair dryer reviews, comparisons and buying advice for Canadian shoppers.';
 
 /**
  * §22 Header 导航
