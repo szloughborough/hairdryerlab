@@ -4,13 +4,13 @@ interface Props {products:{name:string;asin:string;priceCAD:number}[];}
 const {products}=Astro.props;
 const maximum=Math.ceil(Math.max(...products.map(p=>p.priceCAD))/50)*50;
 ---
-<section class="price-picture" aria-labelledby="price-picture-title">
-  <h3 id="price-picture-title">See the price difference</h3>
+<details class="price-picture" data-price-picture>
+  <summary>Compare historical prices <span>for the current selection</span></summary>
   <p>Historical research prices in C$, not live offers. Longer bar = higher price, not better performance.</p>
   <div class="price-picture-scale" aria-hidden="true"><span>C$0</span><span>C${maximum}</span></div>
-  <ul>{products.map(p=><li>
+  <ul>{products.map(p=><li data-price-model={p.asin}>
     <a href={`#model-${p.asin}`}>{p.name}</a>
     <div class="price-picture-track" aria-hidden="true"><span style={`width:${p.priceCAD/maximum*100}%`}></span></div>
     <strong>{approxPrice(p.priceCAD)}</strong>
   </li>)}</ul>
-</section>
+</details>

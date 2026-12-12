@@ -6,18 +6,44 @@
  */
 interface Props {
   href: string;
+  asin?: string;
+  placement?: string;
   variant?: 'primary' | 'secondary';
   label?: string;      // 默认 "Check price"
   support?: string;    // 例如 "at Laifen Canada"
 }
-const { href, variant = 'primary', label = 'Check price', support } = Astro.props;
+const { href, variant = 'primary', label = 'Check price', support, asin, placement = 'content' } = Astro.props;
 ---
 <p>
   <a
     class={variant === 'primary' ? 'cta' : 'cta cta--secondary'}
     href={href}
+    data-affiliate-link
+    data-asin={asin}
+    data-placement={placement}
+    data-retailer="Amazon.ca"
     rel="sponsored nofollow noopener"
     target="_blank"
   >{label}</a>
   {support && <span class="cta-support">{support}</span>}
 </p>
+
+<script>
+  // A dedicated event separates affiliate intent from GA4's generic outbound click.
+  // Never delay navigation; localhost emits only a DOM event for QA, not analytics.
+  const trackAffiliate=(event:MouseEvent)=>{
+    if(event.type==='auxclick'&&event.button!==1)return;
+    const target=event.target instanceof Element?event.target.closest<HTMLAnchorElement>('a[data-affiliate-link]'):null;
+    if(!target)return;
+    const destination=new URL(target.href,location.href);
+    const payload={page_path:location.pathname,affiliate_asin:target.dataset.asin||'unspecified',
+      affiliate_placement:target.dataset.placement||'content',retailer:target.dataset.retailer||destination.hostname,
+      link_domain:destination.hostname,link_url:destination.origin+destination.pathname};
+    window.dispatchEvent(new CustomEvent('hdl:affiliate-click',{detail:payload}));
+    const local=['localhost','127.0.0.1','[::1]'].includes(location.hostname);
+    const gtag=(window as Window & {gtag?: (...args:unknown[])=>void}).gtag;
+    if(!local&&typeof gtag==='function')gtag('event','affiliate_click',payload);
+  };
+  document.addEventListener('click',trackAffiliate);
+  document.addEventListener('auxclick',trackAffiliate);
+</script>

@@ -1,0 +1,52 @@
+[
+  {
+    "test": "filtered-chart",
+    "rows": [
+      "B07NF1CLMQ",
+      "B0B15P7SDS"
+    ],
+    "chart": [
+      "B07NF1CLMQ",
+      "B0B15P7SDS"
+    ]
+  },
+  {
+    "test": "empty",
+    "emptyVisible": true,
+    "chartHidden": true,
+    "count": "0 models"
+  },
+  {
+    "test": "inline-details",
+    "open": true,
+    "hash": "#details-B0F8QH8XHV",
+    "active": "SUMMARY"
+  },
+  {
+    "test": "affiliate-attribution",
+    "observed": [
+      {
+        "page_path": "/hair-types/travel-hair-dryer/",
+        "affiliate_asin": "B0F8QH8XHV",
+        "affiliate_placement": "roster",
+        "retailer": "Amazon.ca",
+        "link_domain": "www.amazon.ca",
+        "link_url": "https://www.amazon.ca/dp/B0F8QH8XHV"
+      },
+      {
+        "page_path": "/hair-types/travel-hair-dryer/",
+        "affiliate_asin": "B0F8QH8XHV",
+        "affiliate_placement": "where-to-buy",
+        "retailer": "Amazon.ca",
+        "link_domain": "www.amazon.ca",
+        "link_url": "https://www.amazon.ca/dp/B0F8QH8XHV"
+      }
+    ],
+    "sentFromLocal": 0
+  },
+  {
+    "test": "200-percent-font",
+    "client": 375,
+    "scroll": 375
+  }
+]

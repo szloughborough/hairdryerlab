@@ -321,3 +321,26 @@ td strong {color:inherit}
 .price-picture-track>span{display:block;height:100%;background:var(--ink)}
 .price-picture-scale{display:flex;justify-content:space-between;margin:0 130px 8px calc((100% - 150px)/3);font-size:11px;color:var(--muted)}
 @media(max-width:760px){.price-picture li{grid-template-columns:minmax(0,1fr) 110px;gap:6px 12px}.price-picture li>a{grid-column:1/-1}.price-picture-scale{margin:0 122px 10px 0}.price-picture{padding-block:16px}}
+
+/* One decision block: identity, qualification, price, then retailer action. */
+.roster-image{grid-column:1;grid-row:1/3}
+.roster-model{grid-column:2;grid-row:1}
+.roster-row>.decision-signals{grid-column:2;grid-row:2;margin-top:0}
+.roster-price{grid-column:3;grid-row:1/3}
+.roster-action{grid-column:4;grid-row:1/3}
+.price-picture>summary{cursor:pointer;min-height:44px;font-size:17px;font-weight:600;color:var(--ink);padding-block:8px}
+.price-picture>summary span{font-size:12px;font-weight:400;color:var(--muted)}
+.price-picture>p{margin-top:12px}
+.price-picture-scale{margin-left:calc((100% - 150px)/3 + 20px)}
+@media(max-width:1190px){.roster-action{grid-column:2/4;grid-row:3}}
+@media(max-width:760px){
+ .roster-row{gap:16px;align-items:start}
+ .roster-image{grid-column:1;grid-row:1}
+ .roster-model{grid-column:2;grid-row:1;align-self:center}
+ .roster-row>.decision-signals{grid-column:1/-1;grid-row:2;max-width:none}
+ .roster-price{grid-column:1/-1;grid-row:3}
+ .roster-action{grid-column:1/-1;grid-row:4}
+ .decision-signals .voltage-signal{display:grid;grid-template-columns:100px minmax(0,1fr);gap:12px}
+ .price-picture>summary span{display:block;margin-top:3px}
+ .price-picture-scale{margin-left:0}
+}

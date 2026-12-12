@@ -13,4 +13,6 @@ export const PRODUCT_SIGNALS: Record<string, {fit:string; voltage?:string}> = {
   B0C3M9WBQF: {fit:'Budget under C$50'},
   B09JZ18GLJ: {fit:'Lightweight shortlist'},
   B0CFQ3R4CQ: {fit:'Legacy-brand option'},
+  B07NF1CLMQ:{fit:'Compact budget backup',voltage:'Dual voltage unverified — check exact unit'},
+  B0B15P7SDS:{fit:'Compact home use',voltage:'Not marketed as dual voltage — verify before travel'},
 };

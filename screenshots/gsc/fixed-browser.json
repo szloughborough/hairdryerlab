@@ -1,0 +1,77 @@
+[
+  {
+    "name": "travel",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "chartOpen": true,
+    "ctaWidth": 150,
+    "missingSignals": []
+  },
+  {
+    "name": "travel",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "chartOpen": true,
+    "ctaWidth": 165.125,
+    "missingSignals": []
+  },
+  {
+    "name": "travel",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "chartOpen": false,
+    "ctaWidth": 335,
+    "missingSignals": []
+  },
+  {
+    "name": "compare",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "chartOpen": true,
+    "ctaWidth": 150,
+    "missingSignals": []
+  },
+  {
+    "name": "compare",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "chartOpen": true,
+    "ctaWidth": 165.125,
+    "missingSignals": []
+  },
+  {
+    "name": "compare",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "chartOpen": false,
+    "ctaWidth": 335,
+    "missingSignals": []
+  },
+  {
+    "name": "home",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "missingSignals": []
+  },
+  {
+    "name": "home",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "missingSignals": []
+  },
+  {
+    "name": "home",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "missingSignals": []
+  }
+]

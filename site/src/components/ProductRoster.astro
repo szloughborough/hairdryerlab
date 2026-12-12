@@ -1,4 +1,5 @@
 ---
+import {productImageSrcset} from '../data/image-sizes';
 import {PRODUCT_SIGNALS} from '../data/product-signals';
 import {PRODUCT_DECISIONS} from '../data/product-decisions';
 import PriceComparison from './PriceComparison.astro';
@@ -13,35 +14,53 @@ const brands=[...new Set(products.map(p=>p.brand))];
 <section class="product-roster" aria-labelledby="candidate-title" data-product-roster>
   <div class="section-heading"><h2 id="candidate-title">{comparison?'Compare the models':'Models at a glance'}</h2><a href="#where-to-buy">Retailer links</a></div>
   <p class="roster-note">{comparison?'Compare the exact models below, rather than treating every dryer from a brand as the same.':'Compare the exact models and observed prices.'} Figures checked {PRICE_CHECKED}.</p>
-  {products.length>1 && products.length<=6 && <PriceComparison products={products} />}
   {products.length>3 && <div class="roster-filters" hidden>
     <label>Price band <select data-budget><option value="all">All observed prices</option><option value="100">Under C$100</option><option value="150">Under C$150</option><option value="premium">C$150 and up</option></select></label>
     {brands.length>1 && <label>Brand <select data-brand><option value="all">All brands</option>{brands.map(b=><option value={b}>{b}</option>)}</select></label>}
     <button type="button" data-reset>Reset</button><span data-count role="status">{products.length} models</span>
   </div>}
-  <p class="retailer-check"><strong>Before checking price:</strong> confirm the exact model, voltage, included attachments, seller and warranty.</p>
+  <p class="retailer-check"><strong>At Amazon.ca:</strong> confirm the current price, exact bundle, seller and warranty.</p>
   <div class="roster-list">
     {products.map((p,index)=>{const image=PRODUCT_IMAGES[p.asin]; const record=PRODUCTS[p.asin];const href=resolveAffiliateUrl(p.affiliateUrl,p.asin);const decision=PRODUCT_DECISIONS[p.asin];const signal=PRODUCT_SIGNALS[p.asin];return <article id={`model-${p.asin}`} class="roster-row" data-price={p.priceCAD} data-brand={p.brand}>
-      <div class="roster-image">{image&&<img src={image.image} alt={image.imageAlt} width="600" height="600" loading={index===0?'eager':'lazy'} decoding="async" />}</div>
-      <div class="roster-model"><h3><a href={`#${p.asin}`}>{p.name}</a></h3><p>{p.brand} · {p.rating.toFixed(1)}★ from {p.ratingCount.toLocaleString('en-CA')} Amazon.ca ratings</p>{decision && <div class:list={['model-decision','decision-signals',{'not-recommended':decision.avoid}]}>
+      <div class="roster-image">{image&&<img src={image.image} srcset={productImageSrcset(image.image)} sizes="(max-width:760px) 120px, (max-width:1190px) 144px, 176px" alt={image.imageAlt} width="600" height="600" loading={index===0?'eager':'lazy'} decoding="async" />}</div>
+      <div class="roster-model"><h3><a href={`#details-${p.asin}`} data-model-details>{p.name}</a></h3><p>{p.brand} · {p.rating.toFixed(1)}★ from {p.ratingCount.toLocaleString('en-CA')} Amazon.ca ratings</p></div>{decision && <div class:list={['model-decision','decision-signals',{'not-recommended':decision.avoid}]}>
         {signal && <div class="fit-signal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6" /></svg><div><span>{decision.avoid?'Editorial verdict':'Best suited to'}</span><strong>{signal.fit}</strong></div></div>}
         {signal?.voltage && <p class="voltage-signal"><strong>Travel voltage</strong><span>{signal.voltage}</span></p>}
         <div class="caution-signal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 2 21h20L12 3Z M12 9v5 M12 17v1" /></svg><p><strong>Check before buying</strong><span>{decision.caution}</span></p></div>
-        <details class="pick-evidence"><summary>Why this pick</summary><p>{decision.reason}</p></details>
-      </div>}</div>
+        <details class="pick-evidence" id={`details-${p.asin}`}><summary>Model details &amp; evidence</summary><p>{decision.reason}</p><p>Research summary, not a completed bench test. <a href="/how-we-test/">How we assess products</a>.</p></details>
+      </div>}
       <div class="roster-price"><strong>{approxPrice(p.priceCAD)}</strong><span>{record?`${record.sellers} ${record.sellers===1?'seller':'sellers'} at last check`:'See model details below'}</span></div>
-      <div class="roster-action">{decision?.avoid && <span class="avoid-label">Not recommended</span>}{!href.startsWith('#affiliate-pending') && <AffiliateCTA href={href} label="View Amazon.ca price" variant={decision?.avoid?'secondary':'primary'} />}<a class="roster-link" href={`#${p.asin}`}>Buying details<span class="sr-only"> for {p.name}</span></a></div>
+      <div class="roster-action">{decision?.avoid && <span class="avoid-label">Not recommended</span>}{!href.startsWith('#affiliate-pending') && <AffiliateCTA href={href} label="View Amazon.ca price" variant={decision?.avoid?'secondary':'primary'} asin={p.asin} placement="roster" />}<a class="roster-link" data-model-details href={`#details-${p.asin}`}>Read model details<span class="sr-only"> for {p.name}</span></a></div>
     </article>})}
   </div>
+  {products.length>1 && products.length<=6 && <PriceComparison products={products} />}
   <p class="roster-empty" hidden>No models in this price band. Try a different band or reset the filters.</p>
   <p class="small muted">Approximate research prices, not live offers. Seller counts and Amazon.ca ratings are historical listing data, not our test scores. Bench testing is not yet complete. <a href="/how-we-test/">Evidence &amp; methods</a>.</p>
 </section>
 <script>
   document.querySelectorAll<HTMLElement>('[data-product-roster]').forEach(root=>{
+    const chart=root.querySelector<HTMLDetailsElement>('[data-price-picture]');
+    if(chart)chart.open=window.matchMedia('(min-width:761px)').matches;
+    root.querySelectorAll<HTMLAnchorElement>('[data-model-details]').forEach(link=>link.addEventListener('click',event=>{
+      const detail=document.getElementById(link.hash.slice(1)) as HTMLDetailsElement|null;
+      if(detail){event.preventDefault();detail.open=true;history.replaceState(null,'',link.hash);detail.scrollIntoView({block:'nearest'});detail.querySelector('summary')?.focus({preventScroll:true});}
+    }));
     const controls=root.querySelector<HTMLElement>('.roster-filters');if(!controls)return;controls.hidden=false;
     const budget=root.querySelector<HTMLSelectElement>('[data-budget]')!,brand=root.querySelector<HTMLSelectElement>('[data-brand]');
     const rows=Array.from(root.querySelectorAll<HTMLElement>('.roster-row'));
-    const update=()=>{let count=0;rows.forEach(row=>{const p=Number(row.dataset.price),b=budget.value;const match=(b==='all'||(b==='premium'?p>=150:p<Number(b)))&&(!brand||brand.value==='all'||brand.value===row.dataset.brand);row.hidden=!match;if(match)count++;});root.querySelector('[data-count]')!.textContent=`${count} ${count===1?'model':'models'}`;root.querySelector<HTMLElement>('.roster-empty')!.hidden=count>0;};
-    budget.addEventListener('change',update);brand?.addEventListener('change',update);root.querySelector('[data-reset]')!.addEventListener('click',()=>{budget.value='all';if(brand)brand.value='all';update();});
+    const update=()=>{let count=0;rows.forEach(row=>{
+      const p=Number(row.dataset.price),b=budget.value;
+      const match=(b==='all'||(b==='premium'?p>=150:p<Number(b)))&&(!brand||brand.value==='all'||brand.value===row.dataset.brand);
+      row.hidden=!match;
+      const chartRow=root.querySelector<HTMLElement>(`[data-price-model="${row.id.replace('model-','')}"]`);
+      if(chartRow)chartRow.hidden=!match;
+      if(match)count++;
+    });
+    root.querySelector('[data-count]')!.textContent=`${count} ${count===1?'model':'models'}`;
+    root.querySelector<HTMLElement>('.roster-empty')!.hidden=count>0;
+    if(chart)chart.hidden=count===0;
+    };
+    budget.addEventListener('change',update);brand?.addEventListener('change',update);
+    root.querySelector('[data-reset]')!.addEventListener('click',()=>{budget.value='all';if(brand)brand.value='all';update();});
   });
 </script>

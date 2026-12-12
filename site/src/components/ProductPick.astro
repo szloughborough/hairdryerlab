@@ -1,4 +1,5 @@
 ---
+import {productImageSrcset} from '../data/image-sizes';
 /**
  * 产品推荐卡（含图片）
  * 图片来自 src/data/products.ts，单一数据源便于统一替换。
@@ -34,7 +35,7 @@ const isPending = typeof href === 'string' && href.startsWith('#affiliate-pendin
 <div class="pick" id={asin}>
   <div class="pick-media">
     {img ? (
-      <img src={img.image} alt={img.imageAlt} width="600" height="600" loading="lazy" decoding="async" />
+      <img src={img.image} srcset={productImageSrcset(img.image)} sizes="(max-width:760px) 90px, 160px" alt={img.imageAlt} width="600" height="600" loading="lazy" decoding="async" />
     ) : (
       <span class="muted small">No image</span>
     )}
@@ -52,7 +53,7 @@ const isPending = typeof href === 'string' && href.startsWith('#affiliate-pendin
         shown. See <a href="/affiliate-disclosure/">our affiliate disclosure</a>.
       </p>
     ) : (
-      <AffiliateCTA href={href} label="Check price" support="at Amazon.ca" />
+      <AffiliateCTA href={href} label="View Amazon.ca price" asin={asin} placement="where-to-buy" />
     )}
   </div>
 </div>

@@ -13,4 +13,6 @@ export const PRODUCT_DECISIONS: Record<string,{reason:string;caution:string;avoi
  B0C3M9WBQF:{reason:'Our budget pick under C$50.',caution:'Check the seller and warranty terms rather than assuming brand support.'},
  B09JZ18GLJ:{reason:'Our lightweight pick in the buying guide.',caution:'Weight has not yet been independently bench-measured.'},
  B0CFQ3R4CQ:{reason:'Our buying-guide pick from a legacy brand.',caution:'Compare the model details and current warranty before buying.'},
+ B07NF1CLMQ:{reason:'A compact, folding budget backup in our travel guide.',caution:'Dual voltage is unverified in our listing data. Confirm the exact input range before international use.'},
+ B0B15P7SDS:{reason:'A mid-price compact home option in our travel guide.',caution:'Not marketed as dual voltage in our listing data. Do not rely on it abroad without checking the exact unit.'},
 };
