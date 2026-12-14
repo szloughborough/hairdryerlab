@@ -1,6 +1,6 @@
 # Project rules and resolved decisions
 
-Decision date: 2026-12-14. User approved the rule-audit recommendations. Baseline: production commit `8ca58f9`; implementation branch `codex/project-rule-alignment`. This branch is local and is not a production release.
+Decision date: 2026-12-14. User approved the rule-audit recommendations. Baseline: production commit `8ca58f9`; implementation branch `codex/project-rule-alignment`. This decision record was written during local validation; subsequent release authorization is recorded below.
 
 ## Authority and skills
 
@@ -30,3 +30,8 @@ Load production GA4/Clarity only on the approved production hosts, never on loca
 Check the **published HTML**, not only MDX: routes, H1/canonical uniqueness, FAQ identity, affiliate coverage, IDs and internal fragments. Include representative mobile/desktop rendering, keyboard focus, filter-empty-reset and event payloads. Physical devices, screen readers, GA4 receipt and field performance remain unverified until actually exercised; do not claim certification or CRO uplift.
 
 Full-page screenshots belong to the reviewed commit and are recorded by route/viewport. Historical Phase 1/2 evidence remains historical. DESIGN-QA.md distinguishes build/static checks, actual browser tests and pending external validation.
+
+
+## Release authorization — 2026-12-14
+
+After reviewing local completion, the user explicitly requested GitHub and Cloudflare publishing. This supersedes the earlier local-only scope for the accepted changes in content commit303b074. Preserve the prior production rollback point8ca58f9; verify the exact deployed Git SHA in Cloudflare and the public site. This does not authorize unrelated GA4 account changes.

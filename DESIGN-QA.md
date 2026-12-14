@@ -1,6 +1,6 @@
 # Design QA — 项目规则整改 2026-12-14
 
-状态：本地实施与验证；未推送、未部署。分支 `codex/project-rule-alignment`，生产回滚参照 `8ca58f9`（2026-12-12 最后确认发布版本，本轮没有重新发布）。此前 Phase 2 记录归档于 screenshots/evidence/DESIGN-QA-before-rules-2026-12-14.md，不将历史分数当作本轮通过证明。
+状态：内容提交 `303b074` 已完成本地实施与验证，2026-12-14 用户已授权 GitHub / Cloudflare 发布。本文件记录发布前验收，实时部署结果以 Cloudflare 构建记录为准。分支 `codex/project-rule-alignment`，生产回滚参照 `8ca58f9`（2026-12-12 最后确认发布版本，本轮没有重新发布）。此前 Phase 2 记录归档于 screenshots/evidence/DESIGN-QA-before-rules-2026-12-14.md，不将历史分数当作本轮通过证明。
 
 ## 自动检查
 
@@ -39,4 +39,4 @@
 
 八维目录的Discussion available仅表示存在相关章节，不代表结论充分、更不表示完成测量。未找到独立章节的项标为Not separately assessed；台架测量仍Not completed。覆盖CSV是内容位置与缺口清单，不是证据来源审计或实测完成证明。
 
-GA4平台接收/关键事件设置、真实订单/佣金、物理设备触控、NVDA/VoiceOver、完整浏览器缩放、真实慢网Lighthouse和现场CWV尚未验证。本任务没有部署、修改生产同意策略或进行账号端操作；不承诺SEO或CRO提升。
+GA4平台接收/关键事件设置、真实订单/佣金、物理设备触控、NVDA/VoiceOver、完整浏览器缩放、真实慢网Lighthouse和现场CWV尚未验证。本轮本地验收没有修改生产同意策略或进行账号端操作；随后用户已单独授权 GitHub / Cloudflare 发布；不承诺SEO或CRO提升。
