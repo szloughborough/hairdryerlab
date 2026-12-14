@@ -1,6 +1,6 @@
 # Hair Dryer Lab
 
-> 现行规则入口为 [AGENTS.md](AGENTS.md) 与 [PROJECT-RULES.md](PROJECT-RULES.md)。生产已于 2026-12-12 发布至 `8ca58f9`；2026-12-14 规则整改在 `codex/project-rule-alignment` 本地分支，尚未发布。现行视觉以 DESIGN.md 为准。
+> 现行规则入口为 [AGENTS.md](AGENTS.md) 与 [PROJECT-RULES.md](PROJECT-RULES.md)。生产已于 2026-12-12 发布至 `8ca58f9`；2026-12-14 规则整改内容提交为 `303b074`，用户已授权同步 GitHub 与 Cloudflare；部署结果以 Cloudflare 构建记录为准。现行视觉以 DESIGN.md 为准。
 
 面向加拿大市场的吹风机评测站。内容建立在 **8,261 条 Amazon.ca 评测的编码分析（93.1% 为 verified purchases）**
 与 listing 数据之上，不编造实测数值。站点用 Astro 构建为纯静态产物。
