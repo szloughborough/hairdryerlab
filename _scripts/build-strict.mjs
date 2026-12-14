@@ -22,4 +22,11 @@ const child = spawn(process.execPath, [resolve(siteDir, 'node_modules/astro/astr
   env: { ...process.env, AFFILIATE_STRICT: '1' },
 });
 
-child.on('exit', (code) => process.exit(code ?? 1));
+child.on('exit', (code) => {
+  if(code!==0){process.exit(code??1);return;}
+  const gate=spawn(process.env.HDL_PYTHON||'python',[resolve(here,'published_gate.py')],{
+    cwd:resolve(here,'..'),stdio:'inherit',env:process.env,
+  });
+  gate.on('error',error=>{console.error('Published HTML gate could not run. Install requirements-qa.txt and set HDL_PYTHON if needed.',error.message);process.exit(1);});
+  gate.on('exit',result=>process.exit(result??1));
+});

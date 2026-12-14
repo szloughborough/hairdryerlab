@@ -1,0 +1,10 @@
+---
+interface Props {items:{label:string;href?:string;status:string}[];}
+const {items}=Astro.props;
+---
+<details class="evidence-coverage">
+  <summary>Eight buying checks: evidence &amp; gaps</summary>
+  <p>These are article topics, not test scores. A discussion can use review analysis or manufacturer/listing information; it does not establish measured performance. Bench testing is not complete.</p>
+  <dl>{items.map(item=><div><dt>{item.label}</dt><dd>{item.href ? <a href={item.href}>{item.status}</a> : item.status}</dd></div>)}</dl>
+  <p>For details not assessed here, verify the exact model and seller before buying. <a href="/how-we-test/">Research and test limitations</a>.</p>
+</details>

@@ -1,0 +1,70 @@
+[
+  {
+    "test": "local-host-isolation",
+    "gtag": "undefined",
+    "clarity": "undefined",
+    "thirdPartyScripts": 0,
+    "filtersClosed": true
+  },
+  {
+    "test": "filtered-sets",
+    "rows": [
+      "B07NF1CLMQ",
+      "B0B15P7SDS"
+    ],
+    "chart": [
+      "B07NF1CLMQ",
+      "B0B15P7SDS"
+    ]
+  },
+  {
+    "test": "empty",
+    "count": "0 models",
+    "chartHidden": true
+  },
+  {
+    "test": "keyboard-detail",
+    "active": "SUMMARY",
+    "open": true
+  },
+  {
+    "test": "intro",
+    "words": 129,
+    "open": true,
+    "verification": "settled native toggle state"
+  },
+  {
+    "test": "three-affiliate-placements",
+    "events": [
+      {
+        "page_path": "/hair-types/travel-hair-dryer/",
+        "affiliate_asin": "B0F8QH8XHV",
+        "affiliate_placement": "roster",
+        "retailer": "Amazon.ca",
+        "link_domain": "www.amazon.ca",
+        "link_url": "https://www.amazon.ca/dp/B0F8QH8XHV"
+      },
+      {
+        "page_path": "/hair-types/travel-hair-dryer/",
+        "affiliate_asin": "B0F8QH8XHV",
+        "affiliate_placement": "article-body",
+        "retailer": "Amazon.ca",
+        "link_domain": "www.amazon.ca",
+        "link_url": "https://www.amazon.ca/dp/B0F8QH8XHV"
+      },
+      {
+        "page_path": "/hair-types/travel-hair-dryer/",
+        "affiliate_asin": "B0F8QH8XHV",
+        "affiliate_placement": "where-to-buy",
+        "retailer": "Amazon.ca",
+        "link_domain": "www.amazon.ca",
+        "link_url": "https://www.amazon.ca/dp/B0F8QH8XHV"
+      }
+    ]
+  },
+  {
+    "test": "font-pressure-390",
+    "client": 375,
+    "scroll": 375
+  }
+]

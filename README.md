@@ -1,13 +1,13 @@
 # Hair Dryer Lab
 
-> Phase 2本地改造：现行设计以根目录`DESIGN.md`为准，品牌v1.0文档是历史参考。实施分支`redesign/decision-workbench`，生产基线`main:a003c47`。变更与QA见`DESIGN-COMPARISON.md`；尚未push或部署。Public Sans为本地托管，授权随字体保存。
+> 现行规则入口为 [AGENTS.md](AGENTS.md) 与 [PROJECT-RULES.md](PROJECT-RULES.md)。生产已于 2026-12-12 发布至 `8ca58f9`；2026-12-14 规则整改在 `codex/project-rule-alignment` 本地分支，尚未发布。现行视觉以 DESIGN.md 为准。
 
-面向加拿大市场的吹风机评测站。内容建立在 **8,261 条已验证 Amazon.ca 评测的编码分析**
+面向加拿大市场的吹风机评测站。内容建立在 **8,261 条 Amazon.ca 评测的编码分析（93.1% 为 verified purchases）**
 与 listing 数据之上，不编造实测数值。站点用 Astro 构建为纯静态产物。
 
 - 生产域名：`https://hairdryerlab.ca`（在 `site/src/data/site.ts` 的 `SITE_URL` 配置）
 - 语言：`en-CA`
-- 产出：45 个页面 / 44 篇文章
+- 产出：45 个 HTML 页面 / 43 篇发布内容（另有 1 篇未发布旧草稿）
 
 ---
 
@@ -143,7 +143,7 @@ git commit -m "content: ..." && git push
 
 ## 品牌规范
 
-**所有站点改动必须遵循 `deliverables/品牌规范-HairDryerLab-v1.0.md`。**
+**所有站点改动遵循 PROJECT-RULES.md 与现行 DESIGN.md；品牌 v1.0 是历史参考，未被新裁决覆盖的证据与商业完整性要求继续有效。**
 
 落地情况与逐条对照见 `deliverables/品牌规范落地对照表.md`。
 
@@ -162,7 +162,7 @@ git commit -m "content: ..." && git push
 
 ---
 
-## 已知的上线待办
+## 尚需业务／外部验证
 
 - [ ] `editorial@hairdryerlab.ca` 邮箱必须在域名邮箱服务商创建
       （出现于 12 个页面、26 个联系链接，且是 Privacy / Terms 里的法定联系方式）
@@ -171,3 +171,23 @@ git commit -m "content: ..." && git push
 - [ ] Amazon Associates 账号需在 180 天内产生首笔合格销售
 - [ ] 台架实测数据（Lab Test Card 目前全部显示 `Not yet tested`）
 - [ ] 自有产品摄影（当前 215 张商品图全部直链 Amazon CDN）
+
+
+## 当前规则整改与发布门禁（2026-12-14）
+
+在仓库根目录执行：
+
+```bash
+python -m pip install -r requirements-qa.txt
+python _scripts/sync_content.py
+pnpm --dir site build:strict
+node _scripts/test_article_content.mjs
+node _scripts/test_analytics_runtime.mjs
+python _scripts/published_gate.py --output analysis/published-gate.json
+```
+
+`build:strict` 现在在 Astro 构建后自动运行发布 HTML 门禁；缺少 Python/BeautifulSoup 时必须明确失败，而不是跳过。可通过 `HDL_PYTHON` 指定解释器。parse5 7.3.0 已在 package.json 与锁文件中声明为直接依赖，未升级现有解析器。
+
+FAQ schema 从最终正文生成；frontmatter faq 仅为历史档案，不再是第二份发布答案真源。正文联盟链接与卡片同样输出型号与位置归因。价格快照仍为 2026-10-02，不因 UI/文案修改而更新。
+
+当前验收见 DESIGN-QA.md、BUILD-STATUS.md 与 screenshots/rules-2026-12-14/。更早的截图和分数只能证明其当时版本。旧草稿 `draft:true` 不在发布门禁范围，不能把它当已发布缺陷，也不能靠它掩盖发布页错误。

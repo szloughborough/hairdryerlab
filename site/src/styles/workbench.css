@@ -344,3 +344,21 @@ td strong {color:inherit}
  .price-picture>summary span{display:block;margin-top:3px}
  .price-picture-scale{margin-left:0}
 }
+
+/* Rules alignment: optional research context is available before selection. */
+.article-intro{margin:0 0 16px;border-bottom:1px solid var(--line);font-size:15px}
+.article-intro>summary,.roster-filter-panel>summary{cursor:pointer;min-height:44px;padding:10px 0;color:var(--ink);font-weight:600;box-sizing:border-box}
+.article-intro>div{max-width:75ch;padding-bottom:12px}
+.article-intro p{font-size:15px;margin:8px 0 12px}
+.roster-filter-panel{margin-bottom:12px}
+.roster-filter-panel .roster-filters{border-top:0;padding-top:8px}
+@media(max-width:760px){.roster-note{margin-bottom:12px;font-size:13px}.product-roster{margin-top:20px}.roster-row{gap:12px}.roster-row>.decision-signals{gap:8px}.roster-row .pick-evidence summary{min-height:32px}.roster-row .roster-price{flex-direction:row;align-items:baseline;gap:12px}.roster-filter-panel>summary{font-size:14px}.retailer-check{font-size:12px;padding:8px 12px}}
+
+.evidence-coverage{margin:24px 0;border-block:1px solid var(--line);padding:8px 0;font-size:14px}
+.evidence-coverage summary{min-height:44px;padding:10px 0;box-sizing:border-box;font-weight:600;cursor:pointer;color:var(--ink)}
+.evidence-coverage>p{max-width:75ch;font-size:13px;color:var(--muted)}
+.evidence-coverage dl{margin:16px 0}
+.evidence-coverage dl>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;border-bottom:1px solid var(--line);padding:10px 0}
+.evidence-coverage dt{font-weight:600}.evidence-coverage dd{margin:0;color:var(--muted)}
+
+.feature-comparison>summary{font-weight:600;color:var(--ink);cursor:pointer;min-height:44px;padding:10px 0;box-sizing:border-box}.feature-comparison{margin:16px 0;border-bottom:1px solid var(--line)}

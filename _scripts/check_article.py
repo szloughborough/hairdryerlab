@@ -137,7 +137,7 @@ faq_block = body[faq_anchor:] if faq_anchor is not None else ''
 qs = re.findall(r'(?m)^\*\*(.+?\?)\*\*\s*$', faq_block)
 R(f'  FAQ 条数 = {len(qs)}  {ok(len(qs) >= 5)}   (要求 >=5)')
 fm_faq = len(re.findall(r'(?m)^\s*-\s*q:', fm))
-R(f'  frontmatter faq 条数 = {fm_faq}  {ok(fm_faq == len(qs))}   (须与正文一致)')
+R(f'  legacy frontmatter faq 条数 = {fm_faq}（仅存档；发布 schema 从实际正文生成）')
 if qs:
     lens = []
     for q in qs:

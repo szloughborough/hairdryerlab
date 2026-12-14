@@ -1,0 +1,9 @@
+{
+  "pages": 45,
+  "protected_errors": [],
+  "expected_changed_page_counts": {
+    "meta": 8,
+    "schemas": 21
+  },
+  "allowed_changes": "FAQ from visible body; modified dates for corrected update-policy copy"
+}

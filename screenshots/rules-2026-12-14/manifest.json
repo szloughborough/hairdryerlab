@@ -1,0 +1,1223 @@
+[
+  {
+    "name": "home",
+    "route": "/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "height": 3906,
+    "h1": 1,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/home-1440.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/home-1440-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/home-1440-tile-2000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "home",
+    "route": "/",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "height": 5270,
+    "h1": 1,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/home-768.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/home-768-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/home-768-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/home-768-tile-4000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "home",
+    "route": "/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "height": 6630,
+    "h1": 1,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/home-390.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/home-390-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/home-390-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/home-390-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/home-390-tile-6000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "travel",
+    "route": "/hair-types/travel-hair-dryer/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "height": 14516,
+    "h1": 1,
+    "ctaY": 952.234375,
+    "filterOpen": true,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-1440.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-1440-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-1440-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-1440-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-1440-tile-6000.png"
+      },
+      {
+        "y": 8000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-1440-tile-8000.png"
+      },
+      {
+        "y": 10000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-1440-tile-10000.png"
+      },
+      {
+        "y": 12000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-1440-tile-12000.png"
+      },
+      {
+        "y": 14000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-1440-tile-14000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "travel",
+    "route": "/hair-types/travel-hair-dryer/",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "height": 15667,
+    "h1": 1,
+    "ctaY": 1170.6875,
+    "filterOpen": true,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-768.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-768-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-768-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-768-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-768-tile-6000.png"
+      },
+      {
+        "y": 8000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-768-tile-8000.png"
+      },
+      {
+        "y": 10000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-768-tile-10000.png"
+      },
+      {
+        "y": 12000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-768-tile-12000.png"
+      },
+      {
+        "y": 14000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-768-tile-14000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "travel",
+    "route": "/hair-types/travel-hair-dryer/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "height": 21285,
+    "h1": 1,
+    "ctaY": 1326.015625,
+    "filterOpen": false,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-390.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-390-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-390-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-390-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-390-tile-6000.png"
+      },
+      {
+        "y": 8000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-390-tile-8000.png"
+      },
+      {
+        "y": 10000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-390-tile-10000.png"
+      },
+      {
+        "y": 12000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-390-tile-12000.png"
+      },
+      {
+        "y": 14000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-390-tile-14000.png"
+      },
+      {
+        "y": 16000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-390-tile-16000.png"
+      },
+      {
+        "y": 18000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-390-tile-18000.png"
+      },
+      {
+        "y": 20000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/travel-390-tile-20000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "review",
+    "route": "/reviews/laifen/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "height": 17776,
+    "h1": 1,
+    "ctaY": 1066.21875,
+    "filterOpen": true,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-1440.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-1440-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-1440-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-1440-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-1440-tile-6000.png"
+      },
+      {
+        "y": 8000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-1440-tile-8000.png"
+      },
+      {
+        "y": 10000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-1440-tile-10000.png"
+      },
+      {
+        "y": 12000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-1440-tile-12000.png"
+      },
+      {
+        "y": 14000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-1440-tile-14000.png"
+      },
+      {
+        "y": 16000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-1440-tile-16000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "review",
+    "route": "/reviews/laifen/",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "height": 18794,
+    "h1": 1,
+    "ctaY": 1350.9375,
+    "filterOpen": true,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-768.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-768-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-768-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-768-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-768-tile-6000.png"
+      },
+      {
+        "y": 8000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-768-tile-8000.png"
+      },
+      {
+        "y": 10000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-768-tile-10000.png"
+      },
+      {
+        "y": 12000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-768-tile-12000.png"
+      },
+      {
+        "y": 14000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-768-tile-14000.png"
+      },
+      {
+        "y": 16000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-768-tile-16000.png"
+      },
+      {
+        "y": 18000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-768-tile-18000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "review",
+    "route": "/reviews/laifen/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "height": 25977,
+    "h1": 1,
+    "ctaY": 1688.046875,
+    "filterOpen": false,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-390.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-390-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-390-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-390-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-390-tile-6000.png"
+      },
+      {
+        "y": 8000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-390-tile-8000.png"
+      },
+      {
+        "y": 10000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-390-tile-10000.png"
+      },
+      {
+        "y": 12000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-390-tile-12000.png"
+      },
+      {
+        "y": 14000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-390-tile-14000.png"
+      },
+      {
+        "y": 16000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-390-tile-16000.png"
+      },
+      {
+        "y": 18000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-390-tile-18000.png"
+      },
+      {
+        "y": 20000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-390-tile-20000.png"
+      },
+      {
+        "y": 22000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-390-tile-22000.png"
+      },
+      {
+        "y": 24000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/review-390-tile-24000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "compare",
+    "route": "/comparisons/laifen-vs-dyson/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "height": 19460,
+    "h1": 1,
+    "ctaY": 1463.59375,
+    "filterOpen": true,
+    "featureOpen": true,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-1440.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-1440-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-1440-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-1440-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-1440-tile-6000.png"
+      },
+      {
+        "y": 8000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-1440-tile-8000.png"
+      },
+      {
+        "y": 10000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-1440-tile-10000.png"
+      },
+      {
+        "y": 12000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-1440-tile-12000.png"
+      },
+      {
+        "y": 14000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-1440-tile-14000.png"
+      },
+      {
+        "y": 16000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-1440-tile-16000.png"
+      },
+      {
+        "y": 18000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-1440-tile-18000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "compare",
+    "route": "/comparisons/laifen-vs-dyson/",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "height": 20548,
+    "h1": 1,
+    "ctaY": 1908.59375,
+    "filterOpen": true,
+    "featureOpen": true,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-768.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-768-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-768-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-768-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-768-tile-6000.png"
+      },
+      {
+        "y": 8000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-768-tile-8000.png"
+      },
+      {
+        "y": 10000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-768-tile-10000.png"
+      },
+      {
+        "y": 12000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-768-tile-12000.png"
+      },
+      {
+        "y": 14000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-768-tile-14000.png"
+      },
+      {
+        "y": 16000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-768-tile-16000.png"
+      },
+      {
+        "y": 18000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-768-tile-18000.png"
+      },
+      {
+        "y": 20000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-768-tile-20000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "compare",
+    "route": "/comparisons/laifen-vs-dyson/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "height": 28056,
+    "h1": 1,
+    "ctaY": 1729.46875,
+    "filterOpen": false,
+    "featureOpen": false,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390-tile-6000.png"
+      },
+      {
+        "y": 8000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390-tile-8000.png"
+      },
+      {
+        "y": 10000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390-tile-10000.png"
+      },
+      {
+        "y": 12000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390-tile-12000.png"
+      },
+      {
+        "y": 14000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390-tile-14000.png"
+      },
+      {
+        "y": 16000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390-tile-16000.png"
+      },
+      {
+        "y": 18000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390-tile-18000.png"
+      },
+      {
+        "y": 20000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390-tile-20000.png"
+      },
+      {
+        "y": 22000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390-tile-22000.png"
+      },
+      {
+        "y": 24000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390-tile-24000.png"
+      },
+      {
+        "y": 26000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390-tile-26000.png"
+      },
+      {
+        "y": 28000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/compare-390-tile-28000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "methods",
+    "route": "/how-we-test/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "height": 16249,
+    "h1": 1,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-1440.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-1440-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-1440-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-1440-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-1440-tile-6000.png"
+      },
+      {
+        "y": 8000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-1440-tile-8000.png"
+      },
+      {
+        "y": 10000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-1440-tile-10000.png"
+      },
+      {
+        "y": 12000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-1440-tile-12000.png"
+      },
+      {
+        "y": 14000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-1440-tile-14000.png"
+      },
+      {
+        "y": 16000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-1440-tile-16000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "methods",
+    "route": "/how-we-test/",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "height": 16125,
+    "h1": 1,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-768.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-768-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-768-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-768-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-768-tile-6000.png"
+      },
+      {
+        "y": 8000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-768-tile-8000.png"
+      },
+      {
+        "y": 10000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-768-tile-10000.png"
+      },
+      {
+        "y": 12000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-768-tile-12000.png"
+      },
+      {
+        "y": 14000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-768-tile-14000.png"
+      },
+      {
+        "y": 16000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-768-tile-16000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "methods",
+    "route": "/how-we-test/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "height": 25346,
+    "h1": 1,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-390.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-390-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-390-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-390-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-390-tile-6000.png"
+      },
+      {
+        "y": 8000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-390-tile-8000.png"
+      },
+      {
+        "y": 10000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-390-tile-10000.png"
+      },
+      {
+        "y": 12000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-390-tile-12000.png"
+      },
+      {
+        "y": 14000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-390-tile-14000.png"
+      },
+      {
+        "y": 16000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-390-tile-16000.png"
+      },
+      {
+        "y": 18000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-390-tile-18000.png"
+      },
+      {
+        "y": 20000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-390-tile-20000.png"
+      },
+      {
+        "y": 22000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-390-tile-22000.png"
+      },
+      {
+        "y": 24000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/methods-390-tile-24000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "directory",
+    "route": "/reviews/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "height": 3102,
+    "h1": 1,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/directory-1440.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/directory-1440-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/directory-1440-tile-2000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "directory",
+    "route": "/reviews/",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "height": 3368,
+    "h1": 1,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/directory-768.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/directory-768-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/directory-768-tile-2000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "directory",
+    "route": "/reviews/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "height": 4382,
+    "h1": 1,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/directory-390.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/directory-390-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/directory-390-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/directory-390-tile-4000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "contact",
+    "route": "/contact/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "height": 6675,
+    "h1": 1,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-1440.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-1440-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-1440-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-1440-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-1440-tile-6000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "contact",
+    "route": "/contact/",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "height": 6895,
+    "h1": 1,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-768.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-768-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-768-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-768-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-768-tile-6000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "contact",
+    "route": "/contact/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "height": 9849,
+    "h1": 1,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-390.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-390-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-390-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-390-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-390-tile-6000.png"
+      },
+      {
+        "y": 8000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/contact-390-tile-8000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "author",
+    "route": "/authors/hair-dryer-lab-editorial/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "height": 6221,
+    "h1": 1,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-1440.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-1440-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-1440-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-1440-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-1440-tile-6000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "author",
+    "route": "/authors/hair-dryer-lab-editorial/",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "height": 6326,
+    "h1": 1,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-768.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-768-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-768-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-768-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-768-tile-6000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  },
+  {
+    "name": "author",
+    "route": "/authors/hair-dryer-lab-editorial/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "height": 9407,
+    "h1": 1,
+    "productionRequests": 0,
+    "brokenImages": 0,
+    "path": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-390.png",
+    "tiles": [
+      {
+        "y": 0,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-390-tile-0.png"
+      },
+      {
+        "y": 2000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-390-tile-2000.png"
+      },
+      {
+        "y": 4000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-390-tile-4000.png"
+      },
+      {
+        "y": 6000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-390-tile-6000.png"
+      },
+      {
+        "y": 8000,
+        "file": "H:/codex/hairdryingnote/screenshots/rules-2026-12-14/author-390-tile-8000.png"
+      }
+    ],
+    "baseline_commit": "8ca58f9",
+    "branch": "codex/project-rule-alignment",
+    "source_sha256": {
+      "site/src/layouts/Article.astro": "21e301da24906142d9da5fc78750cbb1eb1db3ece55c5990f4a173ad1b7e2568",
+      "site/src/components/ProductRoster.astro": "3c6b3334a9a5eb8bf78c4d25d23c6bf8abc67bed5d7192a2a34f7fe7a0a7c39b",
+      "site/src/styles/workbench.css": "b514e79ea9da8bc6a6340aca9ff9f068bcc1f8936ba2b3756ca0b4d31a105a74",
+      "site/src/components/Analytics.astro": "48ca6bc9d191f37370ead2d425d0e93f237040d17e69a889435641f4f58594e8"
+    }
+  }
+]

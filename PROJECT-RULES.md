@@ -1,0 +1,32 @@
+# Project rules and resolved decisions
+
+Decision date: 2026-12-14. User approved the rule-audit recommendations. Baseline: production commit `8ca58f9`; implementation branch `codex/project-rule-alignment`. This branch is local and is not a production release.
+
+## Authority and skills
+
+Order: latest user request → this dated decision record → PRODUCT.md and current DESIGN.md → applicable project content/SEO standards → skill defaults → historical examples. Preserve independent-publisher identity, evidence attribution and affiliate disclosure. Do not import brand-store URL, voice or disclosure policies.
+
+Use Impeccable plugin **4.13.8** at the installed plugin skill path, not global 4.12.0. Use website-design-standards and website-seo-standards only within the approved business/SEO scope. Do not vendor duplicate skills into this repository. AGENTS.md is the project entry point.
+
+## Presentation decisions
+
+- Keep approved Public Sans, green/berry palette, large contained product images and explicit Amazon.ca CTA wording. The old Manrope/Inter, navy/coral and 64–80px image examples are historical.
+- H1 is followed by a concise answer, not a mandatory 100-word block. The complete existing editorial introduction is available in an accessible native disclosure **before product selection**, without removing content. The old 90–110-word requirement remains a drafting guideline, not a rendered short-conclusion length requirement.
+- Phone: keep price/brand filters and historical-price visualization optional; keep model-specific voltage and purchase caveats visible. Avoid duplicate purchase-only destinations for detail links.
+- FAQ: published editorial articles require at least five researched questions; pillar/buying-list targets are 5–8. Legal/trust pages retain their existing useful questions. Do not create filler questions to satisfy a universal exactly-five recipe. New questions need source records.
+- FAQ machine-readable answers are derived from the same rendered body nodes as visible answers, not independently maintained frontmatter copies. Legacy frontmatter remains archival during migration; publishing tests compare the actual HTML.
+- Each commercial page records eight buying dimensions. An explicit unknown is valid; a topic mention is not proof of a completed measurement. Never transform planned tests into measured claims.
+
+## Data and commercial safeguards
+
+Price/rating snapshot remains **2026-10-02**, unless a real re-check supplies evidence. Updating article copy or UI does not update the data date. No monthly refresh promise is made without an established process.
+
+Preserve original exact ASINs and all affiliate href/rel/target values. Track every sponsored entrance with model and placement where known; do not invent ASIN mappings. A custom affiliate event and GA4 generic outbound click must not be added together as separate conversions.
+
+Load production GA4/Clarity only on the approved production hosts, never on local/static preview hosts. Existing production consent policy is unchanged; policy decisions and account-side GA4 event verification remain separate.
+
+## Verification and unresolved business evidence
+
+Check the **published HTML**, not only MDX: routes, H1/canonical uniqueness, FAQ identity, affiliate coverage, IDs and internal fragments. Include representative mobile/desktop rendering, keyboard focus, filter-empty-reset and event payloads. Physical devices, screen readers, GA4 receipt and field performance remain unverified until actually exercised; do not claim certification or CRO uplift.
+
+Full-page screenshots belong to the reviewed commit and are recorded by route/viewport. Historical Phase 1/2 evidence remains historical. DESIGN-QA.md distinguishes build/static checks, actual browser tests and pending external validation.

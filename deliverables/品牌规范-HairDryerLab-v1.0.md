@@ -1,3 +1,5 @@
+> **2026-12-14 规则修订：** 当前执行以 [PROJECT-RULES.md](../PROJECT-RULES.md)、PRODUCT.md 和 DESIGN.md 为准。旧字数、FAQ、CTA 和布局示例不覆盖已批准的裁决。
+
 # Hair Dryer Lab — Brand Guidelines
 
 > **本文件是全站唯一的品牌规范源（Source of Truth）。**

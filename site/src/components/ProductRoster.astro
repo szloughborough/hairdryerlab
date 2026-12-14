@@ -14,14 +14,14 @@ const brands=[...new Set(products.map(p=>p.brand))];
 <section class="product-roster" aria-labelledby="candidate-title" data-product-roster>
   <div class="section-heading"><h2 id="candidate-title">{comparison?'Compare the models':'Models at a glance'}</h2><a href="#where-to-buy">Retailer links</a></div>
   <p class="roster-note">{comparison?'Compare the exact models below, rather than treating every dryer from a brand as the same.':'Compare the exact models and observed prices.'} Figures checked {PRICE_CHECKED}.</p>
-  {products.length>3 && <div class="roster-filters" hidden>
+  {products.length>3 && <details class="roster-filter-panel" data-filter-panel hidden><summary>Filter by price or brand</summary><div class="roster-filters">
     <label>Price band <select data-budget><option value="all">All observed prices</option><option value="100">Under C$100</option><option value="150">Under C$150</option><option value="premium">C$150 and up</option></select></label>
     {brands.length>1 && <label>Brand <select data-brand><option value="all">All brands</option>{brands.map(b=><option value={b}>{b}</option>)}</select></label>}
     <button type="button" data-reset>Reset</button><span data-count role="status">{products.length} models</span>
-  </div>}
+  </div></details>}
   <p class="retailer-check"><strong>At Amazon.ca:</strong> confirm the current price, exact bundle, seller and warranty.</p>
   <div class="roster-list">
-    {products.map((p,index)=>{const image=PRODUCT_IMAGES[p.asin]; const record=PRODUCTS[p.asin];const href=resolveAffiliateUrl(p.affiliateUrl,p.asin);const decision=PRODUCT_DECISIONS[p.asin];const signal=PRODUCT_SIGNALS[p.asin];return <article id={`model-${p.asin}`} class="roster-row" data-price={p.priceCAD} data-brand={p.brand}>
+    {products.map((p,index)=>{const image=PRODUCT_IMAGES[p.asin]; const record=PRODUCTS[p.asin];const href=resolveAffiliateUrl(p.affiliateUrl,p.asin);const decision=PRODUCT_DECISIONS[p.asin] ?? {reason:"This exact model is included in this article; a separate compact recommendation summary has not yet been assessed.",caution:"Bench testing is incomplete. Verify the exact model, voltage, attachments, seller and warranty before buying.",avoid:false};const signal=PRODUCT_SIGNALS[p.asin];return <article id={`model-${p.asin}`} class="roster-row" data-price={p.priceCAD} data-brand={p.brand}>
       <div class="roster-image">{image&&<img src={image.image} srcset={productImageSrcset(image.image)} sizes="(max-width:760px) 120px, (max-width:1190px) 144px, 176px" alt={image.imageAlt} width="600" height="600" loading={index===0?'eager':'lazy'} decoding="async" />}</div>
       <div class="roster-model"><h3><a href={`#details-${p.asin}`} data-model-details>{p.name}</a></h3><p>{p.brand} · {p.rating.toFixed(1)}★ from {p.ratingCount.toLocaleString('en-CA')} Amazon.ca ratings</p></div>{decision && <div class:list={['model-decision','decision-signals',{'not-recommended':decision.avoid}]}>
         {signal && <div class="fit-signal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6" /></svg><div><span>{decision.avoid?'Editorial verdict':'Best suited to'}</span><strong>{signal.fit}</strong></div></div>}
@@ -45,7 +45,7 @@ const brands=[...new Set(products.map(p=>p.brand))];
       const detail=document.getElementById(link.hash.slice(1)) as HTMLDetailsElement|null;
       if(detail){event.preventDefault();detail.open=true;history.replaceState(null,'',link.hash);detail.scrollIntoView({block:'nearest'});detail.querySelector('summary')?.focus({preventScroll:true});}
     }));
-    const controls=root.querySelector<HTMLElement>('.roster-filters');if(!controls)return;controls.hidden=false;
+    const controls=root.querySelector<HTMLDetailsElement>('[data-filter-panel]');if(!controls)return;controls.hidden=false;controls.open=window.matchMedia('(min-width:761px)').matches;
     const budget=root.querySelector<HTMLSelectElement>('[data-budget]')!,brand=root.querySelector<HTMLSelectElement>('[data-brand]');
     const rows=Array.from(root.querySelectorAll<HTMLElement>('.roster-row'));
     const update=()=>{let count=0;rows.forEach(row=>{

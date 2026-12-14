@@ -137,7 +137,7 @@ Header bar上限1360px，14px 32px内边距、最小76px；≤1190px启用折叠
 - **Header + Search**：品牌SVG、主导航、Menu和Search；链接最小44px，小屏导航48px。增强后提供展开状态、Escape关闭和焦点返回；搜索按标题/描述匹配已发布索引，最多显示12条，并提供加载、无结果和错误状态。无脚本保留导航，隐藏搜索入口。
 - **Buttons / Inputs**：商业CTA为深莓红白字、15px/700、10px 20px、最小46px；secondary透明底石墨绿边，hover转石墨绿白字。普通button/select最小44px，input最小46px、10px 14px。工作台声明focus-visible为3px focus色、offset4px；当前global.css中更高specificity的链接/button/summary规则保留2px action色、offset2px，input/select使用3px规则；按钮和CTA按下移动1px。当前没有独立disabled视觉变体，不能据此声称已实现。
 - **DecisionSummary**：适合与避开条件，默认两列、24px 28px、gap32px；商业开篇右栏为纵向分区、24px，小屏16px。比较页使用对应条件标题，不以第一产品代替双方结论。
-- **ProductRoster**：产品图、精确型号、历史Amazon.ca评分、推荐理由/Watch for、约价与卖家信息、Buying details和Check price。桌面80px/1fr/最少155px/150px、gap24px；≤1190px动作另起行；≤760px为64px图片+文字，行动保留在对应型号下。超过3件才显示增强过滤器，按历史价格及可用品牌过滤、Reset和role=status计数；无脚本显示全部产品。无结果提供恢复提示，待定联盟链接不显示购买CTA。第一购买动作前有14px、12px 16px浅薄荷retailer-check，提示核对型号、附件、电压、卖家、退货与保修。
+- **ProductRoster**：产品图、精确型号、历史Amazon.ca评分、推荐理由/Watch for、约价与卖家信息、Buying details和Check price。桌面176px/1fr/最少130px/150px、gap24px；≤1190px动作另起行；≤760px为120px图片+文字，行动保留在对应型号下。超过3件才显示增强过滤器，按历史价格及可用品牌过滤、Reset和role=status计数；无脚本显示全部产品。无结果提供恢复提示，待定联盟链接不显示购买CTA。第一购买动作前有14px、12px 16px浅薄荷retailer-check，提示核对型号、附件、电压、卖家、退货与保修。
 - **DecisionMatrix**：定义列表按决策维度组织，150px标签列+候选列，单元重复型号身份；≤760px标签独行、候选值两列。使用厂家特征与历史价格口径说明，不冒充实测。长正文原表格仍保留真实th和可键盘聚焦横向滚动区域。
 - **TopicDirectory**：已发布页面标题链接与说明，列表分隔；增强后显示本集合搜索、状态计数与无结果提示；无脚本保留全部条目。栏目原有正文和TOC完整保留在directory-background原生details中，summary为18px纵向padding，展开后保留24px底部间距。桌面搜索为label/input/status三列，≤760px单列。
 - **Chapter navigation / research details**：原生details/summary，桌面目录两列、手机一列。研究评分和未完成台架指标收在可展开区，保留Not yet tested；评分注释13px。信息只折叠呈现，不删除。
@@ -160,3 +160,13 @@ CTA背景过渡为.15s ease；尊重prefers-reduced-motion，关闭smooth scroll
 - **Don't** 虚构实测、专家、总分、实时价格或可用功能。
 - **Don't** 将历史Amazon.ca评分或评论失效时间写成本站测试分数或产品寿命。
 - **Don't** 为缩短页面删除正文、证据范围、准确商家目的地或联盟披露。
+
+
+## 2026-12-14 规则与组件补充（覆盖旧组件示例）
+
+- 图像：列表桌面176px，平板144px，手机120px；object-fit:contain，使用已验证360w/600w来源。首页240px高，手机120px宽/200px高。
+- 商业操作：View Amazon.ca price；roster、article-body、where-to-buy 的位置归因统一，保留原 href/rel/target。详情在卡内展开并聚焦 summary。
+- 文章开篇：H1 → 短结论 → 日期/披露/方法 → 可展开的完整原导语 → 产品选择。固定90–110词不适用于短结论。
+- 产品卡：图片/型号，适用方向、特定限制、电压状态，约价，明确商家动作。手机信息跨整行；价格/品牌筛选和研究价格图为原生details，手机默认折叠。
+- 八维证据目录标记讨论所在章节与未独立评估项，不生成评分或虚构测量。
+- FAQ 结构化数据由同一份渲染正文生成；具体规则与部署状态见 PROJECT-RULES.md、DESIGN-QA.md。

@@ -1,3 +1,4 @@
+import {AFFILIATE_PRODUCTS} from '../data/affiliate-products.mjs';
 /**
  * rehype 插件：把正文里的 {{affiliate_url_xxx}} 替换成真实推广链接。
  *
@@ -53,11 +54,17 @@ function isPending(href) {
  * 所以解析成功后必须真的加上——否则页面声明与实现不符
  * （FTC 背书指南 / 加拿大竞争法都要求披露商业关系）。
  */
-function markSponsored(node, resolvedHref) {
+function markSponsored(node, resolvedHref, originalHref) {
   if (!/^https?:/i.test(resolvedHref)) return;
   const props = node.properties || (node.properties = {});
   props.rel = ['sponsored', 'nofollow', 'noopener'];
   props.target = '_blank';
+  const token=originalHref?.match(/affiliate_url_[a-z0-9_]+/i)?.[0];
+  const product=AFFILIATE_PRODUCTS.find(p=>p.token===token);
+  props.dataAffiliateLink='';
+  props.dataPlacement='article-body';
+  props.dataAsin=product?.asin ?? resolvedHref.match(/\/dp\/([A-Z0-9]{10})/i)?.[1] ?? 'unspecified';
+  props.dataRetailer='Amazon.ca';
 }
 
 /**
@@ -97,7 +104,7 @@ function walk(node, file) {
             degradeToText(node);
           } else {
             props.href = after;
-            if (node.tagName === 'a') markSponsored(node, after);
+            if (node.tagName === 'a') markSponsored(node, after, before);
           }
         }
       }

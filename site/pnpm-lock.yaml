@@ -17,6 +17,9 @@ importers:
       astro:
         specifier: ^5.0.0
         version: 5.18.2(@types/node@24.19.0)(rollup@4.63.5)(typescript@5.9.3)
+      parse5:
+        specifier: 7.3.0
+        version: 7.3.0
       rehype-autolink-headings:
         specifier: ^7.1.0
         version: 7.1.0

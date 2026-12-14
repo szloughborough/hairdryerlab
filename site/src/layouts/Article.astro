@@ -5,6 +5,9 @@
  * §42 文章页结构顺序（面包屑 → H1 → 一行结论 → 披露 → 产品 → Best for/Skip if → Lab Test Card → 目录 → 正文）
  * §61 编辑元数据（作者 / 测试日期 / 更新日期 / 样品来源）
  */
+import {prepareArticleContent} from '../lib/article-content.mjs';
+import EvidenceCoverage from '../components/EvidenceCoverage.astro';
+import {buyingCoverage} from '../lib/evidence-coverage.mjs';
 import Base from './Base.astro';
 import DecisionMatrix from '../components/DecisionMatrix.astro';
 import DecisionSummary from '../components/DecisionSummary.astro';
@@ -82,6 +85,7 @@ const DEFAULT_LAB_METRICS = [
  * Product source: Analysis of 8,261 verified Amazon.ca reviews` —— 那句话既自相
  * 矛盾，又把研究方法错标成了商品来源。署名已由 AuthorBox 承担。
  */
+const article = prepareArticleContent(await Astro.slots.render('default'), isCommercial);
 const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested));
 ---
 <Base
@@ -101,7 +105,7 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
       published={d.published}
       updated={d.updated}
       author={d.author}
-      faq={d.faq}
+      faq={article.faq}
       products={d.products ?? []}
       breadcrumbs={crumbs}
     />
@@ -145,9 +149,10 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
       {d.source && <p class="meta-line meta-line--method">{d.source}</p>}
       </div>{isCommercial && <DecisionSummary bestFor={d.bestFor} skipIf={d.skipIf} comparison={comparison} />}</div>
 
+      {isCommercial && article.introHtml && <details class="article-intro"><summary>Quick buying advice &amp; research context</summary><div set:html={article.introHtml} /></details>}
       {directoryItems.length > 0 && <TopicDirectory items={directoryItems} />}
       {isCommercial && <>
-        {comparison && Boolean(quickComparison?.rows.length) && <DecisionMatrix columns={quickComparison.columns} rows={quickComparison.rows} />}
+        {comparison && Boolean(quickComparison?.rows.length) && <details class="feature-comparison"><summary>Compare key differences</summary><DecisionMatrix columns={quickComparison.columns} rows={quickComparison.rows} /></details>}
 
         {products.length > 0 && <ProductRoster products={products} comparison={comparison} />}
       </>}
@@ -158,10 +163,11 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
 
       {(entry.body?.includes('5.5') || d.verdict?.includes('5.5')) && <p class="sample-scope"><strong>Reading the failure statistics:</strong> the 5.5-month median is from 552 reviews that named a failure month, not from all 8,261 reviews and not an estimate of a typical dryer’s lifespan. <a href="/how-we-test/">See the sample limitations</a>.</p>}
       <article class="article-body">
-        <slot />
+        <Fragment set:html={article.html} />
       </article>
       </ContentFrame>
 
+      {isCommercial && <EvidenceCoverage items={buyingCoverage(headings)} />}
       {isCommercial && <details class="article-details"><summary>Research ratings and planned bench measurements</summary>{d.ratings?.length && <CategoryRatings items={d.ratings} />}<LabTestCard product={d.labTest?.product ?? d.h1} metrics={d.labTest?.metrics ?? DEFAULT_LAB_METRICS} tested={d.labTest?.tested} /></details>}
 
       {/*

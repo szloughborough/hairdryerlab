@@ -1,3 +1,5 @@
+> **2026-12-14 规则修订：** 当前执行以 [PROJECT-RULES.md](../PROJECT-RULES.md)、PRODUCT.md 和 DESIGN.md 为准。旧字数、FAQ、CTA 和布局示例不覆盖已批准的裁决。
+
 # 借鉴分析与 AI 搜索优化标准
 
 > 来源：`brand-website-skill-handoff-20260829.zip`（Codex/Claude Code 品牌站建设 skill 包）
