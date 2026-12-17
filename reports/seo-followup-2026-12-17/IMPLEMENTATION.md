@@ -1,3 +1,5 @@
+> Release authorization update2026-12-18: the user explicitly requested GitHub/Cloudflare publishing. Accepted content is733c631; artifact9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72. Existing local-only notes below describe the earlier implementation state. Remote build and public verification follow this authorization.
+
 # SEO复审整改完成记录 — 2026-12-17
 
 用户确认：“好的，继续优化你找到的问题”。基线e6e6f55；分支codex/seo-followup-2026-12-17。HTTPS配置已生效；网站内容和组件在本地完成，尚未推送或部署。本轮按affiliate-site-builder及项目指定Impeccable4.13.8实施，保留原URL、主关键词、产品数据、商家归因、分析配置与历史快照日期。

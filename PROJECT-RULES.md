@@ -50,3 +50,8 @@ After local SEO implementation and QA, the user explicitly requested “推送�
 ## Live audit follow-up approval — 2026-12-17
 
 User confirmed “好的，继续优化你找到的问题” for reports/seo-live-audit-2026-12-17/AUDIT.md. This permits the scoped HTTP→HTTPS correction and local content/component/QA fixes on codex/seo-followup-2026-12-17. Always Use HTTPS was changed off→on after checking the only proxied Web host; no www DNS, HSTS, analytics or unrelated rule changes. New website code is not deployed under this maintenance instruction. Preserve existing URLs, merchant triples, historical numbers and2026-10-02 snapshot. Correct sample→country/model extrapolation, including C$100 versus over-C$120 misclassification. Move only the six applicable FAQs after related/author; retain Laifen7. Bind existing questions to honest legacy research records, not fictional fresh queries. Ordinary listing source references are separate from existing attributed purchasing actions. See reports/seo-followup-2026-12-17/IMPLEMENTATION.md for current QA and limitations.
+
+
+## Follow-up release authorization — 2026-12-18
+
+After reviewing completion of the follow-up audit fixes, the user explicitly requested “推送到 GitHub 和 Cloudflare”. This authorizes publishing the accepted code on codex/seo-followup-2026-12-17 (content commits f8fc3c7 and733c631) to the existing GitHub main and hairdryerlab Worker. Preserve rollback code e6e6f55 and Worker version13a33006-f697-45c8-98b1-882fc80b9a09. HTTPS remains on; no additional domain or analytics-account changes are authorized. Actual remote build SHA and public HTML must be checked after pushing.

@@ -1,3 +1,5 @@
+> Release authorization update2026-12-18: the user explicitly requested GitHub/Cloudflare publishing. Accepted content is733c631; artifact9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72. Existing local-only notes below describe the earlier implementation state. Remote build and public verification follow this authorization.
+
 > Latest local follow-up:2026-12-17, codex/seo-followup-2026-12-17, artifact 9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72. Strict build and current QA passed. HTTPS correction is live; new website code is not pushed/deployed. See reports/seo-followup-2026-12-17/IMPLEMENTATION.md. Older release statements below are historical.
 
 > 最新发布记录（2026-12-17）：用户已授权发布；SEO代码b80e480已推送GitHub main并由Cloudflare成功部署。44个线上可索引HTML与验收产物逐字节一致，sitemap一致，404返回正确；Dreame手机实页无横向溢出，联盟入口及canonical保持。生产证据：reports/seo-2026-12-17/production-verification.json。以下未发布/提交阻断说明为历史记录。

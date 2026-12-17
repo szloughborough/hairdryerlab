@@ -1,6 +1,6 @@
 {
-  "stage": "local_qa_complete",
-  "status": "awaiting_owner_review_of_local_pages",
+  "stage": "release",
+  "status": "release_authorized_pending_remote_verification",
   "baseline_commit": "e6e6f55",
   "branch": "codex/seo-followup-2026-12-17",
   "approvals": {
@@ -10,6 +10,12 @@
       "confirmation": "好的，继续优化你找到的问题",
       "approved_report": "reports/seo-live-audit-2026-12-17/AUDIT.md",
       "approved_report_sha256": "707e3369d050abc8c8278447809fec8cd613548d7383faf66d139b3bb9dfb9e6"
+    },
+    "release": {
+      "by": "user",
+      "date": "2026-12-18",
+      "confirmation": "推送到 GitHub 和 Cloudflare",
+      "scope": "accepted SEO follow-up website code to existing GitHub main and Cloudflare Worker"
     }
   },
   "artifact_sha256": "9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72",
@@ -23,8 +29,9 @@
     "screenshots/after/seo-followup-2026-12-17/capture.json"
   ],
   "pending": [
-    "owner review of current local website changes",
-    "separate publishing authorization for new website code"
+    "GitHub main and implementation branch push",
+    "Cloudflare exact-SHA success",
+    "public HTML and representative browser verification"
   ],
   "hash_normalization": "Repository-required LF text. Source and manual-evidence byte hashes match Git-stored content; reader-facing artifact remains unchanged.",
   "final_save_date": "2026-12-18",
