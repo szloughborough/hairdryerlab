@@ -1,0 +1,1025 @@
+[
+  {
+    "url": "/reviews/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "height": 4096,
+    "h1": "Hair Dryer Reviews by Brand",
+    "h2": [
+      "Browse hair dryer reviews by brand",
+      "Hair dryer reviews by brand",
+      "How our reviews are structured",
+      "What we check for every review",
+      "Reviews we know are missing",
+      "Hair dryer reviews: frequently asked questions"
+    ],
+    "images": [],
+    "analytics": 0,
+    "name": "reviews-1440",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/reviews-1440-full.png"
+  },
+  {
+    "url": "/reviews/",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "height": 4435,
+    "h1": "Hair Dryer Reviews by Brand",
+    "h2": [
+      "Browse hair dryer reviews by brand",
+      "Hair dryer reviews by brand",
+      "How our reviews are structured",
+      "What we check for every review",
+      "Reviews we know are missing",
+      "Hair dryer reviews: frequently asked questions"
+    ],
+    "images": [],
+    "analytics": 0,
+    "name": "reviews-768",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/reviews-768-full.png"
+  },
+  {
+    "url": "/reviews/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "height": 6409,
+    "h1": "Hair Dryer Reviews by Brand",
+    "h2": [
+      "Browse hair dryer reviews by brand",
+      "Hair dryer reviews by brand",
+      "How our reviews are structured",
+      "What we check for every review",
+      "Reviews we know are missing",
+      "Hair dryer reviews: frequently asked questions"
+    ],
+    "images": [],
+    "analytics": 0,
+    "name": "reviews-390",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/reviews-390-full.png"
+  },
+  {
+    "url": "/reviews/laifen/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "height": 18238,
+    "h1": "Laifen Hair Dryer Review: 6 Models Compared",
+    "h2": [
+      "Compare Laifen hair dryers",
+      "Laifen hair dryer models compared",
+      "1. Laifen Air — the best Laifen for most people",
+      "2. Laifen SE Lite — the Laifen with the most Canadian reviews",
+      "3. Laifen Air Diffuser — the best-rated Laifen, and the one for curly hair",
+      "4. Laifen SE2 — the best Laifen for thick or long hair",
+      "5. Laifen Swift (gen 1) — the Laifen to avoid",
+      "6. Laifen Swift + Diffuser — the most expensive Laifen",
+      "Laifen hair dryer comparison table",
+      "Long-term ownership evidence for Laifen hair dryers",
+      "Laifen hair dryer prices in Canada",
+      "Our verdict on the Laifen hair dryer range",
+      "Where to buy Laifen hair dryers in Canada",
+      "Laifen hair dryer FAQ"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/61sVMjRFaUL._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/51c-rKLj81L._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/21hmTJO91UL._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/318faSLIFeL._AC_US360_.jpg",
+        "width": 160
+      }
+    ],
+    "analytics": 0,
+    "name": "reviews-laifen-1440",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/reviews-laifen-1440-full.png"
+  },
+  {
+    "url": "/reviews/laifen/",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "height": 19326,
+    "h1": "Laifen Hair Dryer Review: 6 Models Compared",
+    "h2": [
+      "Compare Laifen hair dryers",
+      "Laifen hair dryer models compared",
+      "1. Laifen Air — the best Laifen for most people",
+      "2. Laifen SE Lite — the Laifen with the most Canadian reviews",
+      "3. Laifen Air Diffuser — the best-rated Laifen, and the one for curly hair",
+      "4. Laifen SE2 — the best Laifen for thick or long hair",
+      "5. Laifen Swift (gen 1) — the Laifen to avoid",
+      "6. Laifen Swift + Diffuser — the most expensive Laifen",
+      "Laifen hair dryer comparison table",
+      "Long-term ownership evidence for Laifen hair dryers",
+      "Laifen hair dryer prices in Canada",
+      "Our verdict on the Laifen hair dryer range",
+      "Where to buy Laifen hair dryers in Canada",
+      "Laifen hair dryer FAQ"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/61sVMjRFaUL._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/51c-rKLj81L._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/21hmTJO91UL._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/318faSLIFeL._AC_US360_.jpg",
+        "width": 128
+      }
+    ],
+    "analytics": 0,
+    "name": "reviews-laifen-768",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/reviews-laifen-768-full.png"
+  },
+  {
+    "url": "/reviews/laifen/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "height": 26709,
+    "h1": "Laifen Hair Dryer Review: 6 Models Compared",
+    "h2": [
+      "Compare Laifen hair dryers",
+      "Laifen hair dryer models compared",
+      "1. Laifen Air — the best Laifen for most people",
+      "2. Laifen SE Lite — the Laifen with the most Canadian reviews",
+      "3. Laifen Air Diffuser — the best-rated Laifen, and the one for curly hair",
+      "4. Laifen SE2 — the best Laifen for thick or long hair",
+      "5. Laifen Swift (gen 1) — the Laifen to avoid",
+      "6. Laifen Swift + Diffuser — the most expensive Laifen",
+      "Laifen hair dryer comparison table",
+      "Long-term ownership evidence for Laifen hair dryers",
+      "Laifen hair dryer prices in Canada",
+      "Our verdict on the Laifen hair dryer range",
+      "Where to buy Laifen hair dryers in Canada",
+      "Laifen hair dryer FAQ"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/61sVMjRFaUL._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/51c-rKLj81L._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/21hmTJO91UL._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/318faSLIFeL._AC_US360_.jpg",
+        "width": 112
+      }
+    ],
+    "analytics": 0,
+    "name": "reviews-laifen-390",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/reviews-laifen-390-full.png"
+  },
+  {
+    "url": "/best-hair-dryers/best-hair-dryer-canada/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "height": 14822,
+    "h1": "Buying a Hair Dryer in Canada: Retailers, Voltage and Warranty",
+    "h2": [
+      "Buying a hair dryer in Canada: four checks before ordering",
+      "Hair dryers in Canada: example listings and purchase checks",
+      "How we researched hair dryer availability in Canada",
+      "Where to buy a hair dryer in Canada",
+      "Hair dryer plugs and voltage in Canada",
+      "Hair dryer warranty in Canada",
+      "Hair dryers and Canadian winters",
+      "Hair dryer support in French for Quebec buyers",
+      "Canadian purchase example: Laifen Air",
+      "Canadian purchase example: Dreame Pocket Pro",
+      "Canadian purchase example: Slopehill 1902",
+      "Canadian purchase example: Conair 318RC",
+      "Canada hair dryer price comparison",
+      "Best hair dryers in Canada: FAQ",
+      "Our verdict on buying a hair dryer in Canada",
+      "Retailers and purchase checks for hair dryers available in Canada"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": false,
+        "complete": false,
+        "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": false,
+        "complete": false,
+        "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": false,
+        "complete": false,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/51k2g057h5L._AC_US360_.jpg",
+        "width": 160
+      }
+    ],
+    "analytics": 0,
+    "name": "best-hair-dryers-best-hair-dryer-canada-1440",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/best-hair-dryers-best-hair-dryer-canada-1440-full.png"
+  },
+  {
+    "url": "/best-hair-dryers/best-hair-dryer-canada/",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "height": 15895,
+    "h1": "Buying a Hair Dryer in Canada: Retailers, Voltage and Warranty",
+    "h2": [
+      "Buying a hair dryer in Canada: four checks before ordering",
+      "Hair dryers in Canada: example listings and purchase checks",
+      "How we researched hair dryer availability in Canada",
+      "Where to buy a hair dryer in Canada",
+      "Hair dryer plugs and voltage in Canada",
+      "Hair dryer warranty in Canada",
+      "Hair dryers and Canadian winters",
+      "Hair dryer support in French for Quebec buyers",
+      "Canadian purchase example: Laifen Air",
+      "Canadian purchase example: Dreame Pocket Pro",
+      "Canadian purchase example: Slopehill 1902",
+      "Canadian purchase example: Conair 318RC",
+      "Canada hair dryer price comparison",
+      "Best hair dryers in Canada: FAQ",
+      "Our verdict on buying a hair dryer in Canada",
+      "Retailers and purchase checks for hair dryers available in Canada"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/51k2g057h5L._AC_US360_.jpg",
+        "width": 128
+      }
+    ],
+    "analytics": 0,
+    "name": "best-hair-dryers-best-hair-dryer-canada-768",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/best-hair-dryers-best-hair-dryer-canada-768-full.png"
+  },
+  {
+    "url": "/best-hair-dryers/best-hair-dryer-canada/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "height": 22998,
+    "h1": "Buying a Hair Dryer in Canada: Retailers, Voltage and Warranty",
+    "h2": [
+      "Buying a hair dryer in Canada: four checks before ordering",
+      "Hair dryers in Canada: example listings and purchase checks",
+      "How we researched hair dryer availability in Canada",
+      "Where to buy a hair dryer in Canada",
+      "Hair dryer plugs and voltage in Canada",
+      "Hair dryer warranty in Canada",
+      "Hair dryers and Canadian winters",
+      "Hair dryer support in French for Quebec buyers",
+      "Canadian purchase example: Laifen Air",
+      "Canadian purchase example: Dreame Pocket Pro",
+      "Canadian purchase example: Slopehill 1902",
+      "Canadian purchase example: Conair 318RC",
+      "Canada hair dryer price comparison",
+      "Best hair dryers in Canada: FAQ",
+      "Our verdict on buying a hair dryer in Canada",
+      "Retailers and purchase checks for hair dryers available in Canada"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/51k2g057h5L._AC_US360_.jpg",
+        "width": 112
+      }
+    ],
+    "analytics": 0,
+    "name": "best-hair-dryers-best-hair-dryer-canada-390",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/best-hair-dryers-best-hair-dryer-canada-390-full.png"
+  },
+  {
+    "url": "/reviews/conair/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "height": 14232,
+    "h1": "Conair Hair Dryer Review",
+    "h2": [
+      "Compare Conair hair dryers",
+      "Conair hair dryers: the short answer",
+      "Conair hair dryer models compared",
+      "1. Conair 318RC — the best value, and the volume leader",
+      "2. Conair 330C Titanium Pro — the middle option",
+      "3. Conair InfinitiPro FloMotion Pro — the most capable Conair",
+      "Conair hair dryer comparison table",
+      "Long-term ownership evidence for Conair hair dryers",
+      "Conair hair dryer prices in Canada",
+      "Our verdict on Conair hair dryers",
+      "Where to buy Conair hair dryers in Canada",
+      "Conair hair dryer FAQ"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/51k2g057h5L._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/413UbvFqxSL._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31VRnkeS1ML._AC_US360_.jpg",
+        "width": 160
+      }
+    ],
+    "analytics": 0,
+    "name": "reviews-conair-1440",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/reviews-conair-1440-full.png"
+  },
+  {
+    "url": "/reviews/conair/",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "height": 15375,
+    "h1": "Conair Hair Dryer Review",
+    "h2": [
+      "Compare Conair hair dryers",
+      "Conair hair dryers: the short answer",
+      "Conair hair dryer models compared",
+      "1. Conair 318RC — the best value, and the volume leader",
+      "2. Conair 330C Titanium Pro — the middle option",
+      "3. Conair InfinitiPro FloMotion Pro — the most capable Conair",
+      "Conair hair dryer comparison table",
+      "Long-term ownership evidence for Conair hair dryers",
+      "Conair hair dryer prices in Canada",
+      "Our verdict on Conair hair dryers",
+      "Where to buy Conair hair dryers in Canada",
+      "Conair hair dryer FAQ"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/51k2g057h5L._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/413UbvFqxSL._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31VRnkeS1ML._AC_US360_.jpg",
+        "width": 128
+      }
+    ],
+    "analytics": 0,
+    "name": "reviews-conair-768",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/reviews-conair-768-full.png"
+  },
+  {
+    "url": "/reviews/conair/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "height": 21754,
+    "h1": "Conair Hair Dryer Review",
+    "h2": [
+      "Compare Conair hair dryers",
+      "Conair hair dryers: the short answer",
+      "Conair hair dryer models compared",
+      "1. Conair 318RC — the best value, and the volume leader",
+      "2. Conair 330C Titanium Pro — the middle option",
+      "3. Conair InfinitiPro FloMotion Pro — the most capable Conair",
+      "Conair hair dryer comparison table",
+      "Long-term ownership evidence for Conair hair dryers",
+      "Conair hair dryer prices in Canada",
+      "Our verdict on Conair hair dryers",
+      "Where to buy Conair hair dryers in Canada",
+      "Conair hair dryer FAQ"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/51k2g057h5L._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/413UbvFqxSL._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31VRnkeS1ML._AC_US360_.jpg",
+        "width": 112
+      }
+    ],
+    "analytics": 0,
+    "name": "reviews-conair-390",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/reviews-conair-390-full.png"
+  },
+  {
+    "url": "/reviews/dreame/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "height": 15959,
+    "h1": "Dreame Hair Dryer Review: Pocket Pro Research for Canada",
+    "h2": [
+      "Dreame Pocket Pro hair dryer: model and listing overview",
+      "Dreame Pocket Pro: the short answer",
+      "Dreame Pocket Pro specifications",
+      "What we liked about the Dreame Pocket Pro",
+      "What we didn’t like about the Dreame Pocket Pro",
+      "Dreame Pocket Pro drying performance",
+      "Dreame Pocket Pro heat and settings",
+      "Dreame Pocket Pro noise",
+      "Dreame Pocket Pro weight and handling",
+      "Dreame Pocket Pro attachments and diffuser",
+      "Dreame Pocket Pro dual voltage and travel",
+      "Dreame Pocket Pro reliability and warranty",
+      "Dreame Pocket Pro price and value",
+      "How the Dreame Pocket Pro compares",
+      "Who should buy the Dreame Pocket Pro",
+      "Dreame Pocket Pro FAQ",
+      "Our verdict on the Dreame Pocket Pro",
+      "Where to buy Dreame Pocket Pro hair dryer in Canada"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US360_.jpg",
+        "width": 160
+      }
+    ],
+    "analytics": 0,
+    "name": "reviews-dreame-1440",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/reviews-dreame-1440-full.png"
+  },
+  {
+    "url": "/reviews/dreame/",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "height": 16831,
+    "h1": "Dreame Hair Dryer Review: Pocket Pro Research for Canada",
+    "h2": [
+      "Dreame Pocket Pro hair dryer: model and listing overview",
+      "Dreame Pocket Pro: the short answer",
+      "Dreame Pocket Pro specifications",
+      "What we liked about the Dreame Pocket Pro",
+      "What we didn’t like about the Dreame Pocket Pro",
+      "Dreame Pocket Pro drying performance",
+      "Dreame Pocket Pro heat and settings",
+      "Dreame Pocket Pro noise",
+      "Dreame Pocket Pro weight and handling",
+      "Dreame Pocket Pro attachments and diffuser",
+      "Dreame Pocket Pro dual voltage and travel",
+      "Dreame Pocket Pro reliability and warranty",
+      "Dreame Pocket Pro price and value",
+      "How the Dreame Pocket Pro compares",
+      "Who should buy the Dreame Pocket Pro",
+      "Dreame Pocket Pro FAQ",
+      "Our verdict on the Dreame Pocket Pro",
+      "Where to buy Dreame Pocket Pro hair dryer in Canada"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US360_.jpg",
+        "width": 128
+      }
+    ],
+    "analytics": 0,
+    "name": "reviews-dreame-768",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/reviews-dreame-768-full.png"
+  },
+  {
+    "url": "/reviews/dreame/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "height": 24752,
+    "h1": "Dreame Hair Dryer Review: Pocket Pro Research for Canada",
+    "h2": [
+      "Dreame Pocket Pro hair dryer: model and listing overview",
+      "Dreame Pocket Pro: the short answer",
+      "Dreame Pocket Pro specifications",
+      "What we liked about the Dreame Pocket Pro",
+      "What we didn’t like about the Dreame Pocket Pro",
+      "Dreame Pocket Pro drying performance",
+      "Dreame Pocket Pro heat and settings",
+      "Dreame Pocket Pro noise",
+      "Dreame Pocket Pro weight and handling",
+      "Dreame Pocket Pro attachments and diffuser",
+      "Dreame Pocket Pro dual voltage and travel",
+      "Dreame Pocket Pro reliability and warranty",
+      "Dreame Pocket Pro price and value",
+      "How the Dreame Pocket Pro compares",
+      "Who should buy the Dreame Pocket Pro",
+      "Dreame Pocket Pro FAQ",
+      "Our verdict on the Dreame Pocket Pro",
+      "Where to buy Dreame Pocket Pro hair dryer in Canada"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US360_.jpg",
+        "width": 112
+      }
+    ],
+    "analytics": 0,
+    "name": "reviews-dreame-390",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/reviews-dreame-390-full.png"
+  },
+  {
+    "url": "/hair-types/curly-hair/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "height": 16943,
+    "h1": "Best Hair Dryer for Curly and Wavy Hair",
+    "h2": [
+      "Compare hair dryers for curly hair",
+      "Choose a curly-hair dryer, bundle and diffuser separately",
+      "The short answer for curly and wavy hair",
+      "What actually matters when you dry curly hair",
+      "Best hair dryers for curly hair",
+      "Curly hair comparison table",
+      "What does not matter for curly hair",
+      "How to dry curly hair without losing definition",
+      "Diffuser compatibility checks for curly-hair dryers",
+      "What to avoid with curly hair",
+      "Hair dryers for curly hair: frequently asked questions",
+      "Our verdict for curly and wavy hair",
+      "Where to buy hair dryers for curly hair in Canada"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/51c-rKLj81L._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/61sVMjRFaUL._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/61K2CN-F2iL._AC_US360_.jpg",
+        "width": 160
+      }
+    ],
+    "analytics": 0,
+    "name": "hair-types-curly-hair-1440",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/hair-types-curly-hair-1440-full.png"
+  },
+  {
+    "url": "/hair-types/curly-hair/",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "height": 17826,
+    "h1": "Best Hair Dryer for Curly and Wavy Hair",
+    "h2": [
+      "Compare hair dryers for curly hair",
+      "Choose a curly-hair dryer, bundle and diffuser separately",
+      "The short answer for curly and wavy hair",
+      "What actually matters when you dry curly hair",
+      "Best hair dryers for curly hair",
+      "Curly hair comparison table",
+      "What does not matter for curly hair",
+      "How to dry curly hair without losing definition",
+      "Diffuser compatibility checks for curly-hair dryers",
+      "What to avoid with curly hair",
+      "Hair dryers for curly hair: frequently asked questions",
+      "Our verdict for curly and wavy hair",
+      "Where to buy hair dryers for curly hair in Canada"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/51c-rKLj81L._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/61sVMjRFaUL._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/61K2CN-F2iL._AC_US360_.jpg",
+        "width": 128
+      }
+    ],
+    "analytics": 0,
+    "name": "hair-types-curly-hair-768",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/hair-types-curly-hair-768-full.png"
+  },
+  {
+    "url": "/hair-types/curly-hair/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "height": 24924,
+    "h1": "Best Hair Dryer for Curly and Wavy Hair",
+    "h2": [
+      "Compare hair dryers for curly hair",
+      "Choose a curly-hair dryer, bundle and diffuser separately",
+      "The short answer for curly and wavy hair",
+      "What actually matters when you dry curly hair",
+      "Best hair dryers for curly hair",
+      "Curly hair comparison table",
+      "What does not matter for curly hair",
+      "How to dry curly hair without losing definition",
+      "Diffuser compatibility checks for curly-hair dryers",
+      "What to avoid with curly hair",
+      "Hair dryers for curly hair: frequently asked questions",
+      "Our verdict for curly and wavy hair",
+      "Where to buy hair dryers for curly hair in Canada"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/51c-rKLj81L._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/61sVMjRFaUL._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://images-na.ssl-images-amazon.com/images/I/61K2CN-F2iL._AC_US360_.jpg",
+        "width": 112
+      }
+    ],
+    "analytics": 0,
+    "name": "hair-types-curly-hair-390",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/hair-types-curly-hair-390-full.png"
+  },
+  {
+    "url": "/comparisons/laifen-vs-dyson/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "height": 19638,
+    "h1": "Laifen vs Dyson Hair Dryer",
+    "h2": [
+      "Laifen vs Dyson: differences that change the choice",
+      "Compare Laifen and Dyson hair dryers",
+      "Laifen vs Dyson: the quick answer",
+      "Laifen vs Dyson comparison table",
+      "Price in Canada: Laifen vs Dyson",
+      "Drying performance: Laifen vs Dyson",
+      "Weight and handling: Laifen vs Dyson",
+      "Heat control: Laifen vs Dyson",
+      "Noise: Laifen vs Dyson",
+      "Attachments and diffusers: Laifen vs Dyson",
+      "Which hair type suits Laifen or Dyson",
+      "Travel and storage: Laifen vs Dyson",
+      "Durability and warranty: Laifen vs Dyson",
+      "Value over time: Laifen vs Dyson",
+      "When to choose Laifen over Dyson",
+      "When to choose Dyson over Laifen",
+      "Laifen vs Dyson: alternatives worth considering",
+      "Laifen vs Dyson: FAQ",
+      "Our verdict on Laifen vs Dyson",
+      "Where to buy Laifen vs Dyson hair dryers in Canada"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US360_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/21xKwL1kaCL._SX600_SY600_CR,0,0,600,600_.jpg",
+        "width": 160
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US360_.jpg",
+        "width": 160
+      }
+    ],
+    "analytics": 0,
+    "name": "comparisons-laifen-vs-dyson-1440",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/comparisons-laifen-vs-dyson-1440-full.png"
+  },
+  {
+    "url": "/comparisons/laifen-vs-dyson/",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "height": 20727,
+    "h1": "Laifen vs Dyson Hair Dryer",
+    "h2": [
+      "Laifen vs Dyson: differences that change the choice",
+      "Compare Laifen and Dyson hair dryers",
+      "Laifen vs Dyson: the quick answer",
+      "Laifen vs Dyson comparison table",
+      "Price in Canada: Laifen vs Dyson",
+      "Drying performance: Laifen vs Dyson",
+      "Weight and handling: Laifen vs Dyson",
+      "Heat control: Laifen vs Dyson",
+      "Noise: Laifen vs Dyson",
+      "Attachments and diffusers: Laifen vs Dyson",
+      "Which hair type suits Laifen or Dyson",
+      "Travel and storage: Laifen vs Dyson",
+      "Durability and warranty: Laifen vs Dyson",
+      "Value over time: Laifen vs Dyson",
+      "When to choose Laifen over Dyson",
+      "When to choose Dyson over Laifen",
+      "Laifen vs Dyson: alternatives worth considering",
+      "Laifen vs Dyson: FAQ",
+      "Our verdict on Laifen vs Dyson",
+      "Where to buy Laifen vs Dyson hair dryers in Canada"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US360_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/21xKwL1kaCL._SX600_SY600_CR,0,0,600,600_.jpg",
+        "width": 128
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US360_.jpg",
+        "width": 128
+      }
+    ],
+    "analytics": 0,
+    "name": "comparisons-laifen-vs-dyson-768",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/comparisons-laifen-vs-dyson-768-full.png"
+  },
+  {
+    "url": "/comparisons/laifen-vs-dyson/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "height": 28403,
+    "h1": "Laifen vs Dyson Hair Dryer",
+    "h2": [
+      "Laifen vs Dyson: differences that change the choice",
+      "Compare Laifen and Dyson hair dryers",
+      "Laifen vs Dyson: the quick answer",
+      "Laifen vs Dyson comparison table",
+      "Price in Canada: Laifen vs Dyson",
+      "Drying performance: Laifen vs Dyson",
+      "Weight and handling: Laifen vs Dyson",
+      "Heat control: Laifen vs Dyson",
+      "Noise: Laifen vs Dyson",
+      "Attachments and diffusers: Laifen vs Dyson",
+      "Which hair type suits Laifen or Dyson",
+      "Travel and storage: Laifen vs Dyson",
+      "Durability and warranty: Laifen vs Dyson",
+      "Value over time: Laifen vs Dyson",
+      "When to choose Laifen over Dyson",
+      "When to choose Dyson over Laifen",
+      "Laifen vs Dyson: alternatives worth considering",
+      "Laifen vs Dyson: FAQ",
+      "Our verdict on Laifen vs Dyson",
+      "Where to buy Laifen vs Dyson hair dryers in Canada"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US360_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/21xKwL1kaCL._SX600_SY600_CR,0,0,600,600_.jpg",
+        "width": 112
+      },
+      {
+        "loaded": true,
+        "complete": true,
+        "src": "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US360_.jpg",
+        "width": 112
+      }
+    ],
+    "analytics": 0,
+    "name": "comparisons-laifen-vs-dyson-390",
+    "screenshot": "screenshots/after/seo-followup-2026-12-17/comparisons-laifen-vs-dyson-390-full.png"
+  }
+]

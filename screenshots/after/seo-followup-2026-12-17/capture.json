@@ -1,0 +1,79 @@
+{
+  "artifact_sha256": "9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72",
+  "date": "2026-12-17",
+  "baseline_commit": "e6e6f55",
+  "branch": "codex/seo-followup-2026-12-17",
+  "views": 21,
+  "viewports": [
+    [
+      1440,
+      1000
+    ],
+    [
+      768,
+      1000
+    ],
+    [
+      390,
+      1000
+    ]
+  ],
+  "interactions": 23,
+  "full_screenshots": {
+    "best-hair-dryers-best-hair-dryer-canada-1440-full.png": "46b3d617b7eb588f1e7bd8832678248a116ca03f01079125ac079761216a1f46",
+    "best-hair-dryers-best-hair-dryer-canada-390-full.png": "12ee9c29b456f3aea68a858acf2fd5586b453d05c8c99a60e272809927e2790b",
+    "best-hair-dryers-best-hair-dryer-canada-768-full.png": "ba829523ed591e077a5cf5ed62f50a09f1085730b991690b52e66a4e29558e67",
+    "comparisons-laifen-vs-dyson-1440-full.png": "faa0473e7025aa9cb3a919bf4993181d5a4ab0be04ca2fc2858ef9aab2ea9c82",
+    "comparisons-laifen-vs-dyson-390-full.png": "72eb0ca061d8fb1e7823df01e1a681a3e0171ab067d24e4e3874d385fb12ee48",
+    "comparisons-laifen-vs-dyson-768-full.png": "d9c207be00b2bf3b189c6683c38c6c3003c68b38d5ad6739ca257bd12ec0252a",
+    "hair-types-curly-hair-1440-full.png": "12e24bfadccd9f297b39183cdd31001df27662b82d8b406516f95494e75a2d9e",
+    "hair-types-curly-hair-390-full.png": "aaa1239886dd75b0dc189753ce16ef1b4a763f376aa11a814cf2515f35c05509",
+    "hair-types-curly-hair-768-full.png": "09a20c8a6c65c69c4b947021405c452caf14c831e1b114379dedad8628a46815",
+    "reviews-1440-full.png": "b562323922e9a67f29f3880be5bc79c2b86efa60ba5362af02857501339e93b3",
+    "reviews-390-full.png": "f24beb51400d3e254e1a5abbabf0d3ea42dfc55379f5f2dbfd645d6d1e75df8e",
+    "reviews-768-full.png": "25cc92e27695071a88e69bcee9c39839f9826a43864fcd85059bb9c7c9a2591e",
+    "reviews-conair-1440-full.png": "9b732579e32795f4a86b0df58b22ec3ff0c2e34bc9c8953c9e6401d17a6a452c",
+    "reviews-conair-390-full.png": "bc4ef83bab6d6f05dbc9551056e4c7b5dc3d005107edcf2c83bcf563e6a967c3",
+    "reviews-conair-768-full.png": "590d910138dc38921ff8729f1fe11bcb8949013b7ebaf38b8ceaf44c671c1a0a",
+    "reviews-dreame-1440-full.png": "fa8f9880485f7b1ba7d1bc7f8585ceb4ff5d588e911c3907821b9670c2a78cf0",
+    "reviews-dreame-390-full.png": "bf525708f30502f473c0c767723d481b59778cd897ab70f7c9bcce806446a88f",
+    "reviews-dreame-768-full.png": "71e54dc9a7b2e74b6563586dc9337a38f216c16699a2d0f752fbe520aa66cac4",
+    "reviews-laifen-1440-full.png": "5f6b7784829faae4593cedc9f66a2f3eb7d800d9178333d494d55adc1d0fafba",
+    "reviews-laifen-390-full.png": "163241d583f6ba96664f3312ef738d8b342b39e1cc9a6031b05f2eed0fcb8a6d",
+    "reviews-laifen-768-full.png": "caf956c0b6f167746a5985743ae548ab664a3806e199ceeaf8d3a344b117a191"
+  },
+  "state_screenshots": {
+    "canada-checklist-390.png": "568ed95629123ed9aad2cd5f1121f758b07cb2565754a7d80933e832444e4b19",
+    "canada-example-expanded-390.png": "5357839ece521f8d3558d1cf307195acd7236475c594b767183480e1bb6d8f50",
+    "laifen-final-faq-390.png": "a4a8027b2bb7c0abe92e838f941b468f817f6e198097360a95f3152faa45cf09",
+    "laifen-model-jump-390.png": "5d8c4dfa9e84d5fe85762da9c9a8cfcb39d497768b1db278395527cf7e77c16d",
+    "laifen-sources-390.png": "a94ad86dad882d118971ca7a7dc60c2619d6c77dd997f1991e8896d6d2b6b47a",
+    "remington-faq-390.png": "3d7a65aebd98206437ba542609813576995ba574379aed6a6178f3d3fb5cca25",
+    "revlon-faq-390.png": "278f6a355b0be76343e28e009afd989eddb2dc0cb86e102e406e5ed21441977d",
+    "slopehill-faq-390.png": "8cc2851d9ff4d2648e1dcc927b682546c32734fc28d570bd2922f61c6250192a"
+  },
+  "method": "Native CDP full-page2000px clip capture; lossless tiles concatenated at original resolution. Model photos inside the closed Canadian examples disclosure are checked in the separate expanded interaction state.",
+  "viewport_screenshots": {
+    "best-hair-dryers-best-hair-dryer-canada-1440-viewport.png": "4ca1f05e05a232c866423d33d2cd5f58a213bbd0fd4c125d01cb9c9c7c09b2c2",
+    "best-hair-dryers-best-hair-dryer-canada-390-viewport.png": "062695b91c057d38499df40028b7e9272cba6272c752887215beb77cc9c20ca5",
+    "best-hair-dryers-best-hair-dryer-canada-768-viewport.png": "3d9154bcca3cdc8678e7156309b40a41e59b33fa691307afae981aef8ba4e604",
+    "comparisons-laifen-vs-dyson-1440-viewport.png": "5903ac6988763e2c64ccf10406baa516a333dd2c1835f56ca4451d9090dc3aab",
+    "comparisons-laifen-vs-dyson-390-viewport.png": "00cb92b87c295118f0321609eac2e2efef810b33c7877929dab777379f5dcfa9",
+    "comparisons-laifen-vs-dyson-768-viewport.png": "e0ce6b26fb6c2ca6ae92d9b784730e8549e53a9affcefbf1a58ab5b83134ff33",
+    "hair-types-curly-hair-1440-viewport.png": "365863a767758bbb824cb0f2896e22b1240f02fb54332139f78cd9798e6e5271",
+    "hair-types-curly-hair-390-viewport.png": "d810a7a6d4ae0d1395e0531defddfac31b960e3b6f08b713b6e6014ff202f3b0",
+    "hair-types-curly-hair-768-viewport.png": "cb555713317c859aea98c4faa6f4185088c2b38b6e31a67dda2fb19adfbbb7e0",
+    "reviews-1440-viewport.png": "88bc9024be81f0f75b15c71971e35229907117a49671cc84fa7f4c7efca4f631",
+    "reviews-390-viewport.png": "9a110f6e0dee47117d58e5ba33ab03c991688408287792afd4728400debdc202",
+    "reviews-768-viewport.png": "d0330eb7968c74ee190af1f6fa07a6c0b61e60deaafa35f7db630f2a64a60f4b",
+    "reviews-conair-1440-viewport.png": "ac49a5e97298d3436a2742ff85879a00711df8f49e62dc0047f53475296bd120",
+    "reviews-conair-390-viewport.png": "ce0390397f07611047b481ff75e51b60d6c059fe6e73edcbd3a78bde8da8a012",
+    "reviews-conair-768-viewport.png": "54b5a072c6d22e464adeb15ddc8e9bf78563029d257bb6c112e74fbfc8a8793d",
+    "reviews-dreame-1440-viewport.png": "b64f1ded80149e11d723d158d4eb496f0faf686363e49819cceae57c7a61fbf4",
+    "reviews-dreame-390-viewport.png": "303308d972c954dcc8b9f5401c60a515cf0d449c32f8e64f053a81b723ff8256",
+    "reviews-dreame-768-viewport.png": "5f6954e0f15ac1333e567078819f0e8ca3d8b8b3383ad9b6083b47897ab9da02",
+    "reviews-laifen-1440-viewport.png": "18eefad70509bef21890d73c84d94e3049823090b25a3cb16df07fe628eedcfe",
+    "reviews-laifen-390-viewport.png": "a0ca04fad07272f09a110453961ed0e9a93c8a2fe61fb336788484d14664c12e",
+    "reviews-laifen-768-viewport.png": "0f408b1571d219da55a94d3729e3b38c3119689404b9843b0703acc5c9302592"
+  }
+}

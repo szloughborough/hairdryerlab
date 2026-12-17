@@ -1,0 +1,68 @@
+{
+  "artifact_sha256": "9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72",
+  "viewport": [
+    390,
+    1000
+  ],
+  "checks": [
+    {
+      "name": "menu-open",
+      "passed": true
+    },
+    {
+      "name": "menu-escape-focus",
+      "passed": true
+    },
+    {
+      "name": "search-index-updated-heading",
+      "passed": true,
+      "results": "2 pages found. Showing 2."
+    },
+    {
+      "name": "search-escape-focus",
+      "passed": true
+    },
+    {
+      "name": "directory-search",
+      "passed": true
+    },
+    {
+      "name": "directory-empty",
+      "passed": true
+    },
+    {
+      "name": "directory-reset",
+      "passed": true
+    },
+    {
+      "name": "cross-type-navigation",
+      "passed": true
+    },
+    {
+      "name": "mobile-filter-initial-state",
+      "passed": true
+    },
+    {
+      "name": "filter-empty-chart",
+      "passed": true
+    },
+    {
+      "name": "filter-reset-chart",
+      "passed": true
+    },
+    {
+      "name": "model-details-keyboard-focus",
+      "passed": true
+    },
+    {
+      "name": "original-introduction-keyboard",
+      "passed": true
+    },
+    {
+      "name": "affiliate-focus-and-attributes",
+      "passed": true,
+      "href": "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+      "asin": "B0GWHF4SHD"
+    }
+  ]
+}

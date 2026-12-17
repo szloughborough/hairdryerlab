@@ -1,0 +1,78 @@
+{
+  "checks": [
+    {
+      "url": "http://hairdryerlab.ca/",
+      "status": 200,
+      "location": null,
+      "hsts": null,
+      "canonical": "https://hairdryerlab.ca/"
+    },
+    {
+      "url": "http://hairdryerlab.ca/reviews/dreame/",
+      "status": 200,
+      "location": null,
+      "hsts": null,
+      "canonical": "https://hairdryerlab.ca/reviews/dreame/"
+    },
+    {
+      "url": "https://www.hairdryerlab.ca/",
+      "error": "fetch failed",
+      "cause": "ECONNRESET"
+    },
+    {
+      "url": "http://www.hairdryerlab.ca/",
+      "error": "fetch failed",
+      "cause": "UND_ERR_SOCKET"
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews",
+      "status": 307,
+      "location": "/reviews/",
+      "hsts": null
+    }
+  ],
+  "resourceChecks": [
+    {
+      "url": "https://hairdryerlab.ca/brand/favicon.ico",
+      "status": 200,
+      "type": "image/vnd.microsoft.icon",
+      "bytes": 6272
+    },
+    {
+      "url": "https://hairdryerlab.ca/brand/favicon-32.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 802
+    },
+    {
+      "url": "https://hairdryerlab.ca/brand/favicon-192.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 8523
+    },
+    {
+      "url": "https://hairdryerlab.ca/brand/apple-touch-icon.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 7809
+    },
+    {
+      "url": "https://hairdryerlab.ca/fonts/public-sans/public-sans-latin.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "bytes": 26636
+    },
+    {
+      "url": "https://hairdryerlab.ca/brand/og-default.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 88657
+    },
+    {
+      "url": "https://hairdryerlab.ca/brand/logo-lockup.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 31588
+    }
+  ]
+}

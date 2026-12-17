@@ -1,0 +1,35 @@
+{
+  "setting_before": "off",
+  "setting_after": "on",
+  "rollback": "PATCH always_use_https to off",
+  "checks": [
+    {
+      "path": "/",
+      "status": 301,
+      "location": "https://hairdryerlab.ca/",
+      "final_url": "https://hairdryerlab.ca/",
+      "final_status": 200
+    },
+    {
+      "path": "/reviews/dreame/",
+      "status": 301,
+      "location": "https://hairdryerlab.ca/reviews/dreame/",
+      "final_url": "https://hairdryerlab.ca/reviews/dreame/",
+      "final_status": 200
+    },
+    {
+      "path": "/reviews/dreame/?a=1&b=two%20words",
+      "status": 301,
+      "location": "https://hairdryerlab.ca/reviews/dreame/?a=1&b=two%20words",
+      "final_url": "https://hairdryerlab.ca/reviews/dreame/?a=1&b=two%20words",
+      "final_status": 200
+    },
+    {
+      "path": "/protocol-check-not-found/",
+      "status": 301,
+      "location": "https://hairdryerlab.ca/protocol-check-not-found/",
+      "final_url": "https://hairdryerlab.ca/protocol-check-not-found/",
+      "final_status": 404
+    }
+  ]
+}

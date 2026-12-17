@@ -1,0 +1,29 @@
+{
+  "stage": "local_qa_complete",
+  "status": "awaiting_owner_review_of_local_pages",
+  "baseline_commit": "e6e6f55",
+  "branch": "codex/seo-followup-2026-12-17",
+  "approvals": {
+    "maintenance": {
+      "by": "user",
+      "date": "2026-12-17",
+      "confirmation": "好的，继续优化你找到的问题",
+      "approved_report": "reports/seo-live-audit-2026-12-17/AUDIT.md",
+      "approved_report_sha256": "05c6db7cb6f8f519dcc2cb7e094151000edd6573487674ea9a58edd602a90ad0"
+    }
+  },
+  "artifact_sha256": "9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72",
+  "production_change": "Only existing zone always_use_https off→on; actual301 deep-link/query/404 checks recorded",
+  "website_code_deployed": false,
+  "research_status": "Existing published editorial basis reconciled; no new Ahrefs, product-price or manufacturer data collection; no owner QA approval invented",
+  "outputs": [
+    "site/src/data/faq-research.json",
+    "quality.config.json",
+    "reports/build/quality-audit.json",
+    "screenshots/after/seo-followup-2026-12-17/capture.json"
+  ],
+  "pending": [
+    "owner review of current local website changes",
+    "separate publishing authorization for new website code"
+  ]
+}

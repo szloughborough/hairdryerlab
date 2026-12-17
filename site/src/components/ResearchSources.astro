@@ -1,0 +1,12 @@
+---
+import {PRICE_CHECKED} from '../data/products';
+interface Props {products:{asin:string;name:string}[]}
+const {products}=Astro.props;
+---
+<details class="research-sources" data-research-sources>
+  <summary>Sources, snapshot date &amp; model checks</summary>
+  <p>Prices, Amazon.ca ratings, seller details and estimated sales come from our SellerSprite category snapshot dated <strong>{PRICE_CHECKED}</strong>. They describe the recorded Amazon.ca listings, not the whole Canadian market or today's offers.</p>
+  <ul>{products.map(p=><li><a href={`https://www.amazon.ca/dp/${p.asin}`} target="_blank" rel="nofollow noopener" data-listing-reference>{p.name}: listing reference</a><span> — current listing; historical figures may differ.</span></li>)}</ul>
+  <p>Listing references identify the products behind the historical data; they do not establish the contents of today's bundle or a manufacturer's warranty. Check the exact model label, voltage range, attachments, seller and written terms before buying. We have not independently rechecked those details for this update.</p>
+  <p><a href="/how-we-test/">Review-analysis methods and sample limitations</a> explain the 8,261-review dataset. Price-band complaint figures are sample summaries, not a brand or model's failure probability. Bench measurements remain incomplete.</p>
+</details>

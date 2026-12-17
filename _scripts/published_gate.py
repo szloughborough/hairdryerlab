@@ -6,6 +6,20 @@ from bs4 import BeautifulSoup
 def normalized(text):
     return ' '.join(text.split())
 
+def visible_faq(soup):
+    result=[]
+    for article in soup.select('.article-body'):
+        active=False; current=None
+        for node in article.find_all(recursive=False):
+            if node.name=='h2':
+                active=bool(re.search(r'\bfaq\b|frequently asked questions',node.get_text(),re.I));current=None;continue
+            if not active or node.name!='p':continue
+            first=next((x for x in node.contents if str(x).strip()),None)
+            if getattr(first,'name',None)=='strong' and first.get_text().strip().endswith('?'):
+                current={'q':normalized(first.get_text()),'a':normalized(node.get_text()[len(first.get_text()):])};result.append(current)
+            elif current:current['a']=normalized(current['a']+' '+node.get_text())
+    return result
+
 def inspect(root):
     pages={p.relative_to(root).as_posix():BeautifulSoup(p.read_text(encoding='utf-8'),'html.parser') for p in root.rglob('*.html')}
     errors=[]; counts=collections.Counter(); matrix=[]
@@ -29,17 +43,7 @@ def inspect(root):
             for row in dimensions:
                 matrix.append({'page':page,'dimension':row.dt.get_text(' ',strip=True),'status':row.dd.get_text(' ',strip=True),'section':row.a.get('href') if row.a else '', 'bench_measurement':'Not completed'})
         article=soup.select_one('.article-body')
-        expected_faq=[]
-        if article:
-            active=False; current=None
-            for node in article.find_all(recursive=False):
-                if node.name=='h2':active=bool(re.search(r'\bfaq\b|frequently asked questions',node.get_text(),re.I));current=None;continue
-                if not active or node.name!='p':continue
-                first=next((x for x in node.contents if str(x).strip()),None)
-                if getattr(first,'name',None)=='strong' and first.get_text().strip().endswith('?'):
-                    question=normalized(first.get_text());answer=normalized(node.get_text()[len(first.get_text()):])
-                    current={'q':question,'a':answer};expected_faq.append(current)
-                elif current:current['a']=normalized(current['a']+' '+node.get_text())
+        expected_faq=visible_faq(soup)
         actual=[]
         for script in soup.select('script[type="application/ld+json"]'):
             try:graph=json.loads(script.string or script.get_text()).get('@graph',[])

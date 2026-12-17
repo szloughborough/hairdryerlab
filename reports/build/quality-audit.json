@@ -1,8 +1,8 @@
 {
   "status": "passed",
-  "artifact_sha256": "3de5e0a7f1cdc475940075b742254b4ab89e638709f9c217d27a30fed86257ee",
-  "config_sha256": "17769a7cf8356567b0793ce16ce51fc12b33fc26a45f94dd5cb8fe5525302aab",
-  "heading_plan_sha256": "35e16c1b51c2d8f51569858014c3e0086d225bfd2273eccd6aceb74a797079b0",
+  "artifact_sha256": "9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72",
+  "config_sha256": "96d5d4fe904d5c970d5262778cf6baa008688fdafc7e7b480c29c5459d9bd8be",
+  "heading_plan_sha256": "e6ef2e5dd2bba33f8dc4194e6e190bf95a1fdb71e609b9337a8fd98c5df26b9e",
   "expected_urls": [
     "https://hairdryerlab.ca/",
     "https://hairdryerlab.ca/about/",
@@ -134,7 +134,7 @@
     {
       "url": "/best-hair-dryers/best-hair-dryer-canada/",
       "h1": "Buying a Hair Dryer in Canada: Retailers, Voltage and Warranty",
-      "h2_count": 15,
+      "h2_count": 16,
       "introduction_words": 0,
       "faq_count": 6
     },
@@ -308,7 +308,7 @@
     },
     {
       "url": "/reviews/laifen/",
-      "h1": "Laifen Hair Dryer Review: All Models Compared",
+      "h1": "Laifen Hair Dryer Review: 6 Models Compared",
       "h2_count": 14,
       "introduction_words": 91,
       "faq_count": 7
@@ -521,6 +521,11 @@
     },
     {
       "page": "/reviews/dyson/",
+      "rule": "concise-existing-faq-answer",
+      "words": 37
+    },
+    {
+      "page": "/reviews/dyson/",
       "rule": "title-length",
       "characters": 68
     },
@@ -607,12 +612,7 @@
     {
       "page": "/reviews/laifen/",
       "rule": "title-length",
-      "characters": 63
-    },
-    {
-      "page": "/reviews/laifen/",
-      "rule": "description-length",
-      "characters": 188
+      "characters": 61
     },
     {
       "page": "/privacy-policy/",
@@ -626,8 +626,23 @@
     },
     {
       "page": "/reviews/remington/",
+      "rule": "concise-existing-faq-answer",
+      "words": 39
+    },
+    {
+      "page": "/reviews/remington/",
       "rule": "title-length",
       "characters": 62
+    },
+    {
+      "page": "/reviews/",
+      "rule": "concise-existing-faq-answer",
+      "words": 37
+    },
+    {
+      "page": "/reviews/",
+      "rule": "concise-existing-faq-answer",
+      "words": 39
     },
     {
       "page": "/reviews/",
@@ -718,21 +733,22 @@
   "manual_checks": {
     "desktop": {
       "status": "passed",
-      "evidence": "screenshots\\after\\seo-2026-12-17\\capture.json"
+      "evidence": "screenshots/after/seo-followup-2026-12-17/capture.json"
     },
     "mobile": {
       "status": "passed",
-      "evidence": "screenshots\\after\\seo-2026-12-17\\capture.json"
+      "evidence": "screenshots/after/seo-followup-2026-12-17/capture.json"
     },
     "keyboard": {
       "status": "passed",
-      "evidence": "screenshots\\after\\seo-2026-12-17\\interactions.json"
+      "evidence": "screenshots/after/seo-followup-2026-12-17/all-interactions.json"
     }
   },
   "not_tested": [
     "Live GSC ranking/CTR effects",
     "GA4 receipt",
     "Physical devices and screen readers",
-    "Field Core Web Vitals"
+    "Field Core Web Vitals",
+    "Independent fresh verification of all legacy FAQ facts; provenance records are not fresh collection"
   ]
 }

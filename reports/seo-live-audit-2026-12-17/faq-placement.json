@@ -1,0 +1,44 @@
+[
+  {
+    "route": "/reviews/",
+    "faq_order": 244,
+    "related_order": 257,
+    "faq_after_related": false,
+    "faq_in_directory_disclosure": true
+  },
+  {
+    "route": "/reviews/conair/",
+    "faq_order": 647,
+    "related_order": 807,
+    "faq_after_related": false,
+    "faq_in_directory_disclosure": false
+  },
+  {
+    "route": "/reviews/dyson/",
+    "faq_order": 616,
+    "related_order": 758,
+    "faq_after_related": false,
+    "faq_in_directory_disclosure": false
+  },
+  {
+    "route": "/reviews/laifen/",
+    "faq_order": 852,
+    "related_order": 1052,
+    "faq_after_related": false,
+    "faq_in_directory_disclosure": false
+  },
+  {
+    "route": "/reviews/remington/",
+    "faq_order": 557,
+    "related_order": 701,
+    "faq_after_related": false,
+    "faq_in_directory_disclosure": false
+  },
+  {
+    "route": "/reviews/slopehill/",
+    "faq_order": 731,
+    "related_order": 886,
+    "faq_after_related": false,
+    "faq_in_directory_disclosure": false
+  }
+]

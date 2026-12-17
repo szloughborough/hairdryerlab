@@ -2,7 +2,7 @@
 interface Props { heading:string; items: {href:string;title:string;description:string}[]; }
 const {items,heading}=Astro.props;
 ---
-<section class="topic-directory" aria-label="Published pages" data-topic-directory>
+<section class="topic-directory" id="published-pages" tabindex="-1" aria-label="Published pages" data-topic-directory>
   <h2 data-heading-key="directory_overview">{heading}</h2>
   <div class="directory-search" hidden><label for="directory-query">Find a published page</label><input type="search" id="directory-query" placeholder="Search this collection" /><p role="status" data-directory-count>{items.length} pages</p></div>
   <ul>{items.map(item=><li data-directory-item><a href={item.href}><h3>{item.title}</h3><span aria-hidden="true">→</span></a><p>{item.description}</p></li>)}</ul>

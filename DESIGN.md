@@ -175,3 +175,8 @@ CTA背景过渡为.15s ease；尊重prefers-reduced-motion，关闭smooth scroll
 ## Implemented semantic refinement — 2026-12-17
 
 保持加拿大选购工作台的Public Sans、绿/莓配色和产品展示。公开H1/H2读取已确认的heading-plan；适配/避坑是视觉标签，使用段落而非主要文档标题；目录分组H2、条目H3。目录与多型号品牌介绍80–100词，单型号仍保留短结论。新跨类型推荐在两类目录main末尾，通过明确目的地文案与下划线链接引导。现有DOM锚点保持，长标题在390/768/1440实测换行。当前截图见screenshots/after/seo-2026-12-17，历史截图不作为本次验收。
+
+
+## SEO follow-up component refinement — 2026-12-17
+
+Maintain the approved identity. Article-opening shortcuts are descriptive native anchors with keyboard focus, not extra purchase CTAs. Canada buying guide shows four purchase checks before optional historical model examples; existing content and IDs remain. Six applicable directory/brand FAQs are the final main module, outside the reference disclosure. Source provenance is a native details disclosure; visible team bylines link the existing author identity. Current21 viewports and23 interactions are recorded under screenshots/after/seo-followup-2026-12-17; earlier imagery is historical.

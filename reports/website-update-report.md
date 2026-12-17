@@ -1,3 +1,7 @@
+> 当前整改（2026-12-17）：用户已确认线上复审清单，本地优化与验收完成；HTTPS301已生效，网站代码尚未发布。详见[本轮实施与证据](seo-followup-2026-12-17/IMPLEMENTATION.md)。下方为审查/旧发布历史。
+
+> 最新只读复审（2026-12-17）：线上affiliate-site-builder规则复查发现10组待优化工作项，尚未修改/发布。详见[线上复审与待确认清单](seo-live-audit-2026-12-17/AUDIT.md)。下方为此前实施与发布历史。
+
 > 最新发布记录（2026-12-17）：用户已授权发布；SEO代码b80e480已推送GitHub main并由Cloudflare成功部署。44个线上可索引HTML与验收产物逐字节一致，sitemap一致，404返回正确；Dreame手机实页无横向溢出，联盟入口及canonical保持。生产证据：reports/seo-2026-12-17/production-verification.json。以下未发布/提交阻断说明为历史记录。
 
 # 当前状态 — 2026-12-17

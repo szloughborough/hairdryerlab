@@ -1,0 +1,7 @@
+{
+  "warning": "side-tab at workbench.css169",
+  "classification": "unchanged compatibility selectors; no matching shipped nodes",
+  "selector": ".verdict-split__box,.lab-card,.author-box,.methodology-box",
+  "matching_nodes_in45_html": 0,
+  "action": "no unrelated visual changes"
+}

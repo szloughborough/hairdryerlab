@@ -42,6 +42,7 @@ const base = {
   slug: z.string(),
   primaryKeyword: z.string(),
   introduction: z.string().optional(),
+  faq_research: z.string().optional(),
   secondaryKeywords: z.array(z.string()).default([]),
   intent: z.enum(['commercial', 'informational', 'transactional', 'comparison', 'navigational']),
   priority: z.number().min(1).max(3).default(2),

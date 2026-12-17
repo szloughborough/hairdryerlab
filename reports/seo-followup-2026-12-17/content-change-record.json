@@ -1,0 +1,266 @@
+[
+  {
+    "source": "deliverables/drafts/about.mdx",
+    "before_sha256": "57c7a6512ecf315559493c0d670d79e604737de8e051bd3c48cc16a1b6340485",
+    "after_sha256": "1c3b29dc517dc7d800ecdc027f7046577b60357d3d4289ba73985e2558500aa1",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/affiliate-disclosure.mdx",
+    "before_sha256": "599c52a31b0a7a717bd61f044b0e4ae58f5712c64676b38806c6c1cadee7b2b1",
+    "after_sha256": "e6e8904385f5dc542b0500171275c51b0b6dbc1f2f03e1536dc0b70395af204c",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/aina.mdx",
+    "before_sha256": "8ce5f1a5d011cd59620ea19b28b8fe55de8c80dde204a619ecadc6d87da04b07",
+    "after_sha256": "5e7e9ead43ab4ab8d4d90be1637d8e22a950f2b982e40e13f7723a4c5c06b906",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/best-dyson-alternatives-LAUNCH.mdx",
+    "before_sha256": "592d1a4934eebfd29a3fd937437f37ce529d43ea84e1cf294d33c1b6fde494c5",
+    "after_sha256": "39cee200fb19136dc5bd67606dc33aaf9cc9a58700ab5168809ff5b4be7ba3a8",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/best-dyson-alternatives.mdx",
+    "before_sha256": "d977ea794be1866935801990abf8ce06c54d35355e057120899ea8be20ba48db",
+    "after_sha256": "585f2eaa734948b7dfef4c383947d814bbcb5fb117b909c7a592699f3a746e07",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/best-hair-dryer-canada.mdx",
+    "before_sha256": "0735150aa89969ab0c0b1c9c34a66f5be3f8633ef7e925dac1c89b0b104271a7",
+    "after_sha256": "f64dc555bc7cd8f3fe3b86959cf9c6ba2d0df684cf8fae1e9e143a4faa62b90e",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/best-hair-dryer-with-diffuser.mdx",
+    "before_sha256": "54dc3761a14ad4d9af120c79258e4788ee52ebb4dfa19322a2d0a50c9bc34698",
+    "after_sha256": "7f952d09b39c6a613df1ddd4c1f929db019aece9eab72052cfa6f048e6ddb11b",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/best-hair-dryers.mdx",
+    "before_sha256": "88bf24ebb3bde40b938513d5ed3576446c2305ca2b03f475e322093aa8bc4ad6",
+    "after_sha256": "6667ec187301405c6fccf63b0d4159cb1c5e760306c549670e963c0594fd3881",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/comparisons.mdx",
+    "before_sha256": "34e346c3d4198a24fb70fb6279162af25b7628b7960ca0799b2a62fd5188270a",
+    "after_sha256": "e630dbbeb80fbcfeea6549c42b07ed78b7ce2d156674819a127ed64792bdd28f",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/conair.mdx",
+    "before_sha256": "7d846273e4d1004bcce0cafda9e78a539699a4a41e818065178d11956f3ea7aa",
+    "after_sha256": "89224f43d52f5ede58861a3383adf3e884f0dc19dab4756caeafaa9123d3c9e0",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/contact.mdx",
+    "before_sha256": "5006bfb80499485e51910ec70824c32ee175dcf15a037178977dd2fe3832e98f",
+    "after_sha256": "37c050c77ea5001ea2e067fce26fb576e9834253a2356d51899d5986cdee24ca",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/curly-hair.mdx",
+    "before_sha256": "773e63a6e4c74764b9737e52f0f684c5d9a0a8692e33f18c187bb051c8104328",
+    "after_sha256": "acf01a29d1792f74738eda446e1be3355e8e4de097f8e5aa819fb73506a7a0cb",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/damaged-hair.mdx",
+    "before_sha256": "0377f689181479601a6d55f9351ee9597226e035142d6fd1fdf7fc8cbe56fadd",
+    "after_sha256": "0a8ff33db058bb1344848d901a665fb4d42864c526bf2b19409c0105335cd6fd",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/diffuser.mdx",
+    "before_sha256": "e9ee0bfe79a83af416e7360edaa8c356efae891787c7c9ebb16bbc2073af5ffa",
+    "after_sha256": "2db5dd589b7764ea51d96886c2a20eaf4be5cdad215fbb6456bdf1dd09bad43e",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/dreame.mdx",
+    "before_sha256": "c415d83688df7f029e8882dff2e6a46ea11ef3d3938d33fcd474c8f008ad391d",
+    "after_sha256": "974cd4e24a8d95e4f60f55bfadb9720a0092747e8557dfe2fec7ceb0b1d29d9c",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/dual-voltage.mdx",
+    "before_sha256": "4d16ea6d3a852d6adb7f7dd299347d827b382d533dbe90e3f287ce79aafbe01f",
+    "after_sha256": "3414ec140915dc920187cfdb675032ca4b254c171a4969672e3193ae2c302411",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/dyson.mdx",
+    "before_sha256": "15643b04c03105b4d954941cdd9d4b3af95942c27622c2de63fe46ef903439eb",
+    "after_sha256": "c83f424483a6fff4aed4c2958158e619845277f751792abda466528d7f9d78b9",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/editorial-policy.mdx",
+    "before_sha256": "adb81dbe3b79ece3bcbd1a43754519ffd1d7d5556e8d88fddee847221ae4f999",
+    "after_sha256": "a11fe0432ee1169bfdd7b8a0771ba3190c5fa56650e21a6279e307a34979f4f5",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/fast-drying.mdx",
+    "before_sha256": "dd387d98c87b0f1f5259fc4587a792531cfb05be1e799f8b58ba78730b915043",
+    "after_sha256": "9c43a42d3a32ed4a7cf9eff8549b8473f3d1b08232ffec75f9b245bd699f15d2",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/fine-hair.mdx",
+    "before_sha256": "22538906d129096fe86ced67ff353930690c2ccfea0572891485dba107554653",
+    "after_sha256": "94f59a85e7087d22e31972fa5613a0ef3b1dc708fdb3362655e60b77a3b009ac",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/frizzy-hair.mdx",
+    "before_sha256": "dc69a15553fd808d6f6c61b486aeb93d4486809aa7f8410423df02d8699f857c",
+    "after_sha256": "2470f60552012014277ce5a2d28777227ef324e91e6f2b4c077142f147118144",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/guides.mdx",
+    "before_sha256": "4c4310784f368a02c04cacc5e654822ee70277a1859caba5d004a2a529eee6c3",
+    "after_sha256": "b982c0e992d0974bc9ddef4d8742c926aad0168a48b590964c57cf38da0a9ec7",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/hair-dryer-care.mdx",
+    "before_sha256": "c95fd92dd788bfab7b84bc5f5a99dbc6c947e26131cecb54fb94be2123331449",
+    "after_sha256": "dad58a91a667513d9512759994566ce1afbac4f4fb4fe914eb2bbf6346f25ac3",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/hair-dryer-lab-editorial.mdx",
+    "before_sha256": "87ddd399d081b602b1e5ac6a40899f2e6f81fcefa32c0ac7ef40f781e812cedb",
+    "after_sha256": "ff93726aa450677fa7a8693f002729af4d8850866c0d50102642a3f02f373578",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/hair-types.mdx",
+    "before_sha256": "e885b7265cc38ef321f008bc33640859ac16357a6349ff66e5ce8e4b584c76a1",
+    "after_sha256": "753e5c029ea8b0d2edfbd2afbd918c0a6a31a83c2ca6c27985bf75373292b220",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/how-long-does-a-hair-dryer-last.mdx",
+    "before_sha256": "a9791a0aa08c2559bf4f481dcdf8549b61dd11b3229a4b4d955606d5096cadcb",
+    "after_sha256": "78cfa9d5868cfb70268a2760fbb3f8042690ac0c059bd3dda45408c5abc179e5",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/how-many-watts.mdx",
+    "before_sha256": "bbf9cf63b7516c4c382f4ad23ae156fc2f6adecb569c85cafc72c7bf9d233237",
+    "after_sha256": "f39e9f37c63a53b7dcf373e9f20bf8284a3a570705384a5cc0b5fb66226e8cbd",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/how-we-test.mdx",
+    "before_sha256": "4fdd6314bd85a733535ccf847605c9a5c64981bd16cdd047c7300b99477c6ae0",
+    "after_sha256": "c9f4d565a4f776908bb890f66e34d3846202825294e3c5d7b89ee2ac202db536",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/ionic-vs-ceramic.mdx",
+    "before_sha256": "a411c2abe4c947ca3a745adcbede955875643c4c4513527b3e7eb9581e971a8d",
+    "after_sha256": "280a982bada8b7c8d11aa5d6f5e93d771bf58f1725431d4fd456b692ad834fcc",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/laifen-vs-dyson.mdx",
+    "before_sha256": "fbfe25f40c2d1855d056e86fbf1c536031a28da42d49445ab4df9e4e87c17977",
+    "after_sha256": "307d87c2abd2960e355cf4b8ae2c96367bbf802f1a494b79cdbd8556dc0f8e6a",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/laifen.mdx",
+    "before_sha256": "73e5fa9711c2245373ac35fd396e4ed5932297edcb31d8d0ea1f0bfa55eff1e1",
+    "after_sha256": "783d970834294ed3460ec82441486d80181a995796fa2f092334b9214d1d299e",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/privacy-policy.mdx",
+    "before_sha256": "9302a2e82ea91b8a242b482ffe1a24355e18133c98f989640c506cd275258b7b",
+    "after_sha256": "86c9a5158ae24b5637974d6f7fab685436dcdaabe1aa24b17e7a684adfadc497",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/quiet-hair-dryer.mdx",
+    "before_sha256": "0d3d4bef46112742eb1f9640f72f712f75de1c5e98190898ef904b189f72f6fc",
+    "after_sha256": "3434242179e2566b7d4abaa012d39168e22fc9b4bfba7f8223d1f83e0a877fb9",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/remington.mdx",
+    "before_sha256": "f771a8edfc3df05d20df3850ee349ccec96cdacd2487b6f43e43d6c8860a7516",
+    "after_sha256": "3f4e654f349b2b1024d2c96103f69ed90f957705085495c780a1eb45483479ae",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/reviews.mdx",
+    "before_sha256": "6db8454ac7fe4b038fb2974a65c307e0229aa042f86ebe56a3902a72589dc22a",
+    "after_sha256": "1e1dc000dbce2bf5bee576485276daf53c36c98765b8dfc0057308f4d59ddec5",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/revlon.mdx",
+    "before_sha256": "4feda02c73fb59a6489dd6d8fd943a713d4ee083055f3dcfe278a6f73df08dab",
+    "after_sha256": "3240bb02c55efbc4b3efae2da72d0799e48bb6e27b4fc7ca6031a277fabbaa5f",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/shark-vs-dyson.mdx",
+    "before_sha256": "0bcf9f7d90380f3ce2d56ee49b54bc3872833831e9c4618d0e14b8b365dd4781",
+    "after_sha256": "b3e3b427ee7217fe4e632d7f0639a2d8f15eac564ab00eebea673a30ba96be0d",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/shark.mdx",
+    "before_sha256": "f708b520c7693f7196f0dd08c4a9c2a1bccbc7fcbcf4ad1bd186ad046d08139f",
+    "after_sha256": "6d10dc0cae0dde010cd98530a3e6e4b3ad5b01ce5c26c2790c205e08f676cf4c",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/slopehill.mdx",
+    "before_sha256": "a87115be369a41fe99acb14bb126eced32fe1c381aa3285de39a2b49163d28d8",
+    "after_sha256": "c76f3a3593b4d95dcbf9a0790c9c64714883e010956e64b8c967a110128bf8ad",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/terms.mdx",
+    "before_sha256": "54b3ba315e6ce8948865175d84943a0d6f487ef865e450e163983f1c4962d62b",
+    "after_sha256": "550dae83f5cce5182f777401f99dee9401176abe1bf2a7f7cf11056547be5bed",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/thick-hair.mdx",
+    "before_sha256": "5355dda1478cd224d90df1e9b4c2c80b12d84ea9d97fb213adf939bd4b423209",
+    "after_sha256": "ead62d52455ae7c28d22483b9a3067616f7850e41d0424e402f4550e84d76754",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/travel-hair-dryer.mdx",
+    "before_sha256": "c5f51fa362983bafb4ee0373908f83fb2530de1f871563c1da979ee57a2a55da",
+    "after_sha256": "0bdca9ad8dd548e3a94adc1679457575837fbb3ac69feddbd008fda3b647e974",
+    "change_kind": "FAQ record binding only"
+  },
+  {
+    "source": "deliverables/drafts/under-150.mdx",
+    "before_sha256": "7453eafb1311179c318ebb3a25218f6f26f97b1271bbcd30d96c6ca48397f5c3",
+    "after_sha256": "241b37565ed3ac6529938dbd221606ffe377a01087dde073af66661be940c8cb",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  },
+  {
+    "source": "deliverables/drafts/wavytalk.mdx",
+    "before_sha256": "4720e5bc7b471bd846cafc08d966b936c94cc6f599544b168b091c6b5dc928e1",
+    "after_sha256": "8c24f8c7019c203318a458fad0e2797b6407b63d39cd49d69a0c5bffff1adbaa",
+    "change_kind": "approved scope/FAQ/editorial content correction; binding added"
+  }
+]

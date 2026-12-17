@@ -1,0 +1,23 @@
+{
+  "changed_sources": [
+    "deliverables\\drafts\\aina.mdx",
+    "deliverables\\drafts\\best-hair-dryer-canada.mdx",
+    "deliverables\\drafts\\best-hair-dryer-with-diffuser.mdx",
+    "deliverables\\drafts\\best-hair-dryers.mdx",
+    "deliverables\\drafts\\conair.mdx",
+    "deliverables\\drafts\\curly-hair.mdx",
+    "deliverables\\drafts\\damaged-hair.mdx",
+    "deliverables\\drafts\\fast-drying.mdx",
+    "deliverables\\drafts\\fine-hair.mdx",
+    "deliverables\\drafts\\frizzy-hair.mdx",
+    "deliverables\\drafts\\laifen.mdx",
+    "deliverables\\drafts\\quiet-hair-dryer.mdx",
+    "deliverables\\drafts\\remington.mdx",
+    "deliverables\\drafts\\shark-vs-dyson.mdx",
+    "deliverables\\drafts\\shark.mdx",
+    "deliverables\\drafts\\slopehill.mdx",
+    "deliverables\\drafts\\thick-hair.mdx",
+    "deliverables\\drafts\\under-150.mdx"
+  ],
+  "reason": "Retain original grouped numbers while removing individual risk predictions and correcting the C$100 versus over-C$120 mismatch."
+}

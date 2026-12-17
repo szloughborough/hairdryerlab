@@ -76,3 +76,8 @@ PROJECT-RULES.md与AGENTS.md是规则入口。数据快照仍2026-10-02；不承
 ## Approved SEO refinement — 2026-12-17
 
 用户确认809dbee规划后，原URL全部保留。总榜主词best hair dryer保持；加拿大渠道/电压/售后页改以buying a hair dryer in Canada承接独立购买任务，旧主词保留为次级词。首页主词hair dryers canada，三个已识别H1部署缺口及限定metadata按批准清单修改。44索引页不变，没有迁移或扩建；SEO效果仍待发布后的真实数据观察。详见reports/seo-2026-12-17/implementation-report.md。
+
+
+## Confirmed live-audit follow-up — 2026-12-17
+
+Scoped maintenance corrects sample/country/model inference and makes purchase checks, source limitations, questions and author identity easier to find. Existing data and product references remain historical2026-10-02; evidence binding is not fresh fact collection. Direct model navigation supports informed affiliate actions without repeated buy-only destinations. HTTPS protocol correction is live; component/content work remains local pending a new release instruction. No current GSC or CRO uplift is established.

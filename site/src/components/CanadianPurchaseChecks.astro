@@ -1,0 +1,13 @@
+---
+const checks=[
+ ['Seller & returns','#where-to-buy-a-hair-dryer-in-canada','Identify who sells the exact listing and read the return terms.'],
+ ['Exact model & bundle','#canada-hair-dryer-price-comparison','Match the model and included attachments before comparing a price.'],
+ ['Voltage & plug','#hair-dryer-plugs-and-voltage-in-canada','Check the rating label for your destination; a plug adapter does not change voltage.'],
+ ['Warranty terms','#hair-dryer-warranty-in-canada','Read the written terms for the exact model and seller.'],
+];
+---
+<section class="canada-purchase-checks" id="canada-purchase-checks" tabindex="-1" data-purchase-checks>
+  <h2 data-heading-key="purchase_checklist">Buying a hair dryer in Canada: four checks before ordering</h2>
+  <p>Use these checks for any model. For recommendations by hair type and budget, <a href="/best-hair-dryers/">open our separate hair dryer shortlist</a>.</p>
+  <dl>{checks.map(([label,href,description])=><div><dt><a href={href}>{label}</a></dt><dd>{description}</dd></div>)}</dl>
+</section>

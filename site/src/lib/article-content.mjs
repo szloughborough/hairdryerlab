@@ -4,7 +4,7 @@ const text = node => node.nodeName === '#text' ? node.value : (node.childNodes ?
 const clean = value => value.replace(/\s+/g, ' ').trim();
 
 /** Derive machine-readable answers from the SAME rendered nodes readers receive. */
-export function prepareArticleContent(html, moveIntro = false) {
+export function prepareArticleContent(html, moveIntro = false, moveFaq = false) {
   const tree = parseFragment(html);
   const faq = [];
   let inFaq = false, current;
@@ -25,6 +25,22 @@ export function prepareArticleContent(html, moveIntro = false) {
     }
   }
   const intro = [];
+  const faqNodes = [];
+  if (moveFaq) {
+    let active = false;
+    for (const node of tree.childNodes) {
+      if (node.tagName === 'h2') active = /\bfaq\b|frequently asked questions/i.test(text(node));
+      if (active && node.tagName !== 'hr') faqNodes.push(node);
+    }
+    tree.childNodes = tree.childNodes.filter(node => !faqNodes.includes(node));
+    let previous;
+    tree.childNodes = tree.childNodes.filter(node => {
+      if (node.nodeName === '#text' && !node.value.trim()) return true;
+      if (node.tagName === 'hr' && previous?.tagName === 'hr') return false;
+      previous = node;
+      return true;
+    });
+  }
   if (moveIntro) {
     for (const node of tree.childNodes) {
       if (/^h[1-6]$/.test(node.tagName ?? '') || node.tagName === 'hr') break;
@@ -35,6 +51,7 @@ export function prepareArticleContent(html, moveIntro = false) {
   return {
     html: serialize(tree).trim(),
     introHtml: serialize({...tree, childNodes: intro}).trim(),
+    faqHtml: serialize({...tree, childNodes: faqNodes}).trim(),
     faq: faq.filter(item => item.a),
   };
 }

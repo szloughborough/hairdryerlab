@@ -147,24 +147,27 @@
   "manual_checks": {
     "desktop": {
       "status": "passed",
-      "artifact_sha256": "3de5e0a7f1cdc475940075b742254b4ab89e638709f9c217d27a30fed86257ee",
-      "evidence": "screenshots\\after\\seo-2026-12-17\\capture.json",
-      "date": "2026-12-17",
-      "scope": "10 representative pages at1440/768/390; 14 interaction assertions; browser emulation only"
+      "artifact_sha256": "9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72",
+      "evidence": "screenshots/after/seo-followup-2026-12-17/capture.json",
+      "evidence_sha256": "b5768ed4c0c56959e7b45abe372033093b79a002f2626d2d1ddadc7bba637f1a",
+      "scope": "7 representative routes×3 viewports;23 real interaction assertions; separate3 FAQ semantics states; emulation only",
+      "date": "2026-12-17"
     },
     "mobile": {
       "status": "passed",
-      "artifact_sha256": "3de5e0a7f1cdc475940075b742254b4ab89e638709f9c217d27a30fed86257ee",
-      "evidence": "screenshots\\after\\seo-2026-12-17\\capture.json",
-      "date": "2026-12-17",
-      "scope": "10 representative pages at1440/768/390; 14 interaction assertions; browser emulation only"
+      "artifact_sha256": "9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72",
+      "evidence": "screenshots/after/seo-followup-2026-12-17/capture.json",
+      "evidence_sha256": "b5768ed4c0c56959e7b45abe372033093b79a002f2626d2d1ddadc7bba637f1a",
+      "scope": "7 representative routes×3 viewports;23 real interaction assertions; separate3 FAQ semantics states; emulation only",
+      "date": "2026-12-17"
     },
     "keyboard": {
       "status": "passed",
-      "artifact_sha256": "3de5e0a7f1cdc475940075b742254b4ab89e638709f9c217d27a30fed86257ee",
-      "evidence": "screenshots\\after\\seo-2026-12-17\\interactions.json",
-      "date": "2026-12-17",
-      "scope": "10 representative pages at1440/768/390; 14 interaction assertions; browser emulation only"
+      "artifact_sha256": "9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72",
+      "evidence": "screenshots/after/seo-followup-2026-12-17/all-interactions.json",
+      "evidence_sha256": "c32c8198c72bf3e5a74daa49f201ecd49d0cbbe7b80254603adc504475ed9f67",
+      "scope": "7 representative routes×3 viewports;23 real interaction assertions; separate3 FAQ semantics states; emulation only",
+      "date": "2026-12-17"
     }
   },
   "quality_commands": "pnpm --dir site quality:audit; pnpm --dir site quality:test; build:strict includes published and SEO quality gates",
@@ -179,11 +182,42 @@
   "approval": {
     "by": "user",
     "text": "确认",
-    "date": "2026-12-17"
+    "date": "2026-12-17",
+    "followup": "好的，继续优化你找到的问题"
   },
   "directory_introduction_urls": [
     "/reviews/",
     "/hair-types/",
     "/comparisons/"
-  ]
+  ],
+  "final_faq_urls": [
+    "/reviews/",
+    "/reviews/conair/",
+    "/reviews/dyson/",
+    "/reviews/laifen/",
+    "/reviews/remington/",
+    "/reviews/slopehill/"
+  ],
+  "required_modules": {
+    "/reviews/": [
+      "[data-topic-directory]",
+      "[data-final-faq]"
+    ],
+    "/hair-types/": [
+      "[data-topic-directory]",
+      "[data-cross-guides]"
+    ],
+    "/comparisons/": [
+      "[data-topic-directory]",
+      "[data-cross-guides]"
+    ],
+    "/guides/": [
+      "[data-topic-directory]"
+    ],
+    "/best-hair-dryers/best-hair-dryer-canada/": [
+      "[data-purchase-checks]",
+      ".canada-model-examples"
+    ]
+  },
+  "faq_research": "site/src/data/faq-research.json"
 }

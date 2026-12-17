@@ -1,0 +1,912 @@
+{
+  "at": "2026-12-17T13:38:57.686Z",
+  "results": [
+    {
+      "url": "https://hairdryerlab.ca/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6547fefefbd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:46 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=8rSS261Z20S4xiP2D1ETh%2FVJvzkUEU2ePxnm2SXgvbR4qtf4RdLxAQyWEaSwptS4n9jJP3KqSnihtrNGHSyZh9I78iozAM9pFg6fnHdmFrPFx1N9nv%2FJqKYtZLhKQ%2B3FzFw%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 19664
+    },
+    {
+      "url": "https://hairdryerlab.ca/authors/hair-dryer-lab-editorial/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/authors/hair-dryer-lab-editorial/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654810916bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:46 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=1hRKIy%2FVY0LwDuW7ASmTMMJaDlnZuILA4BjSd6eeVEBXXnzcjq8aa1XS2xE5amIJmzD6kUQ39T9opGfRbeE9ESvLMIotB9ncvcDUfeKVL5W5CeLBbHYviQtACRkcH%2FSQKhQ%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 26639
+    },
+    {
+      "url": "https://hairdryerlab.ca/about/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/about/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b65481090dbd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:46 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=oUcuxygCJTLz0ESmobt5Va5QFagUst4mbcVeheNXVvN5TSmKwRO4qu6yoapcB4wzDi8t49tb%2FVpxiUzsDATIEny6ZJ%2F4MOsajN0LY2YtwDiIwkHaiMqw6kpkvK6jDf%2FH5%2F0%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 28340
+    },
+    {
+      "url": "https://hairdryerlab.ca/affiliate-disclosure/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/affiliate-disclosure/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654810913bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:46 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2F%2FliC0A4A3A70ILKqADCbMpCwTN2dbVItcNYDOFiWeFhqjdsO%2FqLTrk1JIPLLkl%2F0G0eUo41XAqetSgw%2BFZ8knu%2FrAHX6mvJNpDpZm2jStgs23UGMPtfj3FtZEEvHVw5mR4%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 29996
+    },
+    {
+      "url": "https://hairdryerlab.ca/best-hair-dryers/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/best-hair-dryers/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654810918bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:46 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=2K%2F9sBIjtM1gj4kIpZkkwkoMqkih4iJ0Hrj2dBMUtTYxBZBkTXcJN7T0ET1gTXHRU0hnQzMypm9AyTsDPV2kWtPVgvZR82U%2FK6sxoCeMxMGsyn27zsRs%2BqpaIaz5%2FCz%2Fxbc%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 91685
+    },
+    {
+      "url": "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-canada/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-canada/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654861d7abd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:47 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=b7GJwbu5lirjo9npOsPSmSfJ0WKfIyhtc6jnjRymTO3P6prfaNVkaQCezdkRvUDl0CQHfdiBtcd4Or59weNZneBsA6AqP%2FTemQdMZcBn9IUYx108OXpS31wTjSlI9QhSCw0%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 71562
+    },
+    {
+      "url": "https://hairdryerlab.ca/best-hair-dryers/under-150/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/best-hair-dryers/under-150/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654861d83bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:47 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=DnhmzxcAPW4s0zs8CrY8ykeXxWJnzeIIiMYYLn0z9AzD4sde22bOREEY4ihpQRAIbe8rt66C1ApfsReV29A%2BOYowRjh%2BXbqbkTPnTiD9U8smPJvYHewe%2BPgH6GfPFlPEO2A%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 81446
+    },
+    {
+      "url": "https://hairdryerlab.ca/best-hair-dryers/dyson-alternatives/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/best-hair-dryers/dyson-alternatives/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654861d7fbd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:47 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=JrCeP%2Brwuj8fA0lAtWhj9iKR1dVC4gzg%2BT9jrPSgkygHoa36T4OP%2FVvqWGtgk9liT8gNlRIi6AqOFxGkRz30cT2363ZlCvdQpO8GCHz90mSV%2F3yF6zQKdpeXG9EDiYqgOcA%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 91661
+    },
+    {
+      "url": "https://hairdryerlab.ca/best-hair-dryers/fast-drying/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/best-hair-dryers/fast-drying/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654861d82bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:47 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=h1OKAxW7sWn5nb4BPl4wjxfIpmSRhXt76l%2F%2BX5iJHKj2fN4aizEvt84BzSyrzHJqVD3Lgs97pfvCw1y737ENR7ye4MJXr78wvxk%2B5QwXUUCvdPcx2uZ%2B1f8yc%2FY0znwZrMI%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 84320
+    },
+    {
+      "url": "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-with-diffuser/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-with-diffuser/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654861d7dbd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:47 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=KUdlAzqYnvfDNlnovMLH%2FS9LjfmyCaPTUrJ9DZcBKivdwP%2FAq98cijvsbbanqzSfG%2BFaOMHFLSE%2FPBdux%2BpiHFEQAmJYvYnl5VHNa1XH5HZE7QYNtJXQeHVTi2QD8T6VPgI%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 80364
+    },
+    {
+      "url": "https://hairdryerlab.ca/comparisons/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/comparisons/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6548ac9f4bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:48 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=BqE2TTz4WLWtGFtXdpVgPcWGD3J3AvAUkwzC6OxEm2AxpESzSLIiz61ZoW%2BXo7tEF01LBLCONBNqLSSiTKDfZBwCBEIRdFovqS51DJeMWszwLaq%2B1Fcl%2FfwH9Ua7O5Ofwfo%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 25094
+    },
+    {
+      "url": "https://hairdryerlab.ca/comparisons/laifen-vs-dyson/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/comparisons/laifen-vs-dyson/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6548ac9f7bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:48 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=S6kR1zMc29V3ODfBvDXkKmMY16a%2FIbYJ3Oaczidya%2F4rpTYdfEJvtzWQKbuIpO%2F9pmc0bxvykPfPWVgJ5wr4OYklCLNhjb3OUbBvno4tUJDUtwLRq3GGk1SmHgsd1Dq%2BXi0%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 77014
+    },
+    {
+      "url": "https://hairdryerlab.ca/editorial-policy/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/editorial-policy/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6548ac9fdbd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:48 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=HttYmMD9yVqA5ocwVQwvyX%2BMm%2ByVKd3eaaNKSncrEZ%2FHAwS0ycKaYK7zo9W%2Fvsm95GP8cFVsdSz%2B%2B1EcBMnSSffrBHKfiEq%2BfljyuNOt%2Btc8z7BfqBKSxf%2BUJzH5hglt%2B4s%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 30749
+    },
+    {
+      "url": "https://hairdryerlab.ca/contact/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/contact/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6548ac9fcbd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:48 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Yo5E%2BMTve5Wk0lHG2F5DwBswA4y8rCemkmFKDqRXy3RbDflHx%2BgitvpHrxelxNUT4KocxnMIOW%2F01lBAketWm5xps4%2BhJgjqyvxXs%2BVH1D%2BoGoL1FlECkFepNkazyTL1e1s%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 26275
+    },
+    {
+      "url": "https://hairdryerlab.ca/comparisons/shark-vs-dyson/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/comparisons/shark-vs-dyson/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6548ac9fabd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:48 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=U4eIHTLQl9B2Jk15UdAobSfHtDd8dlc86bMFvBzZItW%2B2i%2FjsrFzWdRqvzlkh64sACRWpkpGTE3WA1XTBqNBZUB1%2FxJU7bL4d12wqmSslxt%2F0aYxRXgQxhqiNjNZoQt25ow%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 68022
+    },
+    {
+      "url": "https://hairdryerlab.ca/guides/diffuser/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/guides/diffuser/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6548e8d99bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:48 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=O8m6KxHRS8GhCwPW19RYEcYAjYpLCJs0zyKz8e%2B49tSAF02TbQM9jVsbphvutIwsPhe9gXxEn3136RcbTWFMq2qINAYKl5fhlMXaE7eG9GhBjKFTOlDHy6vlZOn14Y21d6U%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 36938
+    },
+    {
+      "url": "https://hairdryerlab.ca/guides/hair-dryer-care/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/guides/hair-dryer-care/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6548e8d9cbd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:48 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=UrNfyEgT0we5vMslk855y4cfcw5TG7m8aTogj8z1Cy6%2FJynPvnXxXb3ikjX2FE3Iad3amMabUGv2Du64eXlNt9HazJYrqUKWaM6ikWpBW9sfH1qxnj31CP9Z0xEy2pRMQp8%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 37158
+    },
+    {
+      "url": "https://hairdryerlab.ca/guides/dual-voltage/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/guides/dual-voltage/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6548e8d9bbd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:48 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=qZGlmJWUs76CLTGq0Leff4TU%2BIQ8yW7gqjhj%2FDL1NgEwcNGH%2BwnU8QTY1xWc61U%2FEKtZ3A3HddEdKEQGeGt9d1L0VbqpTuOxrLTyGXKtkAYicEXbYsF8H5IyWArDiI3XNxw%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 36973
+    },
+    {
+      "url": "https://hairdryerlab.ca/guides/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/guides/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6548e8d98bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:48 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Ln14EJrOXmDCCl5vgx1mIvFUrVmtFs9xXxy88Z49%2Fxnt2%2Fx%2FAwBtycQTlqg%2B0ViM3QtiDX5b6yCqsLrOy425juwXHuOkTsxGcEG12WRCmKk99I18D%2FTK3Kvx91c1h1YKYMk%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 32108
+    },
+    {
+      "url": "https://hairdryerlab.ca/guides/how-long-does-a-hair-dryer-last/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/guides/how-long-does-a-hair-dryer-last/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6548e8d9dbd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:48 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=mrZK3hFgzY9QJJ0jFLHvxEja4Opxu26n08VccA3S3ogx14sDw8oa4nKmjcNq9DeIe93Rhkn2YGt7bFS60sE2Qy74QR8T7Rrv3TMIxN3JzH5H7k%2FUrefGfDvlvdmLOr6WPM0%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 37615
+    },
+    {
+      "url": "https://hairdryerlab.ca/guides/how-many-watts/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/guides/how-many-watts/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6549bfb31bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:50 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=i2nROa5%2FAPLWdSyDBzEYj0nV6xMF7KTxSa2bYOZXjxCXWsDJLXWqUEbwzCjMKvT%2BHyferjwmkWnaz2oPfCueStYx9YWBElXSA1w%2FX6Qevg3mMxgToJDI5FDkkq6FjHzhOjQ%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 35137
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/hair-types/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6549bfb34bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:50 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=3okc2R2Tx%2FlHC2VecjyPHZdcVJhb0StqyWemANHz6acisOJG9rSc0Nrd0OA3zQfnFixd%2F3Pr%2FI8PsVWtEoJkrttgOSLQTldtatuJFaAdpZ2xKsDz21m7zfXIwpHKSM3GHSQ%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 30614
+    },
+    {
+      "url": "https://hairdryerlab.ca/guides/ionic-vs-ceramic/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/guides/ionic-vs-ceramic/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6549bfb33bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:50 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=1%2BKRDDWPL%2FdbBzjHL2o0u1C8anyHLHCL5tmQjX4VQmrbUcjv2KhIOHhdYcqhugZ8s5F%2BSx9SZW4oDEi2E6lruLrEs52%2F%2FLfKR%2FZGBYVWtyIiN5Kne49EccQkijx9vfIMvNE%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 35414
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/damaged-hair/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/hair-types/damaged-hair/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6549bfb39bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:50 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=1Flc%2FPV28n9WPTBZtjncepS5RvJP4wQZ7RHXJpxRfCboKaQt5RdSnlOLtGdT4K6btPu28tpYkfznzShDJU0Idl1FK4nmw2afkL0UpzD4FdiUvnnlLXj57NjYPg%2B88qmtMJ0%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 74633
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/curly-hair/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/hair-types/curly-hair/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6549bfb38bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:50 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=JciqaQ1GNgeEJlx8xgk8mLUIsOliWL8RYxR0q4aLV8B5GiO%2Ba9ygFxvn8dSggqWTpSB5mBOL1jD92fDotcYSeIxq%2F1D1NCwElyYD2MZ0ogs1EyN5H1EaN8k0F9%2BjXkXeiTE%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 76280
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/fine-hair/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/hair-types/fine-hair/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6549fff13bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:51 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=hNZ9i2T5wztASnL0LEJlKix4jlqBK5cmk3iQwQv6GT9vNOM2Qhj1ljRpWpbaEu2OadSsAvGP0HFn8l2VuhkNnPNHeS9mnv%2Fvh%2Fw97YyT1cRP0XaqFR5EuhObTd1HMsQ%2BLkU%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 74509
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/frizzy-hair/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/hair-types/frizzy-hair/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6549fff15bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:51 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=qnJaFiw%2BSdx6BA0XhtY6UstJTH29fSJqlFGqIxU2TbVW9FPcOvZVZkoblawtv01me7bz0k%2FajZNW7lbhRg9bT8Laxup2GHrx0YqmzKma2zHJ%2Bq6OLsrZ5VKPj72%2BgC2qdEk%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 72694
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/thick-hair/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/hair-types/thick-hair/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6549fff19bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:51 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=sXV2o7U2cmKv86nj524kPMGx%2BDPljsvLX5oVNzjH2mOD4Sl726R2h%2BqiAV%2BHUFRc0vdr4VbDziQBDMl%2F5g7P7I2eopsaVw04ar%2FXIk24PLmryFLxSL1VXYC2SzPqEWpxNCY%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 77093
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/travel-hair-dryer/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/hair-types/travel-hair-dryer/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6549fff1ebd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:51 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=G3ic%2Bb3Y%2FLOslwh1kmuH99AtTs%2FcqyoRlxt8aP%2B%2FDOrio68%2Fwp8Zj8m6lYqZ9NjpibZOG%2BHIQ6xqWGg%2FcpWvCx6UZhIIa4ie6uYkRk7Un1ZVkuI%2Fkm9HnYfPtvqwfN0ydxA%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 65657
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/quiet-hair-dryer/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/hair-types/quiet-hair-dryer/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b6549fff18bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:51 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=6ydVo9EW8NmX7dfy19kRimxQNgkwMKRoqd2z4UC5jvKVtnXj%2B%2B%2BfCUCz3wo9qGKpZERcsfb2FEdRFY1HffxU3yfo48J%2BoNmur5ml9aHMwZuQ4brvzy3SQzcxTG%2BA3VeZyto%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 77700
+    },
+    {
+      "url": "https://hairdryerlab.ca/privacy-policy/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/privacy-policy/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654a56b98bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:52 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Q0tHNCN6%2BEKdrvjDhV5xw0G8uvkRjrAHedOt7XC%2FfgjRLB0LgMVJniwuHF4aHHRbOjzaGTv8HO5jIqJfvjaF4YAW%2FtcomVz6Pz02vL0YxHesoiacZRr1abnbuBJoZbX5vyI%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 31691
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/reviews/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654a56b9abd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:52 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=UFd0PriLcFM2Xgj8tPqcrMarcooVP241GNhymJDKAg1A8yWUxdXfugMMvXy914DEpOkz9U3Oy9btJEBQlAfqfhO6I8fI9r0qcpuPIzsARLrgSjklROMNEOxiTSe8ut6HoOs%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 29797
+    },
+    {
+      "url": "https://hairdryerlab.ca/how-we-test/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/how-we-test/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654a56b96bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:52 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Gi64ZDiHFzZHtQblanKkgDrUBDYD18oq%2B9yiXLVE6ckD5ir4qd1XWSKYeWylPMFvCJ0TGnulgUPjxS2lU%2FbaQLlz%2Bc8qA8vd0uO%2BsUpkxILLktrjuTcwa2ri3JzxJZzNPEs%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 51487
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/aina/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/reviews/aina/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654a56b9dbd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:52 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=E%2F1uUmpU3jZcsVyqsMbQZOxaX7ZYSsrLEctsmp85JOfqzSiL6QrdVgWTsERroA%2BSRLT0QZbKCX1ZwXSEoOjoge0H3dpqJZvW%2B%2Bc0n7LTOltCDOK%2Ft%2BIFW4pUtyfULlfao5Q%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 44348
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/conair/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/reviews/conair/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654a56b9fbd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:52 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=kuMvRVr5WAHgSy5l9fiD%2BQX1k3%2F9ZWDJxgjKnkEG%2BTavnCglH9ekEW795gaQ4urSWoLGiw14GilvQoj8%2Bwxa535atfKC%2BD4dnvPLnR%2FvttwesZAtpe5Ozq%2Bu%2BZx%2B5YvsyHk%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 61031
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/dyson/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/reviews/dyson/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654ab9931bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:53 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2F0EpcP1l2B9be3YrP5EmAy7XT%2FLr%2FiN1u%2BuX5mUgrtSo%2Fyy60sbQOu6ja1NWIX10AvNcIBBdKQHxG9tmpFZAPZ4OYuDjz%2BnVyQDYADX5h0ZcOKs0m3W%2B1O2W%2ByME%2BykpYvI%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 56425
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/laifen/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/reviews/laifen/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654ab9932bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:53 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=BUIymjwHUQSgqMwEOZi7zSrRvhwB%2BWLU3z8HieiUSti%2FBpZ7gX3chtFjKQ8vPXnf5VAvtQ17MQfRYrDGQPwAu3DDY5cek8NjMUrJftpd2Jd3KKmVZWL%2BQnPVqPZoqjkHrIo%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 85093
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/dreame/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/reviews/dreame/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654ab992fbd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:53 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=muaKw9IBm9XRvOPnhgbvlKvanwWh%2FVdd05tqw4xU%2BqMH1JeWniDZB1hveBspuk5JCVe6A7GEib4GeDmBVwLO40JY8Cm8DQQcG3759OZsQqaEfwN8SxCpei3Z8bqZKxPlcoU%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 60142
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/remington/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/reviews/remington/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654ab9933bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:53 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Kwn4ZfUdIe9PpEp3duGZGsSdHuNKOObgdCEjL0CUxPNuVV%2F%2BFeYpXBr%2BML6OfI4aPVrA%2FB%2F%2FloHB%2FspDL3IGGg7ay7egjF%2FZLwQRcYYZkDaaw0kkFhVQgEgymiYgWRg87dI%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 53391
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/revlon/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/reviews/revlon/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654ab9935bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:53 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wxqnizP9nhTAds%2BEZvhJhv5hSASXqUgVTYzSX%2FhKRXZE8O8Osfvbp9doWTp71e1iB4WAU%2FvR97sBBaz3mE7EZeUfTTKaSHK7kWPhMjESl8EEX641Y6kzQgE0zgl8JXC2Bdc%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 46389
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/wavytalk/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/reviews/wavytalk/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654b05cdebd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:54 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=NnH2bxrBNu8VqKzfIj5bQ6FwxHu1Mu8CTBOSrDwyl%2BEqmuUDh8vzGTz%2F5Uho3uJrYK8uVi4JiPtTjrdmmSwgptxrAlvgZtyIVOmG1me3sJw149FwXG8BS6KegKStyp21UKU%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 47921
+    },
+    {
+      "url": "https://hairdryerlab.ca/terms/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/terms/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654b05cdfbd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:54 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=YuFoSA2Wk2qLXmij7WRak8iK6sjgTr1GYtK2NzuDSDCedQVdJ3XsqyjIpd8jCGMwKv7kjKQ9KwvPDutTls6USodH%2BjK6RvIDu1nuxcBCsiycFUT6AfrcX2JO8YcdcaPEfwY%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 30855
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/slopehill/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/reviews/slopehill/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654b05cdcbd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:54 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Arh6hcLImotu%2FQannepNWJJ3THGpgVBIGkHhxvwPXNFUMs%2BOyj6abxOrxGNcmPFWLRrcfV5to9TB8tx4BpiTyus5uYgQU7e5l7UrpIeawGg94vWF2QHQv2k1BZKIeoPxzMc%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 66756
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/shark/",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/reviews/shark/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654b05cd8bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:54 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2F%2FgDDNg7IiFBewvh2tlWeyaarpN767tDzCURfk2Wclddg6d5CCQjtZx4bWQ3TjANxiZGgf4B%2FXroa2fAcix5mXljVu3nkM2xz4Hzh6HK68Gaznyz0psmGG03RMiRtug2jaw%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 51297
+    },
+    {
+      "url": "https://hairdryerlab.ca/robots.txt",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/robots.txt",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654b48877bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/plain",
+        "date": "Thu, 17 Dec 2026 13:38:54 GMT",
+        "etag": "W/\"705b01fc44f4187453168dfedb901ba3\"",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=C1IixkJEj05PO10T52KIJEQavEVuw46Lxhy8B7k8OG8TvrlP8non320Ha3DPm6SQ5JWGvKzwPtjKuo0jvH5U5UAGYQJR7DS9iA9eT9aDCphb4dNS3D8RO2bEUUzLxgMoLc4%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 619
+    },
+    {
+      "url": "https://hairdryerlab.ca/sitemap-index.xml",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/sitemap-index.xml",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "MISS",
+        "cf-ray": "a6b654b81b89bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "application/xml",
+        "date": "Thu, 17 Dec 2026 13:38:55 GMT",
+        "etag": "W/\"989a89254c6639bd7ed50d229e496b63\"",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=qqi%2B8nEWGKbzNf6KFD5WxPG4XbXHw7dYk%2BGz94%2B4maXdV9c36KLw9FR3qKL%2Bdgr6OAbKWiqMs9BDQv9Upn2eh1uzqYa4gPFKDk2BqxOtP9AZA%2BEyFlmWysdt5AAOh54fODI%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 186
+    },
+    {
+      "url": "https://hairdryerlab.ca/sitemap-0.xml",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/sitemap-0.xml",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654bbae9dbd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "application/xml",
+        "date": "Thu, 17 Dec 2026 13:38:55 GMT",
+        "etag": "W/\"b13fbae6fafb6371c0d6bad768444387\"",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=HOxCt3oi3iSDQl3wm4JqPBB3eRie1c3WKgK5cTZWqUuOd93%2FhxR4zo3R60EFsFc1DFYfS%2FJJOorjM4Vm95C2u8wnviX5h1JMHZuA8NqN%2B%2FfkYbCoCZEESNXxEbl6eE18yD8%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 3232
+    },
+    {
+      "url": "https://hairdryerlab.ca/llms.txt",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/llms.txt",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654bcdfc4bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/plain",
+        "date": "Thu, 17 Dec 2026 13:38:56 GMT",
+        "etag": "W/\"2316f84d4897f9f8a03807acbf249eba\"",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=x%2FIiDG9OC2fGfUNC474PD89wEXL9ZBCPT9KA5ZRYggVQ18PIDFYuZdhx3SW3uwPm%2FRyBJjN5ybIO9J%2FUsNA89gsQHOpCTndu8ewKsuPT30XllVYzdatRdyG0k%2FLqJnh6C4Q%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 12461
+    },
+    {
+      "url": "https://hairdryerlab.ca/audit-nonexistent-20261217/",
+      "status": 404,
+      "final": "https://hairdryerlab.ca/audit-nonexistent-20261217/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6b654c46dd0bd10-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Thu, 17 Dec 2026 13:38:57 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=KcrqrIB1oxg8dxIJki6tCTkMUjkor5B5DhxYKw%2FaYQ5wohPNoJDOTIYmhIpv8NH%2FY6q1%2BVFNhZhKbeCoJeMEZcDqVg5FPSxv18pZ59IkESdvC0Rp9Lxt4BRFqufIe6Xc7VY%3D\"}]}",
+        "server": "cloudflare"
+      },
+      "bytes": 10558
+    }
+  ],
+  "variants": [
+    {
+      "url": "http://hairdryerlab.ca/",
+      "status": 200,
+      "final": "http://hairdryerlab.ca/"
+    },
+    {
+      "url": "https://www.hairdryerlab.ca/",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/reviews/"
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/laifen",
+      "status": 200,
+      "final": "https://hairdryerlab.ca/reviews/laifen/"
+    }
+  ]
+}

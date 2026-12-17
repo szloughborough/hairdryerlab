@@ -3,7 +3,13 @@
     "by": "user",
     "text": "确认",
     "date": "2026-12-17",
-    "scope": "reports/website-update-report.md and linked planning artifacts"
+    "scope": "reports/website-update-report.md and linked planning artifacts",
+    "followup": {
+      "date": "2026-12-17",
+      "by": "user",
+      "text": "好的，继续优化你找到的问题",
+      "scope": "reports/seo-live-audit-2026-12-17/AUDIT.md"
+    }
   },
   "pages": {
     "/": {
@@ -958,13 +964,13 @@
       "primary_keyword": "buying a hair dryer in Canada",
       "h1": "Buying a Hair Dryer in Canada: Retailers, Voltage and Warranty",
       "h2": {
-        "candidate-title": "Compare hair dryers available in Canada",
+        "candidate-title": "Hair dryers in Canada: example listings and purchase checks",
         "how-we-researched-hair-dryer-availability-in-canada": "How we researched hair dryer availability in Canada",
         "where-to-buy-a-hair-dryer-in-canada": "Where to buy a hair dryer in Canada",
-        "1-best-hair-dryer-in-canada-overall-laifen-air": "1. Best hair dryer in Canada overall: Laifen Air",
-        "2-best-travel-hair-dryer-in-canada-dreame-pocket-pro": "2. Best travel hair dryer in Canada: Dreame Pocket Pro",
-        "3-best-budget-hair-dryer-in-canada-slopehill-1902": "3. Best budget hair dryer in Canada: Slopehill 1902",
-        "4-best-hair-dryer-from-a-canadian-legacy-brand-conair-318rc": "4. Best hair dryer from a Canadian legacy brand: Conair 318RC",
+        "1-best-hair-dryer-in-canada-overall-laifen-air": "Canadian purchase example: Laifen Air",
+        "2-best-travel-hair-dryer-in-canada-dreame-pocket-pro": "Canadian purchase example: Dreame Pocket Pro",
+        "3-best-budget-hair-dryer-in-canada-slopehill-1902": "Canadian purchase example: Slopehill 1902",
+        "4-best-hair-dryer-from-a-canadian-legacy-brand-conair-318rc": "Canadian purchase example: Conair 318RC",
         "canada-hair-dryer-price-comparison": "Canada hair dryer price comparison",
         "hair-dryer-plugs-and-voltage-in-canada": "Hair dryer plugs and voltage in Canada",
         "hair-dryer-warranty-in-canada": "Hair dryer warranty in Canada",
@@ -972,7 +978,8 @@
         "hair-dryer-support-in-french-for-quebec-buyers": "Hair dryer support in French for Quebec buyers",
         "best-hair-dryers-in-canada-faq": "Best hair dryers in Canada: FAQ",
         "our-verdict-on-buying-a-hair-dryer-in-canada": "Our verdict on buying a hair dryer in Canada",
-        "where-to-buy": "Retailers and purchase checks for hair dryers available in Canada"
+        "where-to-buy": "Retailers and purchase checks for hair dryers available in Canada",
+        "purchase_checklist": "Buying a hair dryer in Canada: four checks before ordering"
       },
       "h2_variants": [
         {
@@ -1111,7 +1118,7 @@
           "key": "candidate-title",
           "current_text": "Models at a glance",
           "original_id": "candidate-title",
-          "title": "Compare hair dryers available in Canada",
+          "title": "Hair dryers in Canada: example listings and purchase checks",
           "action": "rewrite",
           "reason": "Expose the actual category/model/scenario or comparison entities without changing the section facts."
         },
@@ -1135,7 +1142,7 @@
           "key": "1-best-hair-dryer-in-canada-overall-laifen-air",
           "current_text": "1. Best hair dryer in Canada overall: Laifen Air",
           "original_id": "1-best-hair-dryer-in-canada-overall-laifen-air",
-          "title": "1. Best hair dryer in Canada overall: Laifen Air",
+          "title": "Canadian purchase example: Laifen Air",
           "action": "retain",
           "reason": "Exact existing product/model subsection; retain official model identity rather than repeat the full search phrase."
         },
@@ -1143,7 +1150,7 @@
           "key": "2-best-travel-hair-dryer-in-canada-dreame-pocket-pro",
           "current_text": "2. Best travel hair dryer in Canada: Dreame Pocket Pro",
           "original_id": "2-best-travel-hair-dryer-in-canada-dreame-pocket-pro",
-          "title": "2. Best travel hair dryer in Canada: Dreame Pocket Pro",
+          "title": "Canadian purchase example: Dreame Pocket Pro",
           "action": "retain",
           "reason": "Exact existing product/model subsection; retain official model identity rather than repeat the full search phrase."
         },
@@ -1151,7 +1158,7 @@
           "key": "3-best-budget-hair-dryer-in-canada-slopehill-1902",
           "current_text": "3. Best budget hair dryer in Canada: Slopehill 1902",
           "original_id": "3-best-budget-hair-dryer-in-canada-slopehill-1902",
-          "title": "3. Best budget hair dryer in Canada: Slopehill 1902",
+          "title": "Canadian purchase example: Slopehill 1902",
           "action": "retain",
           "reason": "Exact existing product/model subsection; retain official model identity rather than repeat the full search phrase."
         },
@@ -1159,7 +1166,7 @@
           "key": "4-best-hair-dryer-from-a-canadian-legacy-brand-conair-318rc",
           "current_text": "4. Best hair dryer from a Canadian legacy brand: Conair 318RC",
           "original_id": "4-best-hair-dryer-from-a-canadian-legacy-brand-conair-318rc",
-          "title": "4. Best hair dryer from a Canadian legacy brand: Conair 318RC",
+          "title": "Canadian purchase example: Conair 318RC",
           "action": "retain",
           "reason": "Exact existing product/model subsection; retain official model identity rather than repeat the full search phrase."
         },
@@ -6241,7 +6248,7 @@
     },
     "/reviews/laifen/": {
       "primary_keyword": "laifen hair dryer",
-      "h1": "Laifen Hair Dryer Review: All Models Compared",
+      "h1": "Laifen Hair Dryer Review: 6 Models Compared",
       "h2": {
         "candidate-title": "Compare Laifen hair dryers",
         "laifen-hair-dryer-models-compared": "Laifen hair dryer models compared",
@@ -6502,8 +6509,8 @@
       "source": "deliverables/drafts/laifen.mdx",
       "functional": false,
       "metadata": {
-        "title": "Laifen Hair Dryer Review (2026): All 6 Canadian Models Compared",
-        "description": "Every Laifen hair dryer sold in Canada compared: price, rating, sales volume and which models to buy or skip. Based on 8,261 Canadian reviews (93.1% verified purchases) and Amazon.ca data."
+        "title": "Laifen Hair Dryer Review (2026): 6 Models Compared for Canada",
+        "description": "Compare the six Laifen hair dryer listings in our Canadian research, with model differences, historical prices, attachments and ownership evidence limits."
       }
     },
     "/privacy-policy/": {

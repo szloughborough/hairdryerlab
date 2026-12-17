@@ -14,11 +14,13 @@ interface Props {
   hasAffiliate?: boolean;
 }
 const { author, updated, hasAffiliate = false } = Astro.props;
+const team = !author || author === 'hair-dryer-lab-editorial';
+const displayName=team?`${SITE_NAME} Editorial Team`:author;
 ---
 
 <aside class="authorbox">
   <p class="authorbox__label">Written by</p>
-  <p class="authorbox__name">{author ?? `${SITE_NAME} Editorial Team`}</p>
+  <p class="authorbox__name">{team?<a href="/authors/hair-dryer-lab-editorial/" rel="author">{displayName}</a>:displayName}</p>
   <p class="authorbox__text">
     Our editors are not electricians, dermatologists or licensed stylists, and we do not claim to be.
     Our conclusions come from coded analysis of Canadian buyer reviews (93.1% verified purchases) and from Amazon.ca

@@ -374,3 +374,12 @@ td strong {color:inherit}
 .cross-buying-guides ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px 24px}
 .cross-buying-guides a{display:block;padding:12px 0;min-height:44px;color:var(--ink);font-weight:600}
 @media(max-width:760px){.desk-tasks .heading-label{font-size:20px}.topic-directory li h3{font-size:21px}.cross-buying-guides h2,.topic-directory>h2{font-size:24px}.article-heading .introduction{font-size:17px}}
+
+/* Scoped SEO follow-up: decision navigation, source provenance and final FAQs. */
+.article-shortcuts{margin:16px 0}.article-shortcuts a{display:inline-block;font-weight:600;min-height:44px;padding:10px 0;box-sizing:border-box;text-underline-offset:4px}
+.research-sources,.canada-model-examples{margin:24px 0;border-block:1px solid var(--line);padding:16px 0}
+.research-sources>summary,.canada-model-examples>summary{font-weight:600;cursor:pointer;min-height:44px;padding:10px 0;box-sizing:border-box}
+.research-sources p,.research-sources li{max-width:75ch;font-size:15px}.research-sources li{margin:10px 0}
+.final-faq{margin-top:48px;padding-top:24px;border-top:2px solid var(--ink)}
+.canada-purchase-checks{margin:24px 0 32px}.canada-purchase-checks>h2{max-width:32ch;font-size:28px;line-height:1.2}.canada-purchase-checks dl>div{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,2fr);gap:24px;border-bottom:1px solid var(--line);padding:16px 0}.canada-purchase-checks dt{font-weight:600}.canada-purchase-checks dd{margin:0;max-width:60ch}
+@media(max-width:760px){.canada-purchase-checks>h2{font-size:24px}.canada-purchase-checks dl>div{grid-template-columns:1fr;gap:8px}}

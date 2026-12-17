@@ -10,6 +10,9 @@ import EvidenceCoverage from '../components/EvidenceCoverage.astro';
 import {buyingCoverage} from '../lib/evidence-coverage.mjs';
 import {getHeadingPlan} from '../lib/heading-contract.mjs';
 import RelatedBuyingGuides from '../components/RelatedBuyingGuides.astro';
+import ResearchSources from '../components/ResearchSources.astro';
+import CanadianPurchaseChecks from '../components/CanadianPurchaseChecks.astro';
+import quality from '../../../quality.config.json';
 import Base from './Base.astro';
 import DecisionMatrix from '../components/DecisionMatrix.astro';
 import DecisionSummary from '../components/DecisionSummary.astro';
@@ -55,6 +58,8 @@ const crumbs = [
 // §37 要求披露出现在页首或正文前，页脚披露属弱合规。
 const isCommercial = ['best', 'review', 'compare', 'ca', 'for'].includes(collection) && !directoryItems.length;
 const comparison = collection === 'compare';
+const purchaseFirst=route==='best-hair-dryers/best-hair-dryer-canada';
+const finalFaq=quality.final_faq_urls.includes('/'+route+'/');
 const products = d.products ?? [];
 const ContentFrame = directoryItems.length ? 'details' : 'div';
 // §18 对比类内容使用 1080px，其余编辑内容 780px
@@ -89,7 +94,7 @@ const DEFAULT_LAB_METRICS = [
  */
 const headingPlan=getHeadingPlan('/'+route+'/');
 const publicHeadings=headings.map(h=>{const section=headingPlan.sections.find(s=>s.original_id===h.slug||s.rendered_source_id===h.slug);return section?{...h,slug:section.original_id??h.slug,text:section.title}:h;});
-const article = prepareArticleContent(await Astro.slots.render('default'), isCommercial);
+const article = prepareArticleContent(await Astro.slots.render('default'), isCommercial, finalFaq);
 const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested));
 ---
 <Base
@@ -126,6 +131,7 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
 
       {/* §42(3) 一行结论 + 徽章 */}
       {d.introduction ? <p class="introduction" data-introduction>{d.introduction}</p> : d.verdict && <p class="lede">{d.verdict}</p>}
+      {(isCommercial||directoryItems.length>0)&&<nav class="article-shortcuts" aria-label="Start your buying decision"><a href={purchaseFirst?'#canada-purchase-checks':isCommercial?'#candidate-title':'#published-pages'} data-decision-jump>{purchaseFirst?'Start with the Canadian purchase checks':isCommercial?'Jump to the model comparison':'Browse the published guides'}</a></nav>}
 
       {/*
         徽章行：只放**事实性**状态。
@@ -155,10 +161,11 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
 
       {isCommercial && article.introHtml && <details class="article-intro"><summary>Quick buying advice &amp; research context</summary>{d.introduction && d.verdict && <p>{d.verdict}</p>}<div set:html={article.introHtml} /></details>}
       {directoryItems.length > 0 && <TopicDirectory items={directoryItems} heading={headingPlan.h2.directory_overview??d.h1} />}
+      {purchaseFirst&&<CanadianPurchaseChecks />}
       {isCommercial && <>
         {comparison && Boolean(quickComparison?.rows.length) && <details class="feature-comparison"><summary>Compare key differences</summary><DecisionMatrix columns={quickComparison.columns} rows={quickComparison.rows} /></details>}
 
-        {products.length > 0 && <ProductRoster products={products} comparison={comparison} />}
+        {products.length > 0 && (purchaseFirst?<details class="canada-model-examples" id="canada-model-examples"><summary>See example models &amp; historical prices</summary><ProductRoster products={products} comparison={comparison} /></details>:<ProductRoster products={products} comparison={comparison} />)}
       </>}
 
       <ContentFrame class={directoryItems.length ? "directory-background" : "reading-content"}>
@@ -207,6 +214,7 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
 
       {/* §55(14) Methodology Box —— 把方法与来源讲清楚，与商业内容分开（§51/§72） */}
       {isCommercial ? <MethodologyBox /> : null}
+      {isCommercial&&<ResearchSources products={products} />}
 
       {/* §55(18) Related Content —— 来自 frontmatter 的 related（标题由页面层解析） */}
       <RelatedContent items={relatedResolved} />
@@ -217,6 +225,14 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
       {/* §55(19) Author Box —— 替代原来的单行 byline；不虚构资历（§74） */}
       <AuthorBox author={d.author} updated={d.updated} hasAffiliate={isCommercial} />
       <RelatedBuyingGuides route={'/'+route+'/'} />
+      {finalFaq&&<section class="final-faq article-body" data-final-faq><Fragment set:html={article.faqHtml} /></section>}
     </main>
   </div>
 </Base>
+<script>
+  document.querySelectorAll<HTMLAnchorElement>('main a[href^="#"]').forEach(link=>link.addEventListener('click',()=>{
+    const target=document.getElementById(decodeURIComponent(link.hash.slice(1)));if(!target)return;
+    for(let p=target.parentElement;p;p=p.parentElement)if(p instanceof HTMLDetailsElement)p.open=true;
+    if(link.hasAttribute('data-decision-jump')){target.setAttribute('tabindex','-1');target.focus({preventScroll:true});}
+  }));
+</script>

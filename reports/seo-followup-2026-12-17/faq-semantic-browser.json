@@ -1,0 +1,68 @@
+[
+  {
+    "route": "/reviews/remington/",
+    "questions": [
+      "Which Remington hair dryers are covered in this review?",
+      "Why does the Remington Ceramic Ionic have 48,228 ratings but low sales?",
+      "Where do people usually buy Remington hair dryers?",
+      "Are Remington hair dryers dual voltage?",
+      "Is Remington good for fine hair?",
+      "How long does a Remington hair dryer last?"
+    ],
+    "answers": [
+      "We cover the Remington Ceramic Ionic and Damage Protection listings. Both were in the budget band in our 2026-10-02 snapshot. The Ceramic Ionic had 48,228 ratings at 4.4 stars, the largest review base in our dataset; the Damage Protection had 806 ratings at 4.5 stars. Those listing ratings are not our test scores.",
+      "It is what a legacy listing looks like. Reviews accumulate over years, so a long-lived product carries a large total even when current velocity is modest. At roughly 319 units a month against 48,228 ratings, it has been on sale for about 5.4 years. High total ratings do not indicate high current demand.",
+      "Mostly in physical retail rather than through search. Our keyword data shows only about ten searches a month for Remington hair dryer terms in Canada, while the products sell steadily in our sales data. That pattern — high sales, negligible search volume — points to shelf-driven purchasing in stores such as Walmart Canada and Canadian Tire.",
+      "Neither of the two Canadian models we track is marketed as dual voltage, so treat them as home dryers. Voltage was a frequently discussed topic in our entire dataset at 785 mentions. For travel, see our travel hair dryer guide.",
+      "Partly. Both models sit in the budget band where our data shows a 30.3% complaint rate, which is the main caveat. On the plus side, the Damage Protection model is explicitly positioned around reduced heat damage, which is the right concern for fine hair — see our fine hair guide.",
+      "We cannot say specifically. Among the 552 reviews that reported a failure month, the median was 5.5 months, and dryers under C$50 had a 30.3% complaint rate against 9.6% over C$120. Both Remington models sit in the under-C$50 band."
+    ],
+    "final_faq_module": true,
+    "last": true,
+    "overflow": false
+  },
+  {
+    "route": "/reviews/revlon/",
+    "questions": [
+      "What does the Revlon RVDR5034F listing data show?",
+      "Why does searching for a Revlon hair dryer show brush stylers?",
+      "Is the Revlon RVDR5034F dual voltage?",
+      "How much does a Revlon hair dryer cost in Canada?",
+      "Is the Revlon hair dryer good for thick hair?",
+      "Who sells Revlon hair dryers in Canada?"
+    ],
+    "answers": [
+      "Our 2026-10-02 snapshot recorded the RVDR5034F at 4.4 stars from 3,491 ratings, BSR #5 and about 3,106 estimated monthly units. Revlon represented roughly 12% of estimated unit sales in that Amazon.ca top-50 sample, behind Slopehill and Conair. These figures describe those listings and that snapshot, rather than all Canadian retail channels.",
+      "Because Revlon’s most-searched products are hot air brushes, not hair dryers — ‘revlon hair brush dryer’ alone is around 1,300 searches a month. Those are a different product category and we hold no sales or review data for them, so this page covers Revlon hair dryers only.",
+      "We could not confirm the voltage range from the listing data we hold, so treat dual voltage as unverified and check the product page before relying on it abroad. It is marketed and sized as a compact travel dryer, but ‘compact’ describes dimensions, not electricity.",
+      "The RVDR5034F is about C$19 on Amazon.ca, which makes it the cheapest dryer in our dataset apart from nothing — it is the lowest-priced model we track. It sells roughly 3,106 units a month at BSR #5.",
+      "It is a compact budget dryer, so we would not recommend it for dense or long hair. Airflow was the most-discussed topic in our dataset at 1,585 mentions, and complaints run one way — too weak for the buyer’s hair. For thick hair see our thick hair guide.",
+      "On Amazon.ca the RVDR5034F has two sellers with Amazon itself holding the Buy Box, so there is no brand-operated storefront. Revlon is also widely stocked in Walmart Canada, Shoppers Drug Mart and Canadian Tire, which makes it one of the easiest dryers to buy in person."
+    ],
+    "final_faq_module": false,
+    "last": null,
+    "overflow": false
+  },
+  {
+    "route": "/reviews/slopehill/",
+    "questions": [
+      "What should I check when buying the Slopehill 1902 Ionic?",
+      "Which Slopehill hair dryer is best?",
+      "Is Slopehill the same as Dyson?",
+      "Why do Slopehill listings have third-party sellers?",
+      "Is Slopehill good for thick hair?",
+      "How long does a Slopehill hair dryer last?"
+    ],
+    "answers": [
+      "Check the exact model, seller, return conditions and written warranty. The 1902 Ionic had 22,195 ratings at 4.5 stars and about 8,660 estimated monthly units in our 2026-10-02 Amazon.ca snapshot, the highest recorded volume in that sample. All three tracked Slopehill listings had third-party Buy Box holders; that observation does not by itself establish current warranty coverage.",
+      "The 1902 Ionic at about C$43 is the best value and the volume leader, with 22,195 ratings. The Brushless at about C$80 rates highest at 4.6 stars from 6,087 ratings and is the only one with a brushless motor claim. The Ionic + Diffuser at about C$100 is the pick if your hair has a wave.",
+      "No, and the comparison is not close. Slopehill dryers cost about C$43 to about C$100 against about C$400 to about C$630 for Dyson, and Dyson has a Canadian service network that Slopehill does not. Slopehill competes on volume and price, which is a legitimate position — it just is not the same product tier.",
+      "We do not know why, and we will not guess. What we can tell you is the consequence: the Buy Box on the three listings is held by Stellartech, Poweriseca and Muxuexue respectively, with two to five competing sellers each. That means no single counterparty owns a warranty claim.",
+      "Partly. The Brushless at about C$80 is the only one of the three with a brushless motor claim, which is the technology that matters for airflow on dense hair. The 1902 Ionic at about C$43 is a conventional design that relies more on heat, which is the wrong approach for thick hair.",
+      "We cannot say specifically, and no one can with confidence. Among the 552 reviews that reported a failure month, the median was 5.5 months, and dryers under C$50 had a 30.3% complaint rate against 9.6% over C$120. Both the 1902 and the Brushless sit in those lower bands."
+    ],
+    "final_faq_module": true,
+    "last": true,
+    "overflow": false
+  }
+]

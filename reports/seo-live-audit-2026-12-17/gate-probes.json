@@ -1,0 +1,11 @@
+{
+  "wrong_comparison_pair_accepted": true,
+  "generic_h2_without_curly_accepted": true,
+  "can_i_trust_brand_missed": true,
+  "nonexistent_manual_evidence_status": "passed",
+  "deleted_entire_reviews_directory": {
+    "status": "passed",
+    "errors": [],
+    "manual_mobile": "not_tested"
+  }
+}

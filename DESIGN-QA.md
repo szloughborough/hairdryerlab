@@ -1,3 +1,15 @@
+# Current SEO follow-up QA — 2026-12-17
+
+Branch codex/seo-followup-2026-12-17, baselinee6e6f55. Current artifact SHA-256: 9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72. [Full implementation and actual checks](reports/seo-followup-2026-12-17/IMPLEMENTATION.md).
+
+Strict build/HTML/SEO gates pass:45 HTML,44 exact sitemap URLs,43 FAQ pages/256 identical questions,25 commercial pages/284 original affiliate entrances. No original merchant triple or canonical removed.11 regression tests plus existing FAQ and analytics runtime checks pass.7 representative routes×3 viewports=21 current full-page PNGs,23 interaction assertions and3 additional mobile FAQ states reviewed; no whole-page overflow. [Capture manifest](screenshots/after/seo-followup-2026-12-17/capture.json), [interactions](screenshots/after/seo-followup-2026-12-17/all-interactions.json).
+
+Only the authorized HTTPS setting changed in production: four live301/deep-path/query/404 checks passed. Website code/content is local and not deployed. Current manual evidence validates existing files and pixel hashes; stale or missing evidence cannot remain passed.63 advisories remain (metadata lengths/short existing answers). One inherited detector warning matches0 shipped nodes; reviewed without unrelated CSS changes. Fresh product facts, original raw-review revalidation, real devices, screen readers, field CWV, GA4 receipt and current GSC outcomes remain unverified.
+
+Everything below is historical and does not validate this artifact.
+
+---
+
 > 最新发布记录（2026-12-17）：用户已授权发布；SEO代码b80e480已推送GitHub main并由Cloudflare成功部署。44个线上可索引HTML与验收产物逐字节一致，sitemap一致，404返回正确；Dreame手机实页无横向溢出，联盟入口及canonical保持。生产证据：reports/seo-2026-12-17/production-verification.json。以下未发布/提交阻断说明为历史记录。
 
 # Current SEO implementation QA — 2026-12-17

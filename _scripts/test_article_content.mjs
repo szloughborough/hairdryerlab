@@ -6,4 +6,8 @@ assert.match(result.introHtml,/Original/);assert.doesNotMatch(result.html,/Origi
 assert.match(result.html,/Preserve the facts/);
 assert.deepEqual(result.faq,[{q:'Does it fit?',a:'Check the manufacturer’s exact model.'},{q:'Where to buy?',a:'Use this merchant.'}]);
 assert.equal(prepareArticleContent('<p>No questions.</p>').faq.length,0);
+const moved=prepareArticleContent(source,true,true);
+assert.match(moved.faqHtml,/Hair dryer FAQ/);assert.doesNotMatch(moved.html,/Hair dryer FAQ/);
+assert.match(moved.html,/Not an FAQ answer/);assert.deepEqual(moved.faq,result.faq);
+assert.doesNotMatch(moved.faqHtml,/Not an FAQ answer/);
 console.log('Rendered FAQ identity, paragraph answers, intro relocation and section boundaries pass.');

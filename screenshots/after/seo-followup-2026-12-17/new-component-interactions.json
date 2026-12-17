@@ -1,0 +1,54 @@
+{
+  "artifact_sha256": "9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72",
+  "viewport": [
+    390,
+    1000
+  ],
+  "checks": [
+    {
+      "name": "model-jump-visible-and-focused",
+      "passed": true,
+      "top": 116.609375
+    },
+    {
+      "name": "model-source-disclosure",
+      "passed": true,
+      "references": [
+        "https://www.amazon.ca/dp/B0GWHF4SHD",
+        "https://www.amazon.ca/dp/B0FKBFZNHK",
+        "https://www.amazon.ca/dp/B0GWHGTBDY",
+        "https://www.amazon.ca/dp/B0FPMBBG2J",
+        "https://www.amazon.ca/dp/B0D141Q8ZF",
+        "https://www.amazon.ca/dp/B0D13MYLJC"
+      ]
+    },
+    {
+      "name": "brand-final-faq-single-last",
+      "passed": true
+    },
+    {
+      "name": "author-profile-navigation",
+      "passed": true
+    },
+    {
+      "name": "directory-faq-outside-reference-disclosure",
+      "passed": true
+    },
+    {
+      "name": "purchase-task-before-examples",
+      "passed": true
+    },
+    {
+      "name": "canadian-checklist-jump-focus",
+      "passed": true
+    },
+    {
+      "name": "canadian-examples-expanded",
+      "passed": true
+    },
+    {
+      "name": "example-evidence-keyboard-focus",
+      "passed": true
+    }
+  ]
+}

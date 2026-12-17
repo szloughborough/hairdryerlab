@@ -64,3 +64,6 @@ screenshots/after/tiles/
 
 # Duplicate raw tiles for current SEO full-page screenshots.
 screenshots/after/seo-2026-12-17/tiles/
+
+# Native capture tiles are stitched into lossless followup full-page screenshots.
+screenshots/after/seo-followup-2026-12-17/tiles/
