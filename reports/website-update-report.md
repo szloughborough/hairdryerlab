@@ -1,3 +1,5 @@
+> 最新发布记录（2026-12-17）：用户已授权发布；SEO代码b80e480已推送GitHub main并由Cloudflare成功部署。44个线上可索引HTML与验收产物逐字节一致，sitemap一致，404返回正确；Dreame手机实页无横向溢出，联盟入口及canonical保持。生产证据：reports/seo-2026-12-17/production-verification.json。以下未发布/提交阻断说明为历史记录。
+
 # 当前状态 — 2026-12-17
 
 用户已确认下列规划；本地实现与验收已完成，未推送/部署。当前结果见 [实施与验收报告](seo-2026-12-17/implementation-report.md)。以下为保留的原规划记录。

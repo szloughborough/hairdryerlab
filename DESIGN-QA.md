@@ -1,3 +1,5 @@
+> 最新发布记录（2026-12-17）：用户已授权发布；SEO代码b80e480已推送GitHub main并由Cloudflare成功部署。44个线上可索引HTML与验收产物逐字节一致，sitemap一致，404返回正确；Dreame手机实页无横向溢出，联盟入口及canonical保持。生产证据：reports/seo-2026-12-17/production-verification.json。以下未发布/提交阻断说明为历史记录。
+
 # Current SEO implementation QA — 2026-12-17
 
 本节对应分支codex/seo-skill-implementation-2026-12-17，代码/生产基线b072426，批准规划809dbee。当前产物SHA-256：3de5e0a7f1cdc475940075b742254b4ab89e638709f9c217d27a30fed86257ee。当前详细结果：[实施报告](reports/seo-2026-12-17/implementation-report.md)。未推送或部署。

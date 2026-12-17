@@ -3,8 +3,8 @@
   "skill": "affiliate-site-builder",
   "template_reference_version": "2.0.0",
   "baseline_commit": "b072426ca9343a56c85ac18d8ae47e4829708df3",
-  "stage": "qa",
-  "status": "release-authorized-in-progress",
+  "stage": "release",
+  "status": "published-and-public-html-verified",
   "input_sha256": "89b88d065b4a1a2e7309b3d9f8be52f77c152198dc24c5cbdfc099c81f18c7af",
   "artifact_sha256": "4298688ef8688ad22597fcd72c6d263492e3b640d7dee91f632f34de6de733b0",
   "approvals": {
@@ -41,11 +41,7 @@
     }
   ],
   "native_helper_status": "incompatible template dependency; no native approval claimed",
-  "pending": [
-    "GitHub push",
-    "Cloudflare build/deployment verification",
-    "public HTML verification"
-  ],
+  "pending": [],
   "input_files": [
     {
       "path": "site/src/pages/index.astro",
@@ -365,5 +361,7 @@
     "reports/build/quality-audit.json",
     "screenshots/after/seo-2026-12-17/capture.json"
   ],
-  "local_git_status": "permission review recovered; release commit being prepared"
+  "local_git_status": "SEO commit b80e480 pushed to main and implementation branch",
+  "production_content_commit": "b80e480901aef7eb50b80e3894b853f787fe2fc1",
+  "production_evidence": "reports/seo-2026-12-17/production-verification.json"
 }
