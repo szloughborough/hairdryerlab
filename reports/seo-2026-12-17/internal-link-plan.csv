@@ -1,0 +1,10 @@
+﻿from,to,placement,anchor,current_context_link_exists,action,status
+/hair-types/,/comparisons/laifen-vs-dyson/,last cross-type guide section,Laifen vs Dyson hair dryer comparison,False,add in stated context,pending_planning_approval
+/hair-types/,/comparisons/shark-vs-dyson/,last cross-type guide section,Shark vs Dyson hair dryer comparison,False,add in stated context,pending_planning_approval
+/comparisons/,/hair-types/curly-hair/,last cross-type guide section,Hair dryers for curly and wavy hair,False,add in stated context,pending_planning_approval
+/comparisons/,/hair-types/travel-hair-dryer/,last cross-type guide section,Travel hair dryer buying guide,False,add in stated context,pending_planning_approval
+/comparisons/,/best-hair-dryers/under-150/,last cross-type guide section,Hair dryers under C$150,False,add in stated context,pending_planning_approval
+/best-hair-dryers/,/best-hair-dryers/best-hair-dryer-canada/,Canadian purchase checks paragraph,"Buying a hair dryer in Canada: retailers, voltage and warranty",True,retain or reposition; do not duplicate,pending_planning_approval
+/best-hair-dryers/best-hair-dryer-canada/,/best-hair-dryers/,intro: model ranking is a separate task,Our best hair dryer shortlist,True,retain or reposition; do not duplicate,pending_planning_approval
+/guides/dual-voltage/,/hair-types/travel-hair-dryer/,after explaining voltage labels,Choose a travel hair dryer for your destination,True,retain or reposition; do not duplicate,pending_planning_approval
+/guides/diffuser/,/best-hair-dryers/best-hair-dryer-with-diffuser/,buying a complete bundle paragraph,Compare hair dryers that include a diffuser,True,retain or reposition; do not duplicate,pending_planning_approval

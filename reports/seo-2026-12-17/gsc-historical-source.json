@@ -1,0 +1,11 @@
+{
+  "file": "hairdryerlab.ca-Performance-on-Search-2026-12-12.xlsx",
+  "sha256": "7b154fc86a85a3d5bc86fe105add67bec516d1a3a2a61705a46bfa2d11750ed0",
+  "date_window": [
+    "2026-09-30",
+    "2026-12-10"
+  ],
+  "property_clicks": 30,
+  "property_impressions": 4475,
+  "limits": "Historical export; no query-by-page join; do not infer current volume, cannibalization or post-release uplift."
+}

@@ -1,0 +1,316 @@
+{
+  "scope": "reference template vs established site; differences are not automatic defects",
+  "returncode": 0,
+  "changes": [
+    {
+      "path": ".gitignore",
+      "status": "different",
+      "protected": false
+    },
+    {
+      "path": "astro.config.mjs",
+      "status": "different",
+      "protected": false
+    },
+    {
+      "path": "data\\brands.json",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "data\\media-manifest.json",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "data\\models\\brand.schema.json",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "data\\models\\category-spec.schema.json",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "data\\models\\product.schema.json",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "data\\module-orders.json",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "data\\products.json",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "data\\purchase-links.json",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "data\\specifications.schema.json",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "package-lock.json",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "package.json",
+      "status": "different",
+      "protected": false
+    },
+    {
+      "path": "public\\.htaccess",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "public\\apple-touch-icon.png",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "public\\favicon-64.png",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "public\\favicon.ico",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "public\\favicon.svg",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "public\\social-card.png",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "public\\social-card.svg",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "quality.config.json",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "reports\\content-qa-report.md",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "reports\\keyword-url-map.csv",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "reports\\product-research.md",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "reports\\visual-proposal.md",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "reports\\website-update-report.md",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\check-archive.py",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\create-deployment-package.mjs",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\faq-policy.mjs",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\guide-index-contract.mjs",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\local-preview.py",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\page-content-contract.mjs",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\product-detail-contract.mjs",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\quality-audit.mjs",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\quality-negative-tests.mjs",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\test-faq-policy.mjs",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\validate.mjs",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\voc\\capture.mjs",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\voc\\cli.mjs",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\voc\\core.mjs",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\voc\\test.mjs",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "scripts\\workflow.mjs",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "site-brief.yaml",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "site.config.json",
+      "status": "missing",
+      "protected": true
+    },
+    {
+      "path": "src\\components\\BuyLinks.astro",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "src\\components\\FaqSection.astro",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "src\\components\\GuideRecommendations.astro",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "src\\components\\PageContent.astro",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "src\\components\\ProductCard.astro",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "src\\components\\ProductGallery.astro",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "src\\content\\pages.json",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "src\\layouts\\Base.astro",
+      "status": "different",
+      "protected": false
+    },
+    {
+      "path": "src\\lib\\card-details.js",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "src\\lib\\product-gallery.js",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "src\\lib\\seo.js",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "src\\lib\\site.js",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "src\\pages\\404.astro",
+      "status": "different",
+      "protected": false
+    },
+    {
+      "path": "src\\pages\\[...path].astro",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "src\\styles\\global.css",
+      "status": "different",
+      "protected": false
+    },
+    {
+      "path": "src\\styles\\guide-index.css",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "template-version.json",
+      "status": "missing",
+      "protected": false
+    },
+    {
+      "path": "workflow-state.json",
+      "status": "missing",
+      "protected": true
+    }
+  ]
+}

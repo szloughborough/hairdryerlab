@@ -1,0 +1,67 @@
+{
+  "status": "planning_assessment_not_implementation_qa",
+  "artifact_sha256": "4298688ef8688ad22597fcd72c6d263492e3b640d7dee91f632f34de6de733b0",
+  "source_input_sha256": "6e03a7f3abed51670ac50b51564e8d6ab5d7b95acc281f5ffb4bb225b90a47e5",
+  "expected_urls_from": "Existing published draft frontmatter + approved home/404, not inferred from generated sitemap",
+  "expected_html_pages": 45,
+  "expected_indexable_urls": 44,
+  "actual_indexable_sitemap_urls": 44,
+  "sitemap_missing": [],
+  "sitemap_extra": [],
+  "current_h1_keyword_gaps": [
+    {
+      "url": "/reviews/dreame/",
+      "keyword": "dreame hair dryer review",
+      "h1": "Dreame Pocket Pro Review"
+    },
+    {
+      "url": "/best-hair-dryers/fast-drying/",
+      "keyword": "high speed hair dryer",
+      "h1": "Best Fast-Drying Hair Dryer"
+    },
+    {
+      "url": "/guides/how-many-watts/",
+      "keyword": "hair dryer wattage",
+      "h1": "How Many Watts Does a Hair Dryer Need?"
+    }
+  ],
+  "all_h2_inventory_rows": 567,
+  "proposed_h2_rewrites": 138,
+  "semantic_checks": "pending editor approval; token coverage is not semantic understanding",
+  "reputation_faq_candidates": 1,
+  "title_length_advisories": 26,
+  "description_length_advisories": 35,
+  "browser_current_changes": "not_tested: planning only; source and current static output inspected",
+  "ahrefs": "not_installed; no fresh Ahrefs question/volume/KD research",
+  "gsc": "sc-domain:hairdryerlab.ca readable=true, activated=false; no data queries or dashboard changes attempted",
+  "historical_gsc": "User XLSX exported2026-12-12, data ends2026-12-10; not evidence of post-release effects",
+  "template_runtime": "Native workflow status failed: missing yaml package under skill template; existing project has no template schema/workflow state; do not initialize over project",
+  "hard_failures_under_requested_contract": [
+    {
+      "rule": "approved_heading_plan_runtime_binding",
+      "status": "failed",
+      "scope": "Applicable templates lack data-heading-key and a plan consumed by rendering/validation"
+    },
+    {
+      "rule": "h1_target_terms",
+      "status": "failed",
+      "pages": 3
+    },
+    {
+      "rule": "brand_reputation_FAQ",
+      "status": "failed",
+      "questions": 1
+    }
+  ],
+  "advisories": [
+    "Potential intent overlap is not established GSC cannibalization",
+    "Title/description lengths are guidance, not all mandatory rewrites"
+  ],
+  "not_tested": [
+    "new Ahrefs demand research",
+    "new GSC performance",
+    "cross-type guide contract in browser",
+    "new heading plan semantics and rendering",
+    "template quality:audit and quality:test (incompatible template dependencies)"
+  ]
+}

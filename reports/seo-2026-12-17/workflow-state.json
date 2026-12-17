@@ -1,0 +1,337 @@
+{
+  "scope": "existing-site SEO planning only",
+  "skill": "affiliate-site-builder",
+  "template_reference_version": "2.0.0",
+  "baseline_commit": "b072426ca9343a56c85ac18d8ae47e4829708df3",
+  "stage": "planning",
+  "status": "completed-awaiting-review",
+  "input_sha256": "89b88d065b4a1a2e7309b3d9f8be52f77c152198dc24c5cbdfc099c81f18c7af",
+  "artifact_sha256": "4298688ef8688ad22597fcd72c6d263492e3b640d7dee91f632f34de6de733b0",
+  "approvals": {},
+  "history": [
+    {
+      "event": "user requested learning/applying skill SEO strategy",
+      "date": "2026-12-17",
+      "not_an_approval_of": "this new URL/heading/FAQ plan"
+    }
+  ],
+  "native_helper_status": "incompatible template dependency; no native approval claimed",
+  "pending": [
+    "planning confirmation",
+    "implementation after confirmation",
+    "new QA on changed artifact",
+    "new deployment authorization"
+  ],
+  "input_files": [
+    {
+      "path": "site/src/pages/index.astro",
+      "sha256": "9dda442adcda99426d33eddf8af27210ff5dd2f62c4caa859179eba42d62989f"
+    },
+    {
+      "path": "deliverables/drafts/about.mdx",
+      "sha256": "408a3d724684932e90b316eafc41f3ffc0cea4c4a39173aa260234ae2741e2f8"
+    },
+    {
+      "path": "deliverables/drafts/affiliate-disclosure.mdx",
+      "sha256": "2c8b8c3cdbb7e62b76c8cf0c4196b2d6500e8b3a688af1596151d03471a1caf1"
+    },
+    {
+      "path": "deliverables/drafts/aina.mdx",
+      "sha256": "570c65ec0319e595d0932d4a7bd6714ba788d7a4e259d71c7a039a53e03c7787"
+    },
+    {
+      "path": "deliverables/drafts/best-dyson-alternatives-LAUNCH.mdx",
+      "sha256": "2ae3c00cfc3164c44c6cdac18f1afa10d31263bfbcec9cbb7d8fe2f379bd32db"
+    },
+    {
+      "path": "deliverables/drafts/best-hair-dryer-canada.mdx",
+      "sha256": "b95ae48d90e3efe319752af64088003af551bb962342ca765ead9353bbf99809"
+    },
+    {
+      "path": "deliverables/drafts/best-hair-dryer-with-diffuser.mdx",
+      "sha256": "9655333aa271b788d6d6a1fb28b9bd82e0d138b03519aa859afa5ca846c9e436"
+    },
+    {
+      "path": "deliverables/drafts/best-hair-dryers.mdx",
+      "sha256": "4e3e9ffaea48da2bf5d3454a9f3ceb28620bd12d5661b1e94ba94d3ee7124c0a"
+    },
+    {
+      "path": "deliverables/drafts/comparisons.mdx",
+      "sha256": "64d0955a0e51347956c6943999c7918572c57e7aed3e7077724e8a188b5057f7"
+    },
+    {
+      "path": "deliverables/drafts/conair.mdx",
+      "sha256": "4252d7ae701ef6d4de4dac1fe399d5b53d611afd1d4158b9577d33e39b8793a1"
+    },
+    {
+      "path": "deliverables/drafts/contact.mdx",
+      "sha256": "6c450619aa1e6f93da2b6908805b5d958888162dfcb9da37b7d04aee7c29732e"
+    },
+    {
+      "path": "deliverables/drafts/curly-hair.mdx",
+      "sha256": "8aad9fa2c537a73a9e59e29278c191bc04e3150e08e0667cb4a6e23a7ec7286b"
+    },
+    {
+      "path": "deliverables/drafts/damaged-hair.mdx",
+      "sha256": "414efe67fa803834c6f9815488c0900b034a6481e87e5779e70bba659b326fef"
+    },
+    {
+      "path": "deliverables/drafts/diffuser.mdx",
+      "sha256": "4d16c3be220ac156b9efa18153f9bf037845e78b7e86b61882d4af626665b4b8"
+    },
+    {
+      "path": "deliverables/drafts/dreame.mdx",
+      "sha256": "0d2a993ce8a7f4468e7ddef1e5c2d177ad7822d6f866550afa340cfc96f73adb"
+    },
+    {
+      "path": "deliverables/drafts/dual-voltage.mdx",
+      "sha256": "88987d9b8c62b26b7404acca6b0d223f025b85e2810fe5300c9c6a138be5ca84"
+    },
+    {
+      "path": "deliverables/drafts/dyson.mdx",
+      "sha256": "a72f42e5bcf358bff02aa3460734d8b2b651cca80d8f85bd14073c41c4b9eb22"
+    },
+    {
+      "path": "deliverables/drafts/editorial-policy.mdx",
+      "sha256": "91689d0899925f44b441eaf3a814788b706a8a919dc39d7f4414f6d283b94d8e"
+    },
+    {
+      "path": "deliverables/drafts/fast-drying.mdx",
+      "sha256": "f56276b2cdfeaba16ec784c5abe1bf77b24df3bcbdc78f402d045b0b56dd50d0"
+    },
+    {
+      "path": "deliverables/drafts/fine-hair.mdx",
+      "sha256": "c069f7dc7679138d033c410b41f4c1c3a89cd53aa45c187627b89467ad0be137"
+    },
+    {
+      "path": "deliverables/drafts/frizzy-hair.mdx",
+      "sha256": "233cf44173320a094a5ceac74ee30cff389697d834877571c9779141daa8a3bf"
+    },
+    {
+      "path": "deliverables/drafts/guides.mdx",
+      "sha256": "cee26f9fd1d84591e4993d2cc1a522a4ed79d2095929745a0f07bed4b8f9642c"
+    },
+    {
+      "path": "deliverables/drafts/hair-dryer-care.mdx",
+      "sha256": "fdb9a83759c3bd77698e41111540535967376e4d9796c978d2ff44b3b854f8ac"
+    },
+    {
+      "path": "deliverables/drafts/hair-dryer-lab-editorial.mdx",
+      "sha256": "c80558cd6676f3d0f28a8b1b7900a1d267fccf924d53e67abd4186b9e9ab898e"
+    },
+    {
+      "path": "deliverables/drafts/hair-types.mdx",
+      "sha256": "3124f40701ddd58d21c200231a8f1960f11a028ac327403d3c8e5e2e4ef7bc84"
+    },
+    {
+      "path": "deliverables/drafts/how-long-does-a-hair-dryer-last.mdx",
+      "sha256": "81a30c09dbb99d4d7346f75b56283a6f85b2e550016c9d2079cae568fe6bb333"
+    },
+    {
+      "path": "deliverables/drafts/how-many-watts.mdx",
+      "sha256": "835a718f02c4cf0bbf9b7460d5feae137c6ef8770ec339fa2d3cca5c29e4b3ec"
+    },
+    {
+      "path": "deliverables/drafts/how-we-test.mdx",
+      "sha256": "a615d2a0a3b567b410728673b1d782c0af7774777ec3cefab4e1ca3c331006bc"
+    },
+    {
+      "path": "deliverables/drafts/ionic-vs-ceramic.mdx",
+      "sha256": "b4ca6b27d89a0a998867722b4e7fdb611656149b765920176dddc2c529a68d3b"
+    },
+    {
+      "path": "deliverables/drafts/laifen-vs-dyson.mdx",
+      "sha256": "e57557b6c6ce331b3494e2a86fe18e857ab916096dfde6a85bb49435417cdc97"
+    },
+    {
+      "path": "deliverables/drafts/laifen.mdx",
+      "sha256": "697029cb748afd5959543818784130b4c2fd11fde339a77120c915187f342fa5"
+    },
+    {
+      "path": "deliverables/drafts/privacy-policy.mdx",
+      "sha256": "b8d7f3049cdcacdcf836d3c3aecea98663ea298f789575bdb384f1e40f6f8fa8"
+    },
+    {
+      "path": "deliverables/drafts/quiet-hair-dryer.mdx",
+      "sha256": "ca3e1dd247376663eb5f14229db0123f15688d823ce1253047a08b5906ca60de"
+    },
+    {
+      "path": "deliverables/drafts/remington.mdx",
+      "sha256": "48362fa049a5203706e4188d973a0c9e3412f3f5a3149b9f97895adf2398185b"
+    },
+    {
+      "path": "deliverables/drafts/reviews.mdx",
+      "sha256": "68d50b21f6128dc3c20a604f3ba2ed952a7f976453de4f4b03148fb67d9ba292"
+    },
+    {
+      "path": "deliverables/drafts/revlon.mdx",
+      "sha256": "b50d295b734bf4709879387d6ebf4180cfa7e4a3ced26b8c4b2b747b2507d564"
+    },
+    {
+      "path": "deliverables/drafts/shark-vs-dyson.mdx",
+      "sha256": "a14073753e1ed2bea1d0caed2ae0ce20975012021e8d4a40464d147febc109d7"
+    },
+    {
+      "path": "deliverables/drafts/shark.mdx",
+      "sha256": "9d059b3837bdb4919f3e5ac390172263436097ecdcfe811933c073ef104bcb53"
+    },
+    {
+      "path": "deliverables/drafts/slopehill.mdx",
+      "sha256": "5daa28f85f6c3524cc290d970fce4530103acfb941233e378f2fb9b6f3c5c391"
+    },
+    {
+      "path": "deliverables/drafts/terms.mdx",
+      "sha256": "d453c2a1e665ff9c72d3b9144a55fcfb58129ba2ba23fc0dcc76262f500b76c7"
+    },
+    {
+      "path": "deliverables/drafts/thick-hair.mdx",
+      "sha256": "d082f6e668349d629a0d0a5cbc1b0d0807f93fdab4ad945eeb51e97210fb7239"
+    },
+    {
+      "path": "deliverables/drafts/travel-hair-dryer.mdx",
+      "sha256": "8296c9345a85afba5114c45ed468e28fb7814617bcaebc3832f884c1fcb31091"
+    },
+    {
+      "path": "deliverables/drafts/under-150.mdx",
+      "sha256": "543f6af3339094fc37bbe2bde874ccbaa4d88231815e17ffeed72f63b358d67f"
+    },
+    {
+      "path": "deliverables/drafts/wavytalk.mdx",
+      "sha256": "04e7ece06fdb6c0dba43d32878c471e62097fe76cfe6371086ca09dee59898c8"
+    },
+    {
+      "path": "site/src/pages/404.astro",
+      "sha256": "45507af3e27b97c25ff07d7a9275ed954cac622e3c21dae8cff493ce74b3b2ff"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "3734be872a106ccdcc8ab71da847b19d64aa0f0256d81ad8dab6f984314bc9f6"
+    },
+    {
+      "path": "PROJECT-RULES.md",
+      "sha256": "fdc6d1d09d5fc55fc5dd7dada4479d59b71b0fd2aa4131d957722c46e3b1f67b"
+    },
+    {
+      "path": "PRODUCT.md",
+      "sha256": "baf5cdb3bd78fb6bb5a44caf2df34e8d950143fa9d0e307c805b9036d64d74e8"
+    },
+    {
+      "path": "DESIGN.md",
+      "sha256": "6a0b88be3602ec806135ca080acc4eb9de6159bf30df9397f6e39d8f8bdcf77b"
+    },
+    {
+      "path": "README.md",
+      "sha256": "e8848e298e4027054fe29489e1a3e7c2add548343fb267b159ef8c6b66900309"
+    },
+    {
+      "path": "C:/Users/Mloong/.codex/skills/affiliate-site-builder/SKILL.md",
+      "sha256": "8a7d00c997bb5e67fb8cd5f769a99facca92c36c96469f1ca4726f8459fdeab9"
+    },
+    {
+      "path": "C:/Users/Mloong/.codex/skills/affiliate-site-builder/references/requirements-v1.md",
+      "sha256": "4102f07b8ccd47ee137a110d5ba13f610cc813122b566c4f9adb9b0aa88804b8"
+    },
+    {
+      "path": "C:/Users/Mloong/.codex/skills/affiliate-site-builder/references/keyword-mapping.md",
+      "sha256": "2cd5b4bf5cdcfae828bf6255f6c9739731dfc27509127534ae867a4817ad0aa6"
+    },
+    {
+      "path": "C:/Users/Mloong/.codex/skills/affiliate-site-builder/references/site-architecture.md",
+      "sha256": "601d604cd3ed95e44c3cdb8bd132dec54d3eb75d729719975bf81968f308b297"
+    },
+    {
+      "path": "C:/Users/Mloong/.codex/skills/affiliate-site-builder/references/internal-linking.md",
+      "sha256": "2f4bf2cf9a2596f334021def85655d4fac69e65c396ec4fff5e32e68d11d5406"
+    },
+    {
+      "path": "C:/Users/Mloong/.codex/skills/affiliate-site-builder/references/page-templates.md",
+      "sha256": "30b6f2517d1571dbc541869793add93816d6f144569f46119d0577fb5aedd373"
+    },
+    {
+      "path": "C:/Users/Mloong/.codex/skills/affiliate-site-builder/references/technical-seo.md",
+      "sha256": "0f9613d6f85818654965cb185dfa6943aec0053bdbee6a22f086d69046bfec40"
+    },
+    {
+      "path": "C:/Users/Mloong/.codex/skills/affiliate-site-builder/references/quality-contract.md",
+      "sha256": "09906787cb491faf4952bf208af53881739bc30f1561eb5e15afcc5041149757"
+    },
+    {
+      "path": "C:/Users/Mloong/.codex/skills/affiliate-site-builder/references/maintenance.md",
+      "sha256": "8c48e3eb538a993a50f3070b68ca093a0c56d8c0ac68162fea39359631930ed8"
+    },
+    {
+      "path": "C:/Users/Mloong/.codex/skills/affiliate-site-builder/references/product-detail-content.md",
+      "sha256": "a4849af5b53d5fedc421f5711bfd88db422b5e51fa621fb1bae58c787531b6f8"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "reports/seo-2026-12-17/current-seo-audit.json",
+      "sha256": "c167418eb36efd904852dff04c9201cbff1e696ea0fca77c536bb2e486797df3"
+    },
+    {
+      "path": "reports/seo-2026-12-17/expected-sitemap.txt",
+      "sha256": "355970b8699b2df4a62a8536c910878db36ac104a7b832cebaacc89e99bd1d54"
+    },
+    {
+      "path": "reports/seo-2026-12-17/faq-selection.csv",
+      "sha256": "67290bbd89cfdb669e189459a0f22e6fa1bbcd863d3f58d5f23118070facc366"
+    },
+    {
+      "path": "reports/seo-2026-12-17/gsc-historical-pages.csv",
+      "sha256": "1ef5338b5e2719e05425ee1edee6f3a478d671a5b74d4f124206374ed761b591"
+    },
+    {
+      "path": "reports/seo-2026-12-17/gsc-historical-source.json",
+      "sha256": "4e5579c591eb62d416341cccb18e088e186d1fdb57fe4792c5753abe4b3cd5b6"
+    },
+    {
+      "path": "reports/seo-2026-12-17/heading-plan.json",
+      "sha256": "477dbf3b20e0b5c191007306fb41ecd8ccbacb820a8c87013089d138d12694fc"
+    },
+    {
+      "path": "reports/seo-2026-12-17/heading-review.csv",
+      "sha256": "3453b71f06918a59be716488022ea8c772f611b00625599a090d43ef426fa55e"
+    },
+    {
+      "path": "reports/seo-2026-12-17/internal-link-inventory.json",
+      "sha256": "4510399df5593e1ebfffb117e12100a319928087dbc0a6401478927492556ad3"
+    },
+    {
+      "path": "reports/seo-2026-12-17/internal-link-plan.csv",
+      "sha256": "3887383cea964e5d2ec4bbe50829b004c12b7b2c16eaab49e2fb247f80eef596"
+    },
+    {
+      "path": "reports/seo-2026-12-17/keyword-url-map-current.csv",
+      "sha256": "255fa8fe3cb7e177f5a071ff83dbedc34b5144313cc60abb888b5de99d155a0e"
+    },
+    {
+      "path": "reports/seo-2026-12-17/keyword-url-map.csv",
+      "sha256": "5b6405f43beea57a9f457e2e8b6568447e7587bca02d421268f7c7de489c0ab3"
+    },
+    {
+      "path": "reports/seo-2026-12-17/metadata-plan.csv",
+      "sha256": "989f9e6448ad90505c8b721302384972fb64f0dab8ff8d8beea76dbb55658ae0"
+    },
+    {
+      "path": "reports/seo-2026-12-17/metadata-review.csv",
+      "sha256": "403b987917f73a15f82c20427f444aaa59ec33229bb9eb8ef94cc779ee4fd5c2"
+    },
+    {
+      "path": "reports/seo-2026-12-17/plan-consistency.json",
+      "sha256": "153267a6ca82c5a5dae12ab027229c7d4c69d65cb9b6939f28d77d571c3cf2bb"
+    },
+    {
+      "path": "reports/seo-2026-12-17/quality.config.proposed.json",
+      "sha256": "60e7fd21f81f9df1de06bef62da7e28fa23b9a543d2b4e9f97185763a069d349"
+    },
+    {
+      "path": "reports/seo-2026-12-17/template-diff.json",
+      "sha256": "34c2419f31d8854da3f8936a92db3937517358c1e4ce0ccde40fc41be5eb2764"
+    },
+    {
+      "path": "reports/website-update-report.md",
+      "sha256": "efa84bda92816d4f4249454ce54c49e8026751f0c69eb1e49dad44d3f9e5fbc3"
+    }
+  ]
+}

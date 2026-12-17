@@ -1,0 +1,638 @@
+{
+  "page_metrics": [
+    {
+      "url": "/",
+      "minimum_click_depth": 0,
+      "contextual_inbound_pages": 0,
+      "contextual_outbound": []
+    },
+    {
+      "url": "/about/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 4,
+      "contextual_outbound": [
+        "/affiliate-disclosure/",
+        "/editorial-policy/",
+        "/how-we-test/"
+      ]
+    },
+    {
+      "url": "/affiliate-disclosure/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 6,
+      "contextual_outbound": [
+        "/about/",
+        "/contact/",
+        "/editorial-policy/",
+        "/how-we-test/",
+        "/privacy-policy/"
+      ]
+    },
+    {
+      "url": "/reviews/aina/",
+      "minimum_click_depth": 2,
+      "contextual_inbound_pages": 1,
+      "contextual_outbound": [
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/best-hair-dryers/under-150/",
+        "/hair-types/curly-hair/",
+        "/hair-types/thick-hair/",
+        "/how-we-test/",
+        "/reviews/"
+      ]
+    },
+    {
+      "url": "/best-hair-dryers/dyson-alternatives/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 10,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/best-hair-dryer-canada/",
+        "/best-hair-dryers/under-150/",
+        "/comparisons/laifen-vs-dyson/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/travel-hair-dryer/",
+        "/how-we-test/",
+        "/reviews/dreame/",
+        "/reviews/laifen/",
+        "/reviews/slopehill/",
+        "/reviews/wavytalk/"
+      ]
+    },
+    {
+      "url": "/best-hair-dryers/best-hair-dryer-canada/",
+      "minimum_click_depth": 2,
+      "contextual_inbound_pages": 3,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/comparisons/laifen-vs-dyson/",
+        "/guides/",
+        "/how-we-test/",
+        "/reviews/conair/",
+        "/reviews/dreame/",
+        "/reviews/laifen/",
+        "/reviews/slopehill/"
+      ]
+    },
+    {
+      "url": "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 6,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/guides/diffuser/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/curly-hair/",
+        "/how-we-test/",
+        "/reviews/dreame/",
+        "/reviews/laifen/",
+        "/reviews/slopehill/",
+        "/reviews/wavytalk/"
+      ]
+    },
+    {
+      "url": "/best-hair-dryers/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 31,
+      "contextual_outbound": [
+        "/best-hair-dryers/best-hair-dryer-canada/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/comparisons/laifen-vs-dyson/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/curly-hair/",
+        "/hair-types/frizzy-hair/",
+        "/how-we-test/",
+        "/reviews/conair/",
+        "/reviews/dreame/",
+        "/reviews/laifen/",
+        "/reviews/slopehill/",
+        "/reviews/wavytalk/"
+      ]
+    },
+    {
+      "url": "/comparisons/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 2,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/comparisons/laifen-vs-dyson/",
+        "/comparisons/shark-vs-dyson/",
+        "/editorial-policy/",
+        "/how-we-test/",
+        "/reviews/"
+      ]
+    },
+    {
+      "url": "/reviews/conair/",
+      "minimum_click_depth": 2,
+      "contextual_inbound_pages": 3,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/fine-hair/",
+        "/hair-types/thick-hair/",
+        "/how-we-test/",
+        "/reviews/"
+      ]
+    },
+    {
+      "url": "/contact/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 6,
+      "contextual_outbound": [
+        "/about/",
+        "/affiliate-disclosure/",
+        "/best-hair-dryers/",
+        "/editorial-policy/",
+        "/hair-types/",
+        "/how-we-test/",
+        "/privacy-policy/",
+        "/terms/"
+      ]
+    },
+    {
+      "url": "/hair-types/curly-hair/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 10,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/guides/diffuser/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/",
+        "/hair-types/travel-hair-dryer/",
+        "/how-we-test/",
+        "/reviews/laifen/"
+      ]
+    },
+    {
+      "url": "/hair-types/damaged-hair/",
+      "minimum_click_depth": 2,
+      "contextual_inbound_pages": 1,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/guides/ionic-vs-ceramic/",
+        "/hair-types/",
+        "/hair-types/fine-hair/",
+        "/how-we-test/",
+        "/reviews/dreame/",
+        "/reviews/dyson/",
+        "/reviews/laifen/",
+        "/reviews/shark/"
+      ]
+    },
+    {
+      "url": "/guides/diffuser/",
+      "minimum_click_depth": 2,
+      "contextual_inbound_pages": 7,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/guides/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/curly-hair/",
+        "/how-we-test/"
+      ]
+    },
+    {
+      "url": "/reviews/dreame/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 10,
+      "contextual_outbound": [
+        "/comparisons/laifen-vs-dyson/",
+        "/guides/diffuser/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/curly-hair/",
+        "/hair-types/travel-hair-dryer/",
+        "/how-we-test/",
+        "/reviews/",
+        "/reviews/laifen/"
+      ]
+    },
+    {
+      "url": "/guides/dual-voltage/",
+      "minimum_click_depth": 2,
+      "contextual_inbound_pages": 2,
+      "contextual_outbound": [
+        "/guides/",
+        "/guides/hair-dryer-care/",
+        "/hair-types/travel-hair-dryer/",
+        "/how-we-test/",
+        "/reviews/dreame/",
+        "/reviews/dyson/"
+      ]
+    },
+    {
+      "url": "/reviews/dyson/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 3,
+      "contextual_outbound": [
+        "/best-hair-dryers/dyson-alternatives/",
+        "/comparisons/laifen-vs-dyson/",
+        "/comparisons/shark-vs-dyson/",
+        "/guides/diffuser/",
+        "/how-we-test/",
+        "/reviews/"
+      ]
+    },
+    {
+      "url": "/editorial-policy/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 9,
+      "contextual_outbound": [
+        "/about/",
+        "/affiliate-disclosure/",
+        "/contact/",
+        "/how-we-test/"
+      ]
+    },
+    {
+      "url": "/best-hair-dryers/fast-drying/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 2,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/guides/how-many-watts/",
+        "/hair-types/fine-hair/",
+        "/hair-types/thick-hair/",
+        "/how-we-test/",
+        "/reviews/dreame/",
+        "/reviews/laifen/",
+        "/reviews/shark/",
+        "/reviews/slopehill/"
+      ]
+    },
+    {
+      "url": "/hair-types/fine-hair/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 9,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/comparisons/shark-vs-dyson/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/",
+        "/hair-types/quiet-hair-dryer/",
+        "/how-we-test/",
+        "/reviews/laifen/"
+      ]
+    },
+    {
+      "url": "/hair-types/frizzy-hair/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 4,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/guides/diffuser/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/",
+        "/hair-types/curly-hair/",
+        "/how-we-test/",
+        "/reviews/laifen/"
+      ]
+    },
+    {
+      "url": "/guides/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 8,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/comparisons/",
+        "/editorial-policy/",
+        "/guides/diffuser/",
+        "/guides/dual-voltage/",
+        "/guides/hair-dryer-care/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/guides/how-many-watts/",
+        "/guides/ionic-vs-ceramic/",
+        "/hair-types/",
+        "/how-we-test/"
+      ]
+    },
+    {
+      "url": "/guides/hair-dryer-care/",
+      "minimum_click_depth": 2,
+      "contextual_inbound_pages": 3,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/guides/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/how-we-test/",
+        "/reviews/slopehill/"
+      ]
+    },
+    {
+      "url": "/authors/hair-dryer-lab-editorial/",
+      "minimum_click_depth": 2,
+      "contextual_inbound_pages": 0,
+      "contextual_outbound": [
+        "/about/",
+        "/best-hair-dryers/",
+        "/best-hair-dryers/best-hair-dryer-canada/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/comparisons/laifen-vs-dyson/",
+        "/comparisons/shark-vs-dyson/",
+        "/contact/",
+        "/editorial-policy/",
+        "/how-we-test/",
+        "/reviews/laifen/"
+      ]
+    },
+    {
+      "url": "/hair-types/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 9,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/best-hair-dryers/fast-drying/",
+        "/best-hair-dryers/under-150/",
+        "/guides/diffuser/",
+        "/hair-types/curly-hair/",
+        "/hair-types/damaged-hair/",
+        "/hair-types/fine-hair/",
+        "/hair-types/frizzy-hair/",
+        "/hair-types/quiet-hair-dryer/",
+        "/hair-types/thick-hair/",
+        "/hair-types/travel-hair-dryer/",
+        "/how-we-test/",
+        "/reviews/"
+      ]
+    },
+    {
+      "url": "/guides/how-long-does-a-hair-dryer-last/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 23,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/guides/",
+        "/guides/hair-dryer-care/",
+        "/how-we-test/",
+        "/reviews/laifen/"
+      ]
+    },
+    {
+      "url": "/guides/how-many-watts/",
+      "minimum_click_depth": 2,
+      "contextual_inbound_pages": 4,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/fast-drying/",
+        "/guides/",
+        "/guides/ionic-vs-ceramic/",
+        "/hair-types/quiet-hair-dryer/",
+        "/hair-types/thick-hair/",
+        "/how-we-test/"
+      ]
+    },
+    {
+      "url": "/how-we-test/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 41,
+      "contextual_outbound": [
+        "/affiliate-disclosure/",
+        "/contact/",
+        "/editorial-policy/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/reviews/"
+      ]
+    },
+    {
+      "url": "/guides/ionic-vs-ceramic/",
+      "minimum_click_depth": 2,
+      "contextual_inbound_pages": 3,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/guides/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/frizzy-hair/",
+        "/hair-types/thick-hair/",
+        "/how-we-test/"
+      ]
+    },
+    {
+      "url": "/comparisons/laifen-vs-dyson/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 10,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/comparisons/shark-vs-dyson/",
+        "/hair-types/curly-hair/",
+        "/hair-types/travel-hair-dryer/",
+        "/how-we-test/",
+        "/reviews/laifen/"
+      ]
+    },
+    {
+      "url": "/reviews/laifen/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 17,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/comparisons/laifen-vs-dyson/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/curly-hair/",
+        "/hair-types/travel-hair-dryer/",
+        "/how-we-test/"
+      ]
+    },
+    {
+      "url": "/privacy-policy/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 3,
+      "contextual_outbound": [
+        "/affiliate-disclosure/",
+        "/contact/",
+        "/terms/"
+      ]
+    },
+    {
+      "url": "/hair-types/quiet-hair-dryer/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 3,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/guides/how-many-watts/",
+        "/hair-types/",
+        "/hair-types/thick-hair/",
+        "/how-we-test/",
+        "/reviews/dreame/",
+        "/reviews/laifen/",
+        "/reviews/slopehill/"
+      ]
+    },
+    {
+      "url": "/reviews/remington/",
+      "minimum_click_depth": 2,
+      "contextual_inbound_pages": 1,
+      "contextual_outbound": [
+        "/best-hair-dryers/under-150/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/fine-hair/",
+        "/hair-types/thick-hair/",
+        "/hair-types/travel-hair-dryer/",
+        "/how-we-test/",
+        "/reviews/"
+      ]
+    },
+    {
+      "url": "/reviews/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 12,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/comparisons/",
+        "/editorial-policy/",
+        "/how-we-test/",
+        "/reviews/aina/",
+        "/reviews/conair/",
+        "/reviews/dreame/",
+        "/reviews/dyson/",
+        "/reviews/laifen/",
+        "/reviews/remington/",
+        "/reviews/revlon/",
+        "/reviews/shark/",
+        "/reviews/slopehill/",
+        "/reviews/wavytalk/"
+      ]
+    },
+    {
+      "url": "/reviews/revlon/",
+      "minimum_click_depth": 2,
+      "contextual_inbound_pages": 1,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/under-150/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/thick-hair/",
+        "/hair-types/travel-hair-dryer/",
+        "/how-we-test/",
+        "/reviews/"
+      ]
+    },
+    {
+      "url": "/comparisons/shark-vs-dyson/",
+      "minimum_click_depth": 2,
+      "contextual_inbound_pages": 7,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/comparisons/laifen-vs-dyson/",
+        "/hair-types/travel-hair-dryer/",
+        "/how-we-test/"
+      ]
+    },
+    {
+      "url": "/reviews/shark/",
+      "minimum_click_depth": 2,
+      "contextual_inbound_pages": 3,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/comparisons/shark-vs-dyson/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/fine-hair/",
+        "/how-we-test/",
+        "/reviews/"
+      ]
+    },
+    {
+      "url": "/reviews/slopehill/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 10,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/comparisons/laifen-vs-dyson/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/thick-hair/",
+        "/how-we-test/",
+        "/reviews/"
+      ]
+    },
+    {
+      "url": "/terms/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 2,
+      "contextual_outbound": [
+        "/affiliate-disclosure/",
+        "/contact/",
+        "/editorial-policy/",
+        "/how-we-test/",
+        "/privacy-policy/"
+      ]
+    },
+    {
+      "url": "/hair-types/thick-hair/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 11,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/comparisons/shark-vs-dyson/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/",
+        "/hair-types/fine-hair/",
+        "/how-we-test/",
+        "/reviews/laifen/",
+        "/reviews/slopehill/"
+      ]
+    },
+    {
+      "url": "/hair-types/travel-hair-dryer/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 11,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/guides/",
+        "/guides/dual-voltage/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/",
+        "/how-we-test/",
+        "/reviews/dreame/"
+      ]
+    },
+    {
+      "url": "/best-hair-dryers/under-150/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 5,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/guides/how-many-watts/",
+        "/hair-types/fine-hair/",
+        "/hair-types/travel-hair-dryer/",
+        "/how-we-test/",
+        "/reviews/laifen/",
+        "/reviews/slopehill/"
+      ]
+    },
+    {
+      "url": "/reviews/wavytalk/",
+      "minimum_click_depth": 1,
+      "contextual_inbound_pages": 4,
+      "contextual_outbound": [
+        "/best-hair-dryers/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/hair-types/curly-hair/",
+        "/hair-types/fine-hair/",
+        "/hair-types/frizzy-hair/",
+        "/hair-types/thick-hair/",
+        "/how-we-test/",
+        "/reviews/"
+      ]
+    },
+    {
+      "url": "/404.html",
+      "minimum_click_depth": null,
+      "contextual_inbound_pages": 0,
+      "contextual_outbound": []
+    }
+  ],
+  "limits": "Header/footer reachability and contextual support are separate. Recommendations are not yet rendered."
+}
