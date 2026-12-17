@@ -81,3 +81,8 @@ PROJECT-RULES.md与AGENTS.md是规则入口。数据快照仍2026-10-02；不承
 ## Confirmed live-audit follow-up — 2026-12-17
 
 Scoped maintenance corrects sample/country/model inference and makes purchase checks, source limitations, questions and author identity easier to find. Existing data and product references remain historical2026-10-02; evidence binding is not fresh fact collection. Direct model navigation supports informed affiliate actions without repeated buy-only destinations. HTTPS protocol correction is live; component/content work remains local pending a new release instruction. No current GSC or CRO uplift is established.
+
+
+## Follow-up release verified — 2026-12-18
+
+The owner explicitly requested GitHub/Cloudflare publishing. SEO follow-up content9ca5b85 is live;44 public HTML files and discovery resources match the accepted artifact. See reports/seo-followup-2026-12-17/production-verification.json. Earlier local-only scope is historical; no ranking or CRO uplift has been established.

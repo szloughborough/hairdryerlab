@@ -1,3 +1,5 @@
+> 发布验收更新2026-12-18：本轮网站内容9ca5b85已推送GitHub main并由Cloudflare成功部署。44个线上HTML与验收产物逐字节一致；sitemap、robots、搜索索引、HTTPS301、404及手机购买检查/最终FAQ通过。实际证据：reports/seo-followup-2026-12-17/production-verification.json。下方本地待发布文字为此前阶段记录。
+
 > 当前整改（2026-12-17）：用户已确认线上复审清单，本地优化与验收完成；HTTPS301已生效，网站代码尚未发布。详见[本轮实施与证据](seo-followup-2026-12-17/IMPLEMENTATION.md)。下方为审查/旧发布历史。
 
 > 最新只读复审（2026-12-17）：线上affiliate-site-builder规则复查发现10组待优化工作项，尚未修改/发布。详见[线上复审与待确认清单](seo-live-audit-2026-12-17/AUDIT.md)。下方为此前实施与发布历史。

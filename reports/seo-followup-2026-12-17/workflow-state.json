@@ -1,6 +1,6 @@
 {
-  "stage": "release",
-  "status": "release_authorized_pending_remote_verification",
+  "stage": "release_complete",
+  "status": "published_and_publicly_verified",
   "baseline_commit": "e6e6f55",
   "branch": "codex/seo-followup-2026-12-17",
   "approvals": {
@@ -20,7 +20,7 @@
   },
   "artifact_sha256": "9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72",
   "production_change": "Only existing zone always_use_https off→on; actual301 deep-link/query/404 checks recorded",
-  "website_code_deployed": false,
+  "website_code_deployed": true,
   "research_status": "Existing published editorial basis reconciled; no new Ahrefs, product-price or manufacturer data collection; no owner QA approval invented",
   "outputs": [
     "site/src/data/faq-research.json",
@@ -28,12 +28,11 @@
     "reports/build/quality-audit.json",
     "screenshots/after/seo-followup-2026-12-17/capture.json"
   ],
-  "pending": [
-    "GitHub main and implementation branch push",
-    "Cloudflare exact-SHA success",
-    "public HTML and representative browser verification"
-  ],
+  "pending": [],
   "hash_normalization": "Repository-required LF text. Source and manual-evidence byte hashes match Git-stored content; reader-facing artifact remains unchanged.",
   "final_save_date": "2026-12-18",
-  "stable_build_order": "Existing captured order retained in published-order.json; reverse-loader regression added to quality:test"
+  "stable_build_order": "Existing captured order retained in published-order.json; reverse-loader regression added to quality:test",
+  "production_content_commit": "9ca5b85d7a9c86f2a0f478c7623b68eb26861fb8",
+  "production_build": "c8ff9e73-cda8-4c76-baa9-c9e3550d6421",
+  "production_verification": "reports/seo-followup-2026-12-17/production-verification.json"
 }

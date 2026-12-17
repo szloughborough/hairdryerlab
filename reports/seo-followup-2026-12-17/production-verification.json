@@ -1,0 +1,373 @@
+{
+  "commit": "9ca5b85d7a9c86f2a0f478c7623b68eb26861fb8",
+  "at": "2026-12-17T23:47:35.518Z",
+  "records": [
+    {
+      "url": "https://hairdryerlab.ca/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "4c23ff0feb3bcdfc5052da17cc0048d2e93804a068d4061e29f83d0fe0432a20",
+      "local_sha256": "4c23ff0feb3bcdfc5052da17cc0048d2e93804a068d4061e29f83d0fe0432a20"
+    },
+    {
+      "url": "https://hairdryerlab.ca/authors/hair-dryer-lab-editorial/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "d2299f9b2593bc39311d1802adf73bdcdadfb81cd4e5734cc9204947a7b1e8a5",
+      "local_sha256": "d2299f9b2593bc39311d1802adf73bdcdadfb81cd4e5734cc9204947a7b1e8a5"
+    },
+    {
+      "url": "https://hairdryerlab.ca/affiliate-disclosure/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "052a5fe005dfb399493cf9ec5b14611945d95758de682c8b899358c7c75ac703",
+      "local_sha256": "052a5fe005dfb399493cf9ec5b14611945d95758de682c8b899358c7c75ac703"
+    },
+    {
+      "url": "https://hairdryerlab.ca/about/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "7ee2c8a3f8aad94a560f325a171c4c9348be0cd02b95a48fd292dc69fb2481c1",
+      "local_sha256": "7ee2c8a3f8aad94a560f325a171c4c9348be0cd02b95a48fd292dc69fb2481c1"
+    },
+    {
+      "url": "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-with-diffuser/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "f37cbd4c8951402a59afdc0cd8ef215eeb9b630479fd93a49016626ecc17a02f",
+      "local_sha256": "f37cbd4c8951402a59afdc0cd8ef215eeb9b630479fd93a49016626ecc17a02f"
+    },
+    {
+      "url": "https://hairdryerlab.ca/best-hair-dryers/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "8eafc000325cfa5e5df3d1d2b1f655f7689fc49021f89949ed7a39c85d9e4070",
+      "local_sha256": "8eafc000325cfa5e5df3d1d2b1f655f7689fc49021f89949ed7a39c85d9e4070"
+    },
+    {
+      "url": "https://hairdryerlab.ca/best-hair-dryers/dyson-alternatives/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "bfc806fc4b4b18ac68d9faa16595159625ff74ca7112121e8a04bcd48bc02267",
+      "local_sha256": "bfc806fc4b4b18ac68d9faa16595159625ff74ca7112121e8a04bcd48bc02267"
+    },
+    {
+      "url": "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-canada/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "696b0227b09b7265d3c1ff3d5f774612df73bc67e6a968dc8d50d7a6507b20a7",
+      "local_sha256": "696b0227b09b7265d3c1ff3d5f774612df73bc67e6a968dc8d50d7a6507b20a7"
+    },
+    {
+      "url": "https://hairdryerlab.ca/comparisons/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "3287157339e3c353f9987aab74806fd3e1f2b2d52cff5350a5bd19c293592350",
+      "local_sha256": "3287157339e3c353f9987aab74806fd3e1f2b2d52cff5350a5bd19c293592350"
+    },
+    {
+      "url": "https://hairdryerlab.ca/best-hair-dryers/under-150/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "7492eb9c2df6938dbd9b6e233d334d48f87c17fccd731653d589c44531947421",
+      "local_sha256": "7492eb9c2df6938dbd9b6e233d334d48f87c17fccd731653d589c44531947421"
+    },
+    {
+      "url": "https://hairdryerlab.ca/best-hair-dryers/fast-drying/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "c16936b41b67a056e22d7d2ac3ca1a7c69640c6bf82590b0ea80c21108474d88",
+      "local_sha256": "c16936b41b67a056e22d7d2ac3ca1a7c69640c6bf82590b0ea80c21108474d88"
+    },
+    {
+      "url": "https://hairdryerlab.ca/comparisons/laifen-vs-dyson/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "ca2e00c96e345d60db9cf83bf03c6d8712b335ab2a2db2e20f2b0c0a6eaa354b",
+      "local_sha256": "ca2e00c96e345d60db9cf83bf03c6d8712b335ab2a2db2e20f2b0c0a6eaa354b"
+    },
+    {
+      "url": "https://hairdryerlab.ca/contact/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "728acf1ddb3cef6f2ad2f29437cbc2354d4c4093259ca8b10fce946c4f530bee",
+      "local_sha256": "728acf1ddb3cef6f2ad2f29437cbc2354d4c4093259ca8b10fce946c4f530bee"
+    },
+    {
+      "url": "https://hairdryerlab.ca/editorial-policy/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "906c38fed152cc20b32bba7d78c4933a4276b4d4038953f573b4a94fdc9cf2ad",
+      "local_sha256": "906c38fed152cc20b32bba7d78c4933a4276b4d4038953f573b4a94fdc9cf2ad"
+    },
+    {
+      "url": "https://hairdryerlab.ca/guides/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "2d14d4d3fca692b9026317c72cc4abf32eb3b7994397b4e4d727095a0d85b10f",
+      "local_sha256": "2d14d4d3fca692b9026317c72cc4abf32eb3b7994397b4e4d727095a0d85b10f"
+    },
+    {
+      "url": "https://hairdryerlab.ca/comparisons/shark-vs-dyson/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "1069df2e28d6b66e797d5a05027bf5b331479c45e511f628ef6a3907ceb2b2c9",
+      "local_sha256": "1069df2e28d6b66e797d5a05027bf5b331479c45e511f628ef6a3907ceb2b2c9"
+    },
+    {
+      "url": "https://hairdryerlab.ca/guides/diffuser/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "97effcd704ebad21bb7ac166fe74d8ec4b2c4cfd6dbefb9b3bffd35c89d95d17",
+      "local_sha256": "97effcd704ebad21bb7ac166fe74d8ec4b2c4cfd6dbefb9b3bffd35c89d95d17"
+    },
+    {
+      "url": "https://hairdryerlab.ca/guides/how-long-does-a-hair-dryer-last/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "511256991892ccd39110dff54067de330580a91bc541981ef3adbf730d995bd5",
+      "local_sha256": "511256991892ccd39110dff54067de330580a91bc541981ef3adbf730d995bd5"
+    },
+    {
+      "url": "https://hairdryerlab.ca/guides/dual-voltage/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "1aee609d428fdf67305a81ed3a34e1ff7b675bdb0d0e614fefb1ef766c4b0dcb",
+      "local_sha256": "1aee609d428fdf67305a81ed3a34e1ff7b675bdb0d0e614fefb1ef766c4b0dcb"
+    },
+    {
+      "url": "https://hairdryerlab.ca/guides/hair-dryer-care/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "c79206284e98dbe15994ed01cddf9cd14011387a55008d303533c1f21cd086f2",
+      "local_sha256": "c79206284e98dbe15994ed01cddf9cd14011387a55008d303533c1f21cd086f2"
+    },
+    {
+      "url": "https://hairdryerlab.ca/guides/ionic-vs-ceramic/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "7c3de527c163daef70554ef5172351802e3cc0fb807f7c8281845f8a3930f064",
+      "local_sha256": "7c3de527c163daef70554ef5172351802e3cc0fb807f7c8281845f8a3930f064"
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "74e264e5d514d7d1b4bd3ab3e21028a9ab23a449f7be0324692a1a8d4a8f7a62",
+      "local_sha256": "74e264e5d514d7d1b4bd3ab3e21028a9ab23a449f7be0324692a1a8d4a8f7a62"
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/curly-hair/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "95c3c0e1eee365d91477223121996924cc75696d824e8a4a2bbb2e3c8f6e3fc2",
+      "local_sha256": "95c3c0e1eee365d91477223121996924cc75696d824e8a4a2bbb2e3c8f6e3fc2"
+    },
+    {
+      "url": "https://hairdryerlab.ca/guides/how-many-watts/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "fa5c3612801df280265eca0b3c02c0be9784cbc5753ca0e14d957668983b4c4c",
+      "local_sha256": "fa5c3612801df280265eca0b3c02c0be9784cbc5753ca0e14d957668983b4c4c"
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/frizzy-hair/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "6db9a8418b2d5412f511bbcadb79e700dfd0b7e78a0129428ceed3dc9d3a1263",
+      "local_sha256": "6db9a8418b2d5412f511bbcadb79e700dfd0b7e78a0129428ceed3dc9d3a1263"
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/fine-hair/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "70e234cdaafb2b1327a8f5878fef82c51a95038e7198df3cfaf4e403cbd0e286",
+      "local_sha256": "70e234cdaafb2b1327a8f5878fef82c51a95038e7198df3cfaf4e403cbd0e286"
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/damaged-hair/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "5c4e32f8c1a7e843c131117df128370242034faf91cf116749d8eeff58d75aa0",
+      "local_sha256": "5c4e32f8c1a7e843c131117df128370242034faf91cf116749d8eeff58d75aa0"
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/quiet-hair-dryer/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "80b0182d6a72f9ae8b68d5069bc5a7c9ef9e194f393562bf6c424845ea13dcf8",
+      "local_sha256": "80b0182d6a72f9ae8b68d5069bc5a7c9ef9e194f393562bf6c424845ea13dcf8"
+    },
+    {
+      "url": "https://hairdryerlab.ca/privacy-policy/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "9ff6f4d42c2a28f4ded15e5c3c9bf04ffa8490757783a03bea5d2c83835f2f76",
+      "local_sha256": "9ff6f4d42c2a28f4ded15e5c3c9bf04ffa8490757783a03bea5d2c83835f2f76"
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/thick-hair/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "782de2779f076cfc44d3bde1ea09efcf91798950ba695b7fe3383585cf079514",
+      "local_sha256": "782de2779f076cfc44d3bde1ea09efcf91798950ba695b7fe3383585cf079514"
+    },
+    {
+      "url": "https://hairdryerlab.ca/how-we-test/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "59a9e6803bcf05c69da0e89c55c0e8c8740522265fa350d5556487cf36940546",
+      "local_sha256": "59a9e6803bcf05c69da0e89c55c0e8c8740522265fa350d5556487cf36940546"
+    },
+    {
+      "url": "https://hairdryerlab.ca/hair-types/travel-hair-dryer/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "292de710c1a4d05d8384ffa4e3c27962f1b65c4eb150b8b3aa409991b922b80f",
+      "local_sha256": "292de710c1a4d05d8384ffa4e3c27962f1b65c4eb150b8b3aa409991b922b80f"
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/aina/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "3dcd32319c4e217b685689a73e4d0e092eb2e78aa261697f9c36f19cb88527bf",
+      "local_sha256": "3dcd32319c4e217b685689a73e4d0e092eb2e78aa261697f9c36f19cb88527bf"
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "9c7a6fd08f227720e81add1a5faed9f50e0e4f5daf4877bafa95888907d8c841",
+      "local_sha256": "9c7a6fd08f227720e81add1a5faed9f50e0e4f5daf4877bafa95888907d8c841"
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/dreame/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "4dbc7a05e563fe15902892f812ce8c4f4ade88e36d35dcb19dc7be120a074848",
+      "local_sha256": "4dbc7a05e563fe15902892f812ce8c4f4ade88e36d35dcb19dc7be120a074848"
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/conair/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "45ebf0f5cd72f6d34be5fb1ba6abae68b441a6bb0e486e1a3dcb6eeed887f9f5",
+      "local_sha256": "45ebf0f5cd72f6d34be5fb1ba6abae68b441a6bb0e486e1a3dcb6eeed887f9f5"
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/dyson/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "2c0e15f0817a8f38348a75bd9769a01b5efafad615c8e56a94ce4e163b4313ee",
+      "local_sha256": "2c0e15f0817a8f38348a75bd9769a01b5efafad615c8e56a94ce4e163b4313ee"
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/remington/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "4f23d1b01dadb17fb35ef4ddfbf1dbdf1632be36f184e44ab2ebbb78c4944df6",
+      "local_sha256": "4f23d1b01dadb17fb35ef4ddfbf1dbdf1632be36f184e44ab2ebbb78c4944df6"
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/laifen/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "c1a386e2bd6c4f5b93ce60d2f142b3fc09008e88fdf53baeaebfda162bcf2025",
+      "local_sha256": "c1a386e2bd6c4f5b93ce60d2f142b3fc09008e88fdf53baeaebfda162bcf2025"
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/revlon/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "f458f96293f03901ab92d1257503b2227751e8c8fe989a791aba540347e6d88e",
+      "local_sha256": "f458f96293f03901ab92d1257503b2227751e8c8fe989a791aba540347e6d88e"
+    },
+    {
+      "url": "https://hairdryerlab.ca/terms/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "55679a8e4de4a85f66f2a133a7326926ab5e3ae64a8207c761df0d333c33dca9",
+      "local_sha256": "55679a8e4de4a85f66f2a133a7326926ab5e3ae64a8207c761df0d333c33dca9"
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/shark/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "f2bd130f972ed4cfd15051a1134ddb432199efc7eba093f7471a45dfba26445e",
+      "local_sha256": "f2bd130f972ed4cfd15051a1134ddb432199efc7eba093f7471a45dfba26445e"
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/wavytalk/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "d456871ba87ae3fd3d5b7ea3845d254ef19069e74ccf0da4acd7c6ed41716c7e",
+      "local_sha256": "d456871ba87ae3fd3d5b7ea3845d254ef19069e74ccf0da4acd7c6ed41716c7e"
+    },
+    {
+      "url": "https://hairdryerlab.ca/reviews/slopehill/",
+      "status": 200,
+      "equal": true,
+      "remote_sha256": "91aa3fefebd6e3494cbc23c62077232fd24b6907380c91e9213d0c157ce0238e",
+      "local_sha256": "91aa3fefebd6e3494cbc23c62077232fd24b6907380c91e9213d0c157ce0238e"
+    }
+  ],
+  "resources": [
+    {
+      "file": "sitemap-0.xml",
+      "status": 200,
+      "equal": true
+    },
+    {
+      "file": "sitemap-index.xml",
+      "status": 200,
+      "equal": true
+    },
+    {
+      "file": "robots.txt",
+      "status": 200,
+      "equal": true
+    },
+    {
+      "file": "search-index.json",
+      "status": 200,
+      "equal": true
+    }
+  ],
+  "missing_status": 404,
+  "https": {
+    "status": 301,
+    "location": "https://hairdryerlab.ca/reviews/laifen/?a=1&b=two%20words"
+  },
+  "canada": {
+    "h1": "Buying a Hair Dryer in Canada: Retailers, Voltage and Warranty",
+    "check_count": 4,
+    "examples_closed": true,
+    "shortcut": true,
+    "overflow": false
+  },
+  "laifen": {
+    "h1": "Laifen Hair Dryer Review: 6 Models Compared",
+    "final_faq": true,
+    "faq_groups": 1,
+    "faq_questions": 7,
+    "source_module": true,
+    "author": "Hair Dryer Lab Editorial Team",
+    "author_profile": "/authors/hair-dryer-lab-editorial/",
+    "affiliate": "https://www.amazon.ca/dp/B0GWHF4SHD?maas=maas_adg_api_578394907760979798_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PBa8ea3b2ee01f96c7cb755112e8970adb&aa_adgroupid=deb2MSfIXjezOluC4v0yAd5DVhWoy3L7Yu_aOtp1alFhVVUyPb9B8X3ASHYYaWIxVH3T6ceD4Zrzo1qiofGL_bGhuKvNFE&aa_creativeid=692ecilf4E77h21dcZm_buTU6xqPUmpZ9RsvSCumApGOM8vY_c",
+    "canonical": "https://hairdryerlab.ca/reviews/laifen/",
+    "overflow": false
+  },
+  "cloudflare": {
+    "worker": "hairdryerlab",
+    "build_id": "c8ff9e73-cda8-4c76-baa9-c9e3550d6421",
+    "outcome": "success",
+    "deployment_id": "df37b70c-29bf-40e9-93ce-477e5c780f0f",
+    "version_id": "bf303f33-ecc6-4905-a56d-1e8deeb5fcab",
+    "percentage": 100
+  },
+  "artifact_sha256": "9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72",
+  "screenshots": {
+    "production-canada-390.png": "227035af551d2f4cdd287749aebb7637fb639f560387bbe8a68813ee8289b8de",
+    "production-laifen-390.png": "9df2d458e500da01440bc2ad2d229cff6378300f7fdec674f02f5520e652fea9"
+  }
+}

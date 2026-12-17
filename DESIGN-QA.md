@@ -1,3 +1,5 @@
+> 发布验收更新2026-12-18：本轮网站内容9ca5b85已推送GitHub main并由Cloudflare成功部署。44个线上HTML与验收产物逐字节一致；sitemap、robots、搜索索引、HTTPS301、404及手机购买检查/最终FAQ通过。实际证据：reports/seo-followup-2026-12-17/production-verification.json。下方本地待发布文字为此前阶段记录。
+
 # Current SEO follow-up QA — 2026-12-17
 
 Branch codex/seo-followup-2026-12-17, baselinee6e6f55. Current artifact SHA-256: 9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72. [Full implementation and actual checks](reports/seo-followup-2026-12-17/IMPLEMENTATION.md).

@@ -1,3 +1,5 @@
+> 发布验收更新2026-12-18：本轮网站内容9ca5b85已推送GitHub main并由Cloudflare成功部署。44个线上HTML与验收产物逐字节一致；sitemap、robots、搜索索引、HTTPS301、404及手机购买检查/最终FAQ通过。实际证据：reports/seo-followup-2026-12-17/production-verification.json。下方本地待发布文字为此前阶段记录。
+
 > Release authorization update2026-12-18: the user explicitly requested GitHub/Cloudflare publishing. Accepted content is733c631; artifact9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72. Existing local-only notes below describe the earlier implementation state. Remote build and public verification follow this authorization.
 
 # SEO复审整改完成记录 — 2026-12-17
