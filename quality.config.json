@@ -1,0 +1,189 @@
+{
+  "status": "active",
+  "expected_urls": [
+    "https://hairdryerlab.ca/",
+    "https://hairdryerlab.ca/about/",
+    "https://hairdryerlab.ca/affiliate-disclosure/",
+    "https://hairdryerlab.ca/authors/hair-dryer-lab-editorial/",
+    "https://hairdryerlab.ca/best-hair-dryers/",
+    "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-canada/",
+    "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-with-diffuser/",
+    "https://hairdryerlab.ca/best-hair-dryers/dyson-alternatives/",
+    "https://hairdryerlab.ca/best-hair-dryers/fast-drying/",
+    "https://hairdryerlab.ca/best-hair-dryers/under-150/",
+    "https://hairdryerlab.ca/comparisons/",
+    "https://hairdryerlab.ca/comparisons/laifen-vs-dyson/",
+    "https://hairdryerlab.ca/comparisons/shark-vs-dyson/",
+    "https://hairdryerlab.ca/contact/",
+    "https://hairdryerlab.ca/editorial-policy/",
+    "https://hairdryerlab.ca/guides/",
+    "https://hairdryerlab.ca/guides/diffuser/",
+    "https://hairdryerlab.ca/guides/dual-voltage/",
+    "https://hairdryerlab.ca/guides/hair-dryer-care/",
+    "https://hairdryerlab.ca/guides/how-long-does-a-hair-dryer-last/",
+    "https://hairdryerlab.ca/guides/how-many-watts/",
+    "https://hairdryerlab.ca/guides/ionic-vs-ceramic/",
+    "https://hairdryerlab.ca/hair-types/",
+    "https://hairdryerlab.ca/hair-types/curly-hair/",
+    "https://hairdryerlab.ca/hair-types/damaged-hair/",
+    "https://hairdryerlab.ca/hair-types/fine-hair/",
+    "https://hairdryerlab.ca/hair-types/frizzy-hair/",
+    "https://hairdryerlab.ca/hair-types/quiet-hair-dryer/",
+    "https://hairdryerlab.ca/hair-types/thick-hair/",
+    "https://hairdryerlab.ca/hair-types/travel-hair-dryer/",
+    "https://hairdryerlab.ca/how-we-test/",
+    "https://hairdryerlab.ca/privacy-policy/",
+    "https://hairdryerlab.ca/reviews/",
+    "https://hairdryerlab.ca/reviews/aina/",
+    "https://hairdryerlab.ca/reviews/conair/",
+    "https://hairdryerlab.ca/reviews/dreame/",
+    "https://hairdryerlab.ca/reviews/dyson/",
+    "https://hairdryerlab.ca/reviews/laifen/",
+    "https://hairdryerlab.ca/reviews/remington/",
+    "https://hairdryerlab.ca/reviews/revlon/",
+    "https://hairdryerlab.ca/reviews/shark/",
+    "https://hairdryerlab.ca/reviews/slopehill/",
+    "https://hairdryerlab.ca/reviews/wavytalk/",
+    "https://hairdryerlab.ca/terms/"
+  ],
+  "protected": {
+    "routes": true,
+    "merchant_links": true,
+    "tracking": true,
+    "publisher_voice": "independent research",
+    "deployment": "existing Cloudflare Workers"
+  },
+  "heading_plan": "site/src/data/heading-plan.json",
+  "guide_indexes": {
+    "/hair-types/": {
+      "introduction_words": [
+        80,
+        100
+      ],
+      "related_types": [
+        "compare"
+      ],
+      "allowed_target_urls": [
+        "/comparisons/laifen-vs-dyson/",
+        "/comparisons/shark-vs-dyson/"
+      ]
+    },
+    "/comparisons/": {
+      "introduction_words": [
+        80,
+        100
+      ],
+      "related_types": [
+        "scenario_detail",
+        "budget_detail"
+      ],
+      "allowed_target_urls": [
+        "/hair-types/curly-hair/",
+        "/hair-types/travel-hair-dryer/",
+        "/best-hair-dryers/under-150/"
+      ]
+    }
+  },
+  "brand_review_pages": {
+    "urls": [
+      "/reviews/conair/",
+      "/reviews/dyson/",
+      "/reviews/laifen/",
+      "/reviews/remington/",
+      "/reviews/slopehill/"
+    ],
+    "introduction_words": [
+      80,
+      100
+    ],
+    "faq_count": [
+      5,
+      6
+    ],
+    "approval_required_for_presentation_change": true,
+    "count_exceptions": {
+      "/reviews/laifen/": {
+        "range": [
+          7,
+          7
+        ],
+        "reason": "Preserve all seven existing researched questions. PROJECT-RULES prioritizes existing useful coverage over a fixed recipe; no question deleted or added to meet counts."
+      }
+    }
+  },
+  "exact_model_review_pages": {
+    "urls": [
+      "/reviews/aina/",
+      "/reviews/dreame/",
+      "/reviews/revlon/",
+      "/reviews/shark/",
+      "/reviews/wavytalk/"
+    ],
+    "intro_rule": "short evidence-led summary; no category word-count recipe",
+    "new_gallery": "deferred until multiple authorized exact-model images exist"
+  },
+  "exceptions": [
+    {
+      "rule": "default template URL tree",
+      "decision": "preserve current URLs; no /products/ /brands/ /best-for/ migration"
+    },
+    {
+      "rule": "default product-card no-affiliate/no-price policy",
+      "decision": "preserve approved existing historical prices and explicit affiliate CTA"
+    },
+    {
+      "rule": "no tracking by default",
+      "decision": "preserve owner-authorized existing analytics; add none"
+    },
+    {
+      "rule": "universal FAQ count",
+      "decision": "do not extend5–6 to legal, informational or scenario pages; preserve current approved coverage"
+    },
+    {
+      "rule": "review-style banding",
+      "decision": "existing multi-model brand review is not an exact-product-detail page; do not imply all manufacturers models covered"
+    }
+  ],
+  "manual_checks": {
+    "desktop": {
+      "status": "passed",
+      "artifact_sha256": "3de5e0a7f1cdc475940075b742254b4ab89e638709f9c217d27a30fed86257ee",
+      "evidence": "screenshots\\after\\seo-2026-12-17\\capture.json",
+      "date": "2026-12-17",
+      "scope": "10 representative pages at1440/768/390; 14 interaction assertions; browser emulation only"
+    },
+    "mobile": {
+      "status": "passed",
+      "artifact_sha256": "3de5e0a7f1cdc475940075b742254b4ab89e638709f9c217d27a30fed86257ee",
+      "evidence": "screenshots\\after\\seo-2026-12-17\\capture.json",
+      "date": "2026-12-17",
+      "scope": "10 representative pages at1440/768/390; 14 interaction assertions; browser emulation only"
+    },
+    "keyboard": {
+      "status": "passed",
+      "artifact_sha256": "3de5e0a7f1cdc475940075b742254b4ab89e638709f9c217d27a30fed86257ee",
+      "evidence": "screenshots\\after\\seo-2026-12-17\\interactions.json",
+      "date": "2026-12-17",
+      "scope": "10 representative pages at1440/768/390; 14 interaction assertions; browser emulation only"
+    }
+  },
+  "quality_commands": "pnpm --dir site quality:audit; pnpm --dir site quality:test; build:strict includes published and SEO quality gates",
+  "page_type_adaptation": {
+    "/reviews/": "brand_review_index",
+    "/hair-types/": "best_for_index",
+    "/comparisons/": "comparison_index",
+    "/best-hair-dryers/": "ranked_buying_guide",
+    "/best-hair-dryers/under-150/": "budget_detail"
+  },
+  "approved_planning_commit": "809dbee",
+  "approval": {
+    "by": "user",
+    "text": "确认",
+    "date": "2026-12-17"
+  },
+  "directory_introduction_urls": [
+    "/reviews/",
+    "/hair-types/",
+    "/comparisons/"
+  ]
+}

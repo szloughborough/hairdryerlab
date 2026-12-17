@@ -1,3 +1,9 @@
+# Current local status — 2026-12-17
+
+SEO implementation completed on codex/seo-skill-implementation-2026-12-17. Planning approved in809dbee; production baselineb072426 retained. Strict build, HTML/SEO gates,7 regression tests and30 browser views/14 interactions pass. Artifact SHA-256:3de5e0a7f1cdc475940075b742254b4ab89e638709f9c217d27a30fed86257ee. Local only; no new publishing authorization. See reports/seo-2026-12-17/implementation-report.md. Earlier status below is historical.
+
+---
+
 # Build status — 2026-12-14
 
 Workflow B / local refinement and rule alignment. Baseline 8ca58f9, branch codex/project-rule-alignment. Production was last confirmed on 2026-12-12 at 8ca58f9. The user authorized GitHub and Cloudflare publishing on 2026-12-14 after local acceptance; the content commit is 303b074.

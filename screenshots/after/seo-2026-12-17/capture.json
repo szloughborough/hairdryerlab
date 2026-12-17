@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-17",
+  "artifact_sha256": "3de5e0a7f1cdc475940075b742254b4ab89e638709f9c217d27a30fed86257ee",
+  "baseline_commit": "b072426",
+  "branch": "codex/seo-skill-implementation-2026-12-17",
+  "viewports": [
+    [
+      1440,
+      1000
+    ],
+    [
+      768,
+      1000
+    ],
+    [
+      390,
+      1000
+    ]
+  ],
+  "method": "ego-browser Chromium CDP; full-page PNGs concatenate native 2000px capture clips at original scale, after font loading and scroll exposure. No synthetic browser scores.",
+  "views": 30,
+  "interactions": 14,
+  "full_screenshots": {
+    "best-hair-dryers-best-hair-dryer-canada-1440-full.png": "499dc042d4db7e04535a4a5b8a305b0fffba3b242c355b3900358328c618bc18",
+    "best-hair-dryers-best-hair-dryer-canada-390-full.png": "4714e23d1eb159cb7fff3ed6f7343a09f5ef71f2381cfb8ab6d26e0ef550001f",
+    "best-hair-dryers-best-hair-dryer-canada-768-full.png": "603b06729779081d8f0c1f9ae88affaf50d989d61c02be97a712f4eee3f5f7b1",
+    "best-hair-dryers-fast-drying-1440-full.png": "bb7d54ca694b2164a95776454cb61e158940503195bd20cd7523067966117ecd",
+    "best-hair-dryers-fast-drying-390-full.png": "17959538b56fc0ec4aad0f775a9742fa38f0150352e798441bb1ca231b3d2b0e",
+    "best-hair-dryers-fast-drying-768-full.png": "2699ee4de0d3485500f1a849d71869fc95f3ad313b4e8bf192b427e7e6232623",
+    "comparisons-1440-full.png": "aae45f042df8d4953192ffbea8dfb1326985a6613d69357ce8b9205a02b025f9",
+    "comparisons-390-full.png": "6484d7606b6ddf442f78e48861764a400f543c683c79ba630051c66d6de7471c",
+    "comparisons-768-full.png": "20a2be6e2f2c9ef94856f4cff451242b6bf2801c79923e55f42f4ea9d4a5ecc9",
+    "comparisons-laifen-vs-dyson-1440-full.png": "bd58b45f3ec562799b559f2f9c19ea101a1d5fd358a64803667aeabeb85eabaf",
+    "comparisons-laifen-vs-dyson-390-full.png": "44bf45535a050af5833f94c1cac999f095b149854410b8f2d0fd50ae19a6e28e",
+    "comparisons-laifen-vs-dyson-768-full.png": "9acfab41851dd1fe8b6d14603356a058b1a7c76a19cec1d6f86d8d52e2dd8ac8",
+    "guides-how-many-watts-1440-full.png": "df0ea7cdf45b933f4dd7e79a5a83c45d0f48f3e0e3bbe9e03ba9b077c7bc1188",
+    "guides-how-many-watts-390-full.png": "d6bad2440b1d6f44e86a6bf8d867d5734e3f7d46edc21bdba48b20034b87ad90",
+    "guides-how-many-watts-768-full.png": "dc4fda851128e7c35eee7193caf6eb11fd0d753225aa334a69834704af4320a4",
+    "hair-types-1440-full.png": "6fa04e5b59fc612c9dfcb12cffe0b6ccd99a971964707c8cab1f2026209d87ed",
+    "hair-types-390-full.png": "8d4917df1ea5ee8e29a2c4f639ece67ed78c03c63dbe20e15be01b1c941a3203",
+    "hair-types-768-full.png": "8d7a5b28b2c533c9b735e0cde0e42caf24ae1a0fca30e834380e76dafeed1598",
+    "home-1440-full.png": "528615c00eedf9d749607f983ea5530f7d22566f2bf5d3ae1d1a8ea60366f4e3",
+    "home-390-full.png": "38534e44512fcfdd50e6066059188fc870f28be024ce3048ec7d6196c5465e49",
+    "home-768-full.png": "c4d9de17e4bd4d1b5d76eae0af7ff44b32d49073cfc53ffd46bedbb179e8f2cf",
+    "reviews-1440-full.png": "7c1998b57859e1d4ff631993d44efac4f15ed89f2eef72afe3d765e7babe67f2",
+    "reviews-390-full.png": "fbf054507514b2de60f2bf406f2dc9dd03c1a7b4af4ea2cf8c7534b911f1052d",
+    "reviews-768-full.png": "669bc2ffe98377efd9dbf78e2854b961a4405e0265f8d82822321a1f31f6d025",
+    "reviews-dreame-1440-full.png": "5f22a550fb94e83199192762e502df49599bce21943292b4100aac1a072194b0",
+    "reviews-dreame-390-full.png": "ae1f49a77aadf6bf641aac801062be6e92e45aa99c69d6a02d85fa8955b17892",
+    "reviews-dreame-768-full.png": "41776f5b742ccbea735469f61b3bfc09b833fb1b03c3aa4532cd301bb7585ee2",
+    "reviews-laifen-1440-full.png": "e4825ac86f07d1743758909174fc92d887275a00de8ee88c5b5f953f7910fc6d",
+    "reviews-laifen-390-full.png": "306969e378aed892d9a5d859e7c4bd6d8a9aabc6022793bdb08c91e58d2ad247",
+    "reviews-laifen-768-full.png": "e4e6c91a525c63b8ee7e23846a65059c0eef50b2168361435d2d524d58ca1275"
+  }
+}

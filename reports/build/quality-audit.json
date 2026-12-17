@@ -1,0 +1,738 @@
+{
+  "status": "passed",
+  "artifact_sha256": "3de5e0a7f1cdc475940075b742254b4ab89e638709f9c217d27a30fed86257ee",
+  "config_sha256": "17769a7cf8356567b0793ce16ce51fc12b33fc26a45f94dd5cb8fe5525302aab",
+  "heading_plan_sha256": "35e16c1b51c2d8f51569858014c3e0086d225bfd2273eccd6aceb74a797079b0",
+  "expected_urls": [
+    "https://hairdryerlab.ca/",
+    "https://hairdryerlab.ca/about/",
+    "https://hairdryerlab.ca/affiliate-disclosure/",
+    "https://hairdryerlab.ca/authors/hair-dryer-lab-editorial/",
+    "https://hairdryerlab.ca/best-hair-dryers/",
+    "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-canada/",
+    "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-with-diffuser/",
+    "https://hairdryerlab.ca/best-hair-dryers/dyson-alternatives/",
+    "https://hairdryerlab.ca/best-hair-dryers/fast-drying/",
+    "https://hairdryerlab.ca/best-hair-dryers/under-150/",
+    "https://hairdryerlab.ca/comparisons/",
+    "https://hairdryerlab.ca/comparisons/laifen-vs-dyson/",
+    "https://hairdryerlab.ca/comparisons/shark-vs-dyson/",
+    "https://hairdryerlab.ca/contact/",
+    "https://hairdryerlab.ca/editorial-policy/",
+    "https://hairdryerlab.ca/guides/",
+    "https://hairdryerlab.ca/guides/diffuser/",
+    "https://hairdryerlab.ca/guides/dual-voltage/",
+    "https://hairdryerlab.ca/guides/hair-dryer-care/",
+    "https://hairdryerlab.ca/guides/how-long-does-a-hair-dryer-last/",
+    "https://hairdryerlab.ca/guides/how-many-watts/",
+    "https://hairdryerlab.ca/guides/ionic-vs-ceramic/",
+    "https://hairdryerlab.ca/hair-types/",
+    "https://hairdryerlab.ca/hair-types/curly-hair/",
+    "https://hairdryerlab.ca/hair-types/damaged-hair/",
+    "https://hairdryerlab.ca/hair-types/fine-hair/",
+    "https://hairdryerlab.ca/hair-types/frizzy-hair/",
+    "https://hairdryerlab.ca/hair-types/quiet-hair-dryer/",
+    "https://hairdryerlab.ca/hair-types/thick-hair/",
+    "https://hairdryerlab.ca/hair-types/travel-hair-dryer/",
+    "https://hairdryerlab.ca/how-we-test/",
+    "https://hairdryerlab.ca/privacy-policy/",
+    "https://hairdryerlab.ca/reviews/",
+    "https://hairdryerlab.ca/reviews/aina/",
+    "https://hairdryerlab.ca/reviews/conair/",
+    "https://hairdryerlab.ca/reviews/dreame/",
+    "https://hairdryerlab.ca/reviews/dyson/",
+    "https://hairdryerlab.ca/reviews/laifen/",
+    "https://hairdryerlab.ca/reviews/remington/",
+    "https://hairdryerlab.ca/reviews/revlon/",
+    "https://hairdryerlab.ca/reviews/shark/",
+    "https://hairdryerlab.ca/reviews/slopehill/",
+    "https://hairdryerlab.ca/reviews/wavytalk/",
+    "https://hairdryerlab.ca/terms/"
+  ],
+  "actual_urls": [
+    "https://hairdryerlab.ca/",
+    "https://hairdryerlab.ca/about/",
+    "https://hairdryerlab.ca/affiliate-disclosure/",
+    "https://hairdryerlab.ca/authors/hair-dryer-lab-editorial/",
+    "https://hairdryerlab.ca/best-hair-dryers/",
+    "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-canada/",
+    "https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-with-diffuser/",
+    "https://hairdryerlab.ca/best-hair-dryers/dyson-alternatives/",
+    "https://hairdryerlab.ca/best-hair-dryers/fast-drying/",
+    "https://hairdryerlab.ca/best-hair-dryers/under-150/",
+    "https://hairdryerlab.ca/comparisons/",
+    "https://hairdryerlab.ca/comparisons/laifen-vs-dyson/",
+    "https://hairdryerlab.ca/comparisons/shark-vs-dyson/",
+    "https://hairdryerlab.ca/contact/",
+    "https://hairdryerlab.ca/editorial-policy/",
+    "https://hairdryerlab.ca/guides/",
+    "https://hairdryerlab.ca/guides/diffuser/",
+    "https://hairdryerlab.ca/guides/dual-voltage/",
+    "https://hairdryerlab.ca/guides/hair-dryer-care/",
+    "https://hairdryerlab.ca/guides/how-long-does-a-hair-dryer-last/",
+    "https://hairdryerlab.ca/guides/how-many-watts/",
+    "https://hairdryerlab.ca/guides/ionic-vs-ceramic/",
+    "https://hairdryerlab.ca/hair-types/",
+    "https://hairdryerlab.ca/hair-types/curly-hair/",
+    "https://hairdryerlab.ca/hair-types/damaged-hair/",
+    "https://hairdryerlab.ca/hair-types/fine-hair/",
+    "https://hairdryerlab.ca/hair-types/frizzy-hair/",
+    "https://hairdryerlab.ca/hair-types/quiet-hair-dryer/",
+    "https://hairdryerlab.ca/hair-types/thick-hair/",
+    "https://hairdryerlab.ca/hair-types/travel-hair-dryer/",
+    "https://hairdryerlab.ca/how-we-test/",
+    "https://hairdryerlab.ca/privacy-policy/",
+    "https://hairdryerlab.ca/reviews/",
+    "https://hairdryerlab.ca/reviews/aina/",
+    "https://hairdryerlab.ca/reviews/conair/",
+    "https://hairdryerlab.ca/reviews/dreame/",
+    "https://hairdryerlab.ca/reviews/dyson/",
+    "https://hairdryerlab.ca/reviews/laifen/",
+    "https://hairdryerlab.ca/reviews/remington/",
+    "https://hairdryerlab.ca/reviews/revlon/",
+    "https://hairdryerlab.ca/reviews/shark/",
+    "https://hairdryerlab.ca/reviews/slopehill/",
+    "https://hairdryerlab.ca/reviews/wavytalk/",
+    "https://hairdryerlab.ca/terms/"
+  ],
+  "pages": [
+    {
+      "url": "/",
+      "h1": "Compare Hair Dryers in Canada",
+      "h2_count": 7,
+      "introduction_words": 0,
+      "faq_count": 0
+    },
+    {
+      "url": "/about/",
+      "h1": "About Hair Dryer Lab",
+      "h2_count": 8,
+      "introduction_words": 0,
+      "faq_count": 5
+    },
+    {
+      "url": "/affiliate-disclosure/",
+      "h1": "Affiliate Disclosure",
+      "h2_count": 9,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/reviews/aina/",
+      "h1": "AINA Hair Dryer Review",
+      "h2_count": 10,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/best-hair-dryers/dyson-alternatives/",
+      "h1": "Best Dyson Hair Dryer Alternatives in Canada (2026)",
+      "h2_count": 17,
+      "introduction_words": 0,
+      "faq_count": 7
+    },
+    {
+      "url": "/best-hair-dryers/best-hair-dryer-canada/",
+      "h1": "Buying a Hair Dryer in Canada: Retailers, Voltage and Warranty",
+      "h2_count": 15,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+      "h1": "Best Hair Dryer with a Diffuser",
+      "h2_count": 14,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/best-hair-dryers/",
+      "h1": "Best Hair Dryers in Canada (2026)",
+      "h2_count": 17,
+      "introduction_words": 0,
+      "faq_count": 7
+    },
+    {
+      "url": "/comparisons/",
+      "h1": "Hair Dryer Comparisons: Laifen, Shark and Dyson",
+      "h2_count": 7,
+      "introduction_words": 88,
+      "faq_count": 5
+    },
+    {
+      "url": "/reviews/conair/",
+      "h1": "Conair Hair Dryer Review",
+      "h2_count": 12,
+      "introduction_words": 89,
+      "faq_count": 6
+    },
+    {
+      "url": "/contact/",
+      "h1": "Contact Hair Dryer Lab",
+      "h2_count": 7,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/hair-types/curly-hair/",
+      "h1": "Best Hair Dryer for Curly and Wavy Hair",
+      "h2_count": 13,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/hair-types/damaged-hair/",
+      "h1": "Best Hair Dryer for Damaged or Colour-Treated Hair",
+      "h2_count": 10,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/guides/diffuser/",
+      "h1": "Hair Dryer Diffuser",
+      "h2_count": 10,
+      "introduction_words": 0,
+      "faq_count": 7
+    },
+    {
+      "url": "/reviews/dreame/",
+      "h1": "Dreame Hair Dryer Review: Pocket Pro Research for Canada",
+      "h2_count": 18,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/guides/dual-voltage/",
+      "h1": "Dual Voltage Hair Dryer",
+      "h2_count": 9,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/reviews/dyson/",
+      "h1": "Dyson Hair Dryer Review",
+      "h2_count": 11,
+      "introduction_words": 90,
+      "faq_count": 6
+    },
+    {
+      "url": "/editorial-policy/",
+      "h1": "Editorial Policy",
+      "h2_count": 9,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/best-hair-dryers/fast-drying/",
+      "h1": "High-Speed Hair Dryers: Fast-Drying Options for Canada",
+      "h2_count": 16,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/hair-types/fine-hair/",
+      "h1": "Best Hair Dryer for Fine and Thin Hair",
+      "h2_count": 12,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/hair-types/frizzy-hair/",
+      "h1": "Best Hair Dryer for Frizzy Hair",
+      "h2_count": 11,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/guides/",
+      "h1": "Hair Dryer Guides and Explainers",
+      "h2_count": 5,
+      "introduction_words": 0,
+      "faq_count": 5
+    },
+    {
+      "url": "/guides/hair-dryer-care/",
+      "h1": "Hair Dryer Care and Maintenance",
+      "h2_count": 9,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/authors/hair-dryer-lab-editorial/",
+      "h1": "Hair Dryer Lab Editorial Team",
+      "h2_count": 7,
+      "introduction_words": 0,
+      "faq_count": 5
+    },
+    {
+      "url": "/hair-types/",
+      "h1": "Choose a Hair Dryer for Your Hair Type",
+      "h2_count": 8,
+      "introduction_words": 88,
+      "faq_count": 5
+    },
+    {
+      "url": "/guides/how-long-does-a-hair-dryer-last/",
+      "h1": "How Long Do Hair Dryers Actually Last?",
+      "h2_count": 10,
+      "introduction_words": 0,
+      "faq_count": 7
+    },
+    {
+      "url": "/guides/how-many-watts/",
+      "h1": "Hair Dryer Wattage: How Many Watts Do You Need?",
+      "h2_count": 8,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/how-we-test/",
+      "h1": "How We Test and Research Hair Dryers",
+      "h2_count": 16,
+      "introduction_words": 0,
+      "faq_count": 5
+    },
+    {
+      "url": "/guides/ionic-vs-ceramic/",
+      "h1": "Ionic vs Ceramic Hair Dryer",
+      "h2_count": 8,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/comparisons/laifen-vs-dyson/",
+      "h1": "Laifen vs Dyson Hair Dryer",
+      "h2_count": 20,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/reviews/laifen/",
+      "h1": "Laifen Hair Dryer Review: All Models Compared",
+      "h2_count": 14,
+      "introduction_words": 91,
+      "faq_count": 7
+    },
+    {
+      "url": "/privacy-policy/",
+      "h1": "Privacy Policy",
+      "h2_count": 11,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/hair-types/quiet-hair-dryer/",
+      "h1": "Quiet Hair Dryer",
+      "h2_count": 12,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/reviews/remington/",
+      "h1": "Remington Hair Dryer Review",
+      "h2_count": 10,
+      "introduction_words": 89,
+      "faq_count": 6
+    },
+    {
+      "url": "/reviews/",
+      "h1": "Hair Dryer Reviews by Brand",
+      "h2_count": 6,
+      "introduction_words": 91,
+      "faq_count": 5
+    },
+    {
+      "url": "/reviews/revlon/",
+      "h1": "Revlon Hair Dryer Review",
+      "h2_count": 11,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/comparisons/shark-vs-dyson/",
+      "h1": "Shark vs Dyson Hair Dryer",
+      "h2_count": 18,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/reviews/shark/",
+      "h1": "Shark Hair Dryer Review",
+      "h2_count": 13,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/reviews/slopehill/",
+      "h1": "Slopehill Hair Dryer Review",
+      "h2_count": 13,
+      "introduction_words": 88,
+      "faq_count": 6
+    },
+    {
+      "url": "/terms/",
+      "h1": "Terms of Use",
+      "h2_count": 12,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/hair-types/thick-hair/",
+      "h1": "Best Hair Dryer for Thick and Coarse Hair",
+      "h2_count": 12,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/hair-types/travel-hair-dryer/",
+      "h1": "Best Travel Hair Dryer",
+      "h2_count": 10,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/best-hair-dryers/under-150/",
+      "h1": "Best Hair Dryers Under C$150",
+      "h2_count": 14,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/reviews/wavytalk/",
+      "h1": "Wavytalk Hair Dryer Review",
+      "h2_count": 11,
+      "introduction_words": 0,
+      "faq_count": 6
+    },
+    {
+      "url": "/404/",
+      "h1": "Page not found",
+      "h2_count": 0,
+      "introduction_words": 0,
+      "faq_count": 0
+    }
+  ],
+  "hard_failures": [],
+  "advisory": [
+    {
+      "page": "/",
+      "rule": "description-length",
+      "characters": 135
+    },
+    {
+      "page": "/about/",
+      "rule": "title-length",
+      "characters": 49
+    },
+    {
+      "page": "/about/",
+      "rule": "description-length",
+      "characters": 144
+    },
+    {
+      "page": "/affiliate-disclosure/",
+      "rule": "description-length",
+      "characters": 169
+    },
+    {
+      "page": "/reviews/aina/",
+      "rule": "title-length",
+      "characters": 61
+    },
+    {
+      "page": "/best-hair-dryers/dyson-alternatives/",
+      "rule": "description-length",
+      "characters": 163
+    },
+    {
+      "page": "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+      "rule": "description-length",
+      "characters": 187
+    },
+    {
+      "page": "/best-hair-dryers/",
+      "rule": "title-length",
+      "characters": 63
+    },
+    {
+      "page": "/best-hair-dryers/",
+      "rule": "description-length",
+      "characters": 143
+    },
+    {
+      "page": "/comparisons/",
+      "rule": "title-length",
+      "characters": 39
+    },
+    {
+      "page": "/reviews/conair/",
+      "rule": "description-length",
+      "characters": 174
+    },
+    {
+      "page": "/contact/",
+      "rule": "title-length",
+      "characters": 64
+    },
+    {
+      "page": "/contact/",
+      "rule": "description-length",
+      "characters": 132
+    },
+    {
+      "page": "/hair-types/curly-hair/",
+      "rule": "title-length",
+      "characters": 47
+    },
+    {
+      "page": "/hair-types/curly-hair/",
+      "rule": "description-length",
+      "characters": 166
+    },
+    {
+      "page": "/hair-types/damaged-hair/",
+      "rule": "title-length",
+      "characters": 49
+    },
+    {
+      "page": "/hair-types/damaged-hair/",
+      "rule": "description-length",
+      "characters": 143
+    },
+    {
+      "page": "/reviews/dreame/",
+      "rule": "title-length",
+      "characters": 47
+    },
+    {
+      "page": "/reviews/dreame/",
+      "rule": "description-length",
+      "characters": 163
+    },
+    {
+      "page": "/guides/dual-voltage/",
+      "rule": "title-length",
+      "characters": 68
+    },
+    {
+      "page": "/guides/dual-voltage/",
+      "rule": "description-length",
+      "characters": 162
+    },
+    {
+      "page": "/reviews/dyson/",
+      "rule": "title-length",
+      "characters": 68
+    },
+    {
+      "page": "/reviews/dyson/",
+      "rule": "description-length",
+      "characters": 175
+    },
+    {
+      "page": "/editorial-policy/",
+      "rule": "description-length",
+      "characters": 165
+    },
+    {
+      "page": "/hair-types/fine-hair/",
+      "rule": "title-length",
+      "characters": 46
+    },
+    {
+      "page": "/hair-types/fine-hair/",
+      "rule": "description-length",
+      "characters": 180
+    },
+    {
+      "page": "/hair-types/frizzy-hair/",
+      "rule": "title-length",
+      "characters": 48
+    },
+    {
+      "page": "/hair-types/frizzy-hair/",
+      "rule": "description-length",
+      "characters": 168
+    },
+    {
+      "page": "/guides/",
+      "rule": "title-length",
+      "characters": 49
+    },
+    {
+      "page": "/guides/",
+      "rule": "description-length",
+      "characters": 165
+    },
+    {
+      "page": "/guides/hair-dryer-care/",
+      "rule": "description-length",
+      "characters": 177
+    },
+    {
+      "page": "/authors/hair-dryer-lab-editorial/",
+      "rule": "description-length",
+      "characters": 172
+    },
+    {
+      "page": "/hair-types/",
+      "rule": "description-length",
+      "characters": 170
+    },
+    {
+      "page": "/guides/how-long-does-a-hair-dryer-last/",
+      "rule": "description-length",
+      "characters": 176
+    },
+    {
+      "page": "/guides/how-many-watts/",
+      "rule": "title-length",
+      "characters": 47
+    },
+    {
+      "page": "/how-we-test/",
+      "rule": "description-length",
+      "characters": 169
+    },
+    {
+      "page": "/guides/ionic-vs-ceramic/",
+      "rule": "description-length",
+      "characters": 184
+    },
+    {
+      "page": "/comparisons/laifen-vs-dyson/",
+      "rule": "description-length",
+      "characters": 165
+    },
+    {
+      "page": "/reviews/laifen/",
+      "rule": "title-length",
+      "characters": 63
+    },
+    {
+      "page": "/reviews/laifen/",
+      "rule": "description-length",
+      "characters": 188
+    },
+    {
+      "page": "/privacy-policy/",
+      "rule": "title-length",
+      "characters": 31
+    },
+    {
+      "page": "/hair-types/quiet-hair-dryer/",
+      "rule": "description-length",
+      "characters": 162
+    },
+    {
+      "page": "/reviews/remington/",
+      "rule": "title-length",
+      "characters": 62
+    },
+    {
+      "page": "/reviews/",
+      "rule": "title-length",
+      "characters": 35
+    },
+    {
+      "page": "/reviews/revlon/",
+      "rule": "title-length",
+      "characters": 61
+    },
+    {
+      "page": "/reviews/revlon/",
+      "rule": "description-length",
+      "characters": 174
+    },
+    {
+      "page": "/comparisons/shark-vs-dyson/",
+      "rule": "title-length",
+      "characters": 48
+    },
+    {
+      "page": "/comparisons/shark-vs-dyson/",
+      "rule": "description-length",
+      "characters": 170
+    },
+    {
+      "page": "/reviews/shark/",
+      "rule": "description-length",
+      "characters": 166
+    },
+    {
+      "page": "/reviews/slopehill/",
+      "rule": "title-length",
+      "characters": 62
+    },
+    {
+      "page": "/reviews/slopehill/",
+      "rule": "description-length",
+      "characters": 185
+    },
+    {
+      "page": "/terms/",
+      "rule": "title-length",
+      "characters": 29
+    },
+    {
+      "page": "/terms/",
+      "rule": "description-length",
+      "characters": 166
+    },
+    {
+      "page": "/hair-types/thick-hair/",
+      "rule": "title-length",
+      "characters": 47
+    },
+    {
+      "page": "/hair-types/travel-hair-dryer/",
+      "rule": "title-length",
+      "characters": 63
+    },
+    {
+      "page": "/hair-types/travel-hair-dryer/",
+      "rule": "description-length",
+      "characters": 161
+    },
+    {
+      "page": "/best-hair-dryers/under-150/",
+      "rule": "description-length",
+      "characters": 177
+    },
+    {
+      "page": "/reviews/wavytalk/",
+      "rule": "description-length",
+      "characters": 164
+    },
+    {
+      "page": "/404/",
+      "rule": "title-length",
+      "characters": 31
+    },
+    {
+      "page": "/404/",
+      "rule": "description-length",
+      "characters": 107
+    }
+  ],
+  "manual_checks": {
+    "desktop": {
+      "status": "passed",
+      "evidence": "screenshots\\after\\seo-2026-12-17\\capture.json"
+    },
+    "mobile": {
+      "status": "passed",
+      "evidence": "screenshots\\after\\seo-2026-12-17\\capture.json"
+    },
+    "keyboard": {
+      "status": "passed",
+      "evidence": "screenshots\\after\\seo-2026-12-17\\interactions.json"
+    }
+  },
+  "not_tested": [
+    "Live GSC ranking/CTR effects",
+    "GA4 receipt",
+    "Physical devices and screen readers",
+    "Field Core Web Vitals"
+  ]
+}

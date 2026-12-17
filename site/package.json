@@ -15,7 +15,9 @@
     "check": "astro check",
     "affiliate:sync": "python ../_scripts/sync_affiliate_links.py",
     "affiliate:sync:dry": "python ../_scripts/sync_affiliate_links.py --dry-run",
-    "build:strict": "node ../_scripts/build-strict.mjs"
+    "build:strict": "node ../_scripts/build-strict.mjs",
+    "quality:audit": "python ../_scripts/seo_quality.py",
+    "quality:test": "python ../_scripts/test_seo_quality.py"
   },
   "dependencies": {
     "@astrojs/mdx": "^4.0.0",

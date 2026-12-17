@@ -35,3 +35,13 @@ Full-page screenshots belong to the reviewed commit and are recorded by route/vi
 ## Release authorization — 2026-12-14
 
 After reviewing local completion, the user explicitly requested GitHub and Cloudflare publishing. This supersedes the earlier local-only scope for the accepted changes in content commit303b074. Preserve the prior production rollback point8ca58f9; verify the exact deployed Git SHA in Cloudflare and the public site. This does not authorize unrelated GA4 account changes.
+
+
+## Scoped SEO approval — 2026-12-17
+
+User explicitly confirmed the affiliate-site-builder SEO plan in809dbee. Preserve all existing URLs and merchant attribution; implement the three H1 gaps, homepage topic, Canadian buying-intent split and approved metadata/heading plan. Directory and multi-model introductions use80–100 words; exact-model pages retain short answers. Existing useful FAQ coverage wins over a fixed count: Laifen retains7. Use active quality.config.json and heading-plan; drafts remain content truth and are synchronized, while the approved public heading presentation plan controls labels and preserves original IDs. No new product facts, fresh prices, research metrics, analytics or deployment are authorized by this confirmation. Local implementation requires current QA and owner review before any new publishing authorization.
+
+
+## Release authorization — 2026-12-17
+
+After local SEO implementation and QA, the user explicitly requested “推送到github和cloudflare”. This authorizes publishing the accepted SEO changes to the existing GitHub repository and hairdryerlab Worker. Preserve production rollback point b072426. Verify the exact Git SHA in Workers Builds and actual public HTML. Analytics account changes remain outside scope.

@@ -1,26 +1,50 @@
 {
-  "scope": "existing-site SEO planning only",
+  "scope": "existing-site scoped SEO adaptation; native template not installed",
   "skill": "affiliate-site-builder",
   "template_reference_version": "2.0.0",
   "baseline_commit": "b072426ca9343a56c85ac18d8ae47e4829708df3",
-  "stage": "planning",
-  "status": "completed-awaiting-review",
+  "stage": "qa",
+  "status": "release-authorized-in-progress",
   "input_sha256": "89b88d065b4a1a2e7309b3d9f8be52f77c152198dc24c5cbdfc099c81f18c7af",
   "artifact_sha256": "4298688ef8688ad22597fcd72c6d263492e3b640d7dee91f632f34de6de733b0",
-  "approvals": {},
+  "approvals": {
+    "planning": {
+      "date": "2026-12-17",
+      "confirmation": "确认",
+      "by": "user",
+      "approved_planning_commit": "809dbee",
+      "input_sha256": "89b88d065b4a1a2e7309b3d9f8be52f77c152198dc24c5cbdfc099c81f18c7af",
+      "artifact_sha256": "4298688ef8688ad22597fcd72c6d263492e3b640d7dee91f632f34de6de733b0"
+    },
+    "release": {
+      "by": "user",
+      "date": "2026-12-17",
+      "confirmation": "推送到github和cloudflare",
+      "scope": "accepted local SEO implementation; existing GitHub and Cloudflare Worker"
+    }
+  },
   "history": [
     {
       "event": "user requested learning/applying skill SEO strategy",
       "date": "2026-12-17",
       "not_an_approval_of": "this new URL/heading/FAQ plan"
+    },
+    {
+      "event": "User explicitly confirmed the delivered SEO plan; implementation branched from809dbee",
+      "date": "2026-12-17",
+      "branch": "codex/seo-skill-implementation-2026-12-17"
+    },
+    {
+      "event": "Current local build, published HTML and representative browser QA completed; no owner QA approval or deployment authorization recorded",
+      "date": "2026-12-17",
+      "artifact_sha256": "3de5e0a7f1cdc475940075b742254b4ab89e638709f9c217d27a30fed86257ee"
     }
   ],
   "native_helper_status": "incompatible template dependency; no native approval claimed",
   "pending": [
-    "planning confirmation",
-    "implementation after confirmation",
-    "new QA on changed artifact",
-    "new deployment authorization"
+    "GitHub push",
+    "Cloudflare build/deployment verification",
+    "public HTML verification"
   ],
   "input_files": [
     {
@@ -333,5 +357,13 @@
       "path": "reports/website-update-report.md",
       "sha256": "efa84bda92816d4f4249454ce54c49e8026751f0c69eb1e49dad44d3f9e5fbc3"
     }
-  ]
+  ],
+  "implementation_artifact_sha256": "3de5e0a7f1cdc475940075b742254b4ab89e638709f9c217d27a30fed86257ee",
+  "implementation_outputs": [
+    "site/src/data/heading-plan.json",
+    "quality.config.json",
+    "reports/build/quality-audit.json",
+    "screenshots/after/seo-2026-12-17/capture.json"
+  ],
+  "local_git_status": "permission review recovered; release commit being prepared"
 }

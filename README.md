@@ -191,3 +191,8 @@ python _scripts/published_gate.py --output analysis/published-gate.json
 FAQ schema 从最终正文生成；frontmatter faq 仅为历史档案，不再是第二份发布答案真源。正文联盟链接与卡片同样输出型号与位置归因。价格快照仍为 2026-10-02，不因 UI/文案修改而更新。
 
 当前验收见 DESIGN-QA.md、BUILD-STATUS.md 与 screenshots/rules-2026-12-14/。更早的截图和分数只能证明其当时版本。旧草稿 `draft:true` 不在发布门禁范围，不能把它当已发布缺陷，也不能靠它掩盖发布页错误。
+
+
+## Current SEO contracts
+
+User-approved public heading labels live in `site/src/data/heading-plan.json`; editorial content truth remains `deliverables/drafts/*.mdx` and `_scripts/sync_content.py`. `quality.config.json` scopes URL, intro, FAQ and cross-guide rules with explicit existing-site exceptions. `pnpm --dir site build:strict` runs Astro, the published HTML gate and SEO quality audit. Run `pnpm --dir site quality:test` for negative contract regressions; `quality:audit` writes artifact/config/plan hashes to `reports/build/quality-audit.json`. Manual browser checks require evidence bound to the same artifact; stale evidence becomes not_tested. See `reports/seo-2026-12-17/implementation-report.md` for current results and limitations. No command here authorizes deployment.

@@ -8,6 +8,8 @@
 import {prepareArticleContent} from '../lib/article-content.mjs';
 import EvidenceCoverage from '../components/EvidenceCoverage.astro';
 import {buyingCoverage} from '../lib/evidence-coverage.mjs';
+import {getHeadingPlan} from '../lib/heading-contract.mjs';
+import RelatedBuyingGuides from '../components/RelatedBuyingGuides.astro';
 import Base from './Base.astro';
 import DecisionMatrix from '../components/DecisionMatrix.astro';
 import DecisionSummary from '../components/DecisionSummary.astro';
@@ -85,6 +87,8 @@ const DEFAULT_LAB_METRICS = [
  * Product source: Analysis of 8,261 verified Amazon.ca reviews` —— 那句话既自相
  * 矛盾，又把研究方法错标成了商品来源。署名已由 AuthorBox 承担。
  */
+const headingPlan=getHeadingPlan('/'+route+'/');
+const publicHeadings=headings.map(h=>{const section=headingPlan.sections.find(s=>s.original_id===h.slug||s.rendered_source_id===h.slug);return section?{...h,slug:section.original_id??h.slug,text:section.title}:h;});
 const article = prepareArticleContent(await Astro.slots.render('default'), isCommercial);
 const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested));
 ---
@@ -121,7 +125,7 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
       <h1>{d.h1}</h1>
 
       {/* §42(3) 一行结论 + 徽章 */}
-      {d.verdict && <p class="lede">{d.verdict}</p>}
+      {d.introduction ? <p class="introduction" data-introduction>{d.introduction}</p> : d.verdict && <p class="lede">{d.verdict}</p>}
 
       {/*
         徽章行：只放**事实性**状态。
@@ -149,8 +153,8 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
       {d.source && <p class="meta-line meta-line--method">{d.source}</p>}
       </div>{isCommercial && <DecisionSummary bestFor={d.bestFor} skipIf={d.skipIf} comparison={comparison} />}</div>
 
-      {isCommercial && article.introHtml && <details class="article-intro"><summary>Quick buying advice &amp; research context</summary><div set:html={article.introHtml} /></details>}
-      {directoryItems.length > 0 && <TopicDirectory items={directoryItems} />}
+      {isCommercial && article.introHtml && <details class="article-intro"><summary>Quick buying advice &amp; research context</summary>{d.introduction && d.verdict && <p>{d.verdict}</p>}<div set:html={article.introHtml} /></details>}
+      {directoryItems.length > 0 && <TopicDirectory items={directoryItems} heading={headingPlan.h2.directory_overview??d.h1} />}
       {isCommercial && <>
         {comparison && Boolean(quickComparison?.rows.length) && <details class="feature-comparison"><summary>Compare key differences</summary><DecisionMatrix columns={quickComparison.columns} rows={quickComparison.rows} /></details>}
 
@@ -159,7 +163,8 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
 
       <ContentFrame class={directoryItems.length ? "directory-background" : "reading-content"}>
       {directoryItems.length > 0 && <summary>Editorial standards, FAQs and the complete reference directory</summary>}
-      <Toc headings={headings} />
+      {directoryItems.length>0 && d.introduction && d.verdict && <p>{d.verdict}</p>}
+      <Toc headings={publicHeadings} />
 
       {(entry.body?.includes('5.5') || d.verdict?.includes('5.5')) && <p class="sample-scope"><strong>Reading the failure statistics:</strong> the 5.5-month median is from 552 reviews that named a failure month, not from all 8,261 reviews and not an estimate of a typical dryer’s lifespan. <a href="/how-we-test/">See the sample limitations</a>.</p>}
       <article class="article-body">
@@ -167,7 +172,7 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
       </article>
       </ContentFrame>
 
-      {isCommercial && <EvidenceCoverage items={buyingCoverage(headings)} />}
+      {isCommercial && <EvidenceCoverage items={buyingCoverage(publicHeadings)} />}
       {isCommercial && <details class="article-details"><summary>Research ratings and planned bench measurements</summary>{d.ratings?.length && <CategoryRatings items={d.ratings} />}<LabTestCard product={d.labTest?.product ?? d.h1} metrics={d.labTest?.metrics ?? DEFAULT_LAB_METRICS} tested={d.labTest?.tested} /></details>}
 
       {/*
@@ -211,6 +216,7 @@ const hasRealTestDate = Boolean(d.tested) && !/^not yet/i.test(String(d.tested))
 
       {/* §55(19) Author Box —— 替代原来的单行 byline；不虚构资历（§74） */}
       <AuthorBox author={d.author} updated={d.updated} hasAffiliate={isCommercial} />
+      <RelatedBuyingGuides route={'/'+route+'/'} />
     </main>
   </div>
 </Base>

@@ -5,6 +5,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 // §16 字体：自托管（见 styles/fonts.css 顶部说明）。放在 global.css 之前，
 // 保证 @font-face 先于使用字体的规则被解析。
+import {getHeadingPlan,applyHeadingPlan} from '../lib/heading-contract.mjs';
 import '../styles/fonts.css';
 import '../styles/global.css';
 import '../styles/workbench.css';
@@ -18,7 +19,12 @@ interface Props {
   updated?: string;
   image?: string;
 }
-const { title, description, canonical, ogType, published, updated, image } = Astro.props;
+const { title:originalTitle, description:originalDescription, canonical, ogType, published, updated, image } = Astro.props;
+const route=new URL(canonical).pathname;
+const plan=getHeadingPlan(route);
+const title=plan?.metadata?.title??originalTitle;
+const description=plan?.metadata?.description??originalDescription;
+const content=applyHeadingPlan(await Astro.slots.render('default'),route);
 ---
 <!doctype html>
 <html lang="en-CA">
@@ -56,7 +62,7 @@ const { title, description, canonical, ogType, published, updated, image } = Ast
   </head>
   <body>
     <Header />
-    <slot />
+    <Fragment set:html={content} />
     <Footer />
   </body>
 </html>

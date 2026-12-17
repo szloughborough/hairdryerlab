@@ -1,0 +1,13 @@
+---
+import {getHeadingPlan} from '../lib/heading-contract.mjs';
+import quality from '../../../quality.config.json';
+interface Props {route:string;}
+const {route}=Astro.props;
+const contract=quality.guide_indexes[route];
+const targets=contract?.allowed_target_urls??[];
+const plan=getHeadingPlan(route);
+---
+{targets.length>0 && <section class="cross-buying-guides" data-cross-guides>
+  <h2 data-heading-key="cross_guides">{plan.h2.cross_guides}</h2>
+  <ul>{targets.map(url=><li><a href={url}>{getHeadingPlan(url).h1}</a></li>)}</ul>
+</section>}

@@ -71,3 +71,8 @@ web
 ## 2026-12-14 执行裁决
 
 PROJECT-RULES.md与AGENTS.md是规则入口。数据快照仍2026-10-02；不承诺尚未建立的月度复核。生产上次确认版本8ca58f9；规则整改内容303b074已完成本地验收，2026-12-14用户随后授权GitHub/Cloudflare发布，部署结果以Cloudflare构建记录为准。首屏采用简短结论与可展开原导语，FAQ从实际正文派生；八维未知项必须明确，不假装完成实测。原开放的真实设备、邮箱、版权、GA4接收及同意政策验证仍待业务证据。
+
+
+## Approved SEO refinement — 2026-12-17
+
+用户确认809dbee规划后，原URL全部保留。总榜主词best hair dryer保持；加拿大渠道/电压/售后页改以buying a hair dryer in Canada承接独立购买任务，旧主词保留为次级词。首页主词hair dryers canada，三个已识别H1部署缺口及限定metadata按批准清单修改。44索引页不变，没有迁移或扩建；SEO效果仍待发布后的真实数据观察。详见reports/seo-2026-12-17/implementation-report.md。

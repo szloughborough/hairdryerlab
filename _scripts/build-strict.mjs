@@ -28,5 +28,10 @@ child.on('exit', (code) => {
     cwd:resolve(here,'..'),stdio:'inherit',env:process.env,
   });
   gate.on('error',error=>{console.error('Published HTML gate could not run. Install requirements-qa.txt and set HDL_PYTHON if needed.',error.message);process.exit(1);});
-  gate.on('exit',result=>process.exit(result??1));
+  gate.on('exit',result=>{
+    if(result!==0){process.exit(result??1);return;}
+    const quality=spawn(process.env.HDL_PYTHON||'python',[resolve(here,'seo_quality.py')],{cwd:resolve(here,'..'),stdio:'inherit',env:process.env});
+    quality.on('error',error=>{console.error(error.message);process.exit(1);});
+    quality.on('exit',result=>process.exit(result??1));
+  });
 });

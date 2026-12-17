@@ -1,3 +1,19 @@
+# Current SEO implementation QA — 2026-12-17
+
+本节对应分支codex/seo-skill-implementation-2026-12-17，代码/生产基线b072426，批准规划809dbee。当前产物SHA-256：3de5e0a7f1cdc475940075b742254b4ab89e638709f9c217d27a30fed86257ee。当前详细结果：[实施报告](reports/seo-2026-12-17/implementation-report.md)。未推送或部署。
+
+- build:strict、published HTML gate与quality:audit通过：45 HTML、44精确sitemap URL、43 FAQ页/256问、25商业页/284联盟锚点。
+- quality:test7项与现有FAQ/analytics运行时回归通过；真实构建破坏性负例拒绝缺失模块、空标题、禁题及过时人工证据。
+- 10页×1440/768/390，30份完整截图；已实际查看首屏联系表和新末尾推荐区域，0横向溢出。长页图片经滚动等待后完成加载。完整证据与截图哈希见[screenshots/after/seo-2026-12-17/capture.json](screenshots/after/seo-2026-12-17/capture.json)。
+- 14项真实交互通过，具体结果见[interactions.json](screenshots/after/seo-2026-12-17/interactions.json)：移动导航/Escape焦点、搜索、目录空状态及复原、跨类型导航、价格/品牌过滤空状态及重置、图表同步、详情及原文键盘展开、联盟入口属性。没有模拟外部联盟点击制造转化。
+- canonical、商家href/rel/target与旧H2 ID无差异/丢失。原正文/介绍保留，仅批准的Laifen问题改写；保留7条FAQ例外。
+- Impeccable4.13.8 layout视觉自审及机械扫描完成，扫描结果[]；独立代理启动审批超时，按技能fallback自行分开完成两轮检查，未伪称独立审核通过。
+- 60项metadata长度建议保留为advisory；物理设备、读屏、field CWV、GA4平台收数及发布后GSC效果未测试。当前截图证明范围限于这10个代表页；未覆盖45页每一种展开状态。
+
+以下为历史QA，不作为此次产物的验证证据。
+
+---
+
 # Design QA — 项目规则整改 2026-12-14
 
 状态：内容提交 `303b074` 已完成本地实施与验证，2026-12-14 用户已授权 GitHub / Cloudflare 发布。本文件记录发布前验收，实时部署结果以 Cloudflare 构建记录为准。分支 `codex/project-rule-alignment`，生产回滚参照 `8ca58f9`（2026-12-12 最后确认发布版本，本轮没有重新发布）。此前 Phase 2 记录归档于 screenshots/evidence/DESIGN-QA-before-rules-2026-12-14.md，不将历史分数当作本轮通过证明。
