@@ -1,0 +1,196 @@
+{
+  "verified_date": "2026-12-18",
+  "text_format": "LF per repository gitattributes",
+  "checked_unique_paths": 47,
+  "all_passed": true,
+  "checks": [
+    {
+      "path": "deliverables/drafts/about.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/affiliate-disclosure.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/aina.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "site/src/data/products.ts",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/\u6d88\u8d39\u8005\u5173\u5207\u4e0e\u6587\u7ae0\u5e03\u5c40\u6307\u5357.md",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/best-dyson-alternatives-LAUNCH.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/best-hair-dryer-canada.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/best-hair-dryer-with-diffuser.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/best-hair-dryers.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/comparisons.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/conair.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/contact.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/curly-hair.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/damaged-hair.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/diffuser.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/dreame.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/dual-voltage.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/dyson.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/editorial-policy.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/fast-drying.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/fine-hair.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/frizzy-hair.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/guides.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/hair-dryer-care.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/hair-dryer-lab-editorial.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/hair-types.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/how-long-does-a-hair-dryer-last.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/how-many-watts.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/how-we-test.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/ionic-vs-ceramic.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/laifen-vs-dyson.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/laifen.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/privacy-policy.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/quiet-hair-dryer.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/remington.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/reviews.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/revlon.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/shark-vs-dyson.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/shark.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/slopehill.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/terms.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/thick-hair.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/travel-hair-dryer.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/under-150.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "deliverables/drafts/wavytalk.mdx",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "screenshots/after/seo-followup-2026-12-17/capture.json",
+      "matches_git_stored_bytes": true
+    },
+    {
+      "path": "screenshots/after/seo-followup-2026-12-17/all-interactions.json",
+      "matches_git_stored_bytes": true
+    }
+  ]
+}

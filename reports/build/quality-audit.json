@@ -1,8 +1,8 @@
 {
   "status": "passed",
   "artifact_sha256": "9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72",
-  "config_sha256": "96d5d4fe904d5c970d5262778cf6baa008688fdafc7e7b480c29c5459d9bd8be",
-  "heading_plan_sha256": "e6ef2e5dd2bba33f8dc4194e6e190bf95a1fdb71e609b9337a8fd98c5df26b9e",
+  "config_sha256": "e0c88c9dc278a337de53407c3de087e9560ace96b9c27057875f331ad2e4ffa4",
+  "heading_plan_sha256": "e2fbacffae37e747575ba333de6a4ecec86803c3c9ae57c40d076e7baa0df1e6",
   "expected_urls": [
     "https://hairdryerlab.ca/",
     "https://hairdryerlab.ca/about/",

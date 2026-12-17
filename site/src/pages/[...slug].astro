@@ -1,4 +1,6 @@
 ---
+import order from '../data/published-order.json';
+import {sortPublishedItems} from '../lib/published-order.mjs';
 import { getCollection, render } from 'astro:content';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -70,7 +72,8 @@ export async function getStaticPaths() {
     });
 
     const hubs: Record<string,string> = {'reviews':'review','comparisons':'compare','hair-types':'for','guides':'learn'};
-    const directoryItems = hubs[route] ? collected.filter(item=>item.collection===hubs[route] && item.route!==route).map(item=>({href:`/${item.route}/`,title:item.entry.data.h1,description:item.entry.data.description})) : [];
+    const unsortedDirectoryItems = hubs[route] ? collected.filter(item=>item.collection===hubs[route] && item.route!==route).map(item=>({href:`/${item.route}/`,title:item.entry.data.h1,description:item.entry.data.description})) : [];
+    const directoryItems=sortPublishedItems(unsortedDirectoryItems,order.directories[route]??[],item=>item.href);
     const cleanCell=(cell:string)=>cell.trim().replace(/\*|`/g,'').replace(/\[([^\]]+)\]\([^)]+\)/g,'$1');
     const tableBlocks=String(entry.body??'').replace(/\r\n?/g,'\n').match(/(?:^\|.*\|[ \t]*\n?)+/gm)??[];
     const modelTable=collection==='compare'?tableBlocks.find(block=>block.split('\n')[0].split('|').length>5):undefined;

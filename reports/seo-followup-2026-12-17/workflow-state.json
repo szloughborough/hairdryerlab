@@ -9,7 +9,7 @@
       "date": "2026-12-17",
       "confirmation": "好的，继续优化你找到的问题",
       "approved_report": "reports/seo-live-audit-2026-12-17/AUDIT.md",
-      "approved_report_sha256": "05c6db7cb6f8f519dcc2cb7e094151000edd6573487674ea9a58edd602a90ad0"
+      "approved_report_sha256": "707e3369d050abc8c8278447809fec8cd613548d7383faf66d139b3bb9dfb9e6"
     }
   },
   "artifact_sha256": "9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72",
@@ -25,5 +25,8 @@
   "pending": [
     "owner review of current local website changes",
     "separate publishing authorization for new website code"
-  ]
+  ],
+  "hash_normalization": "Repository-required LF text. Source and manual-evidence byte hashes match Git-stored content; reader-facing artifact remains unchanged.",
+  "final_save_date": "2026-12-18",
+  "stable_build_order": "Existing captured order retained in published-order.json; reverse-loader regression added to quality:test"
 }
