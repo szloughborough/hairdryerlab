@@ -1,0 +1,32 @@
+{
+  "baseline": "4a58f52",
+  "branch": "codex/skill-compliance-2026-12-18",
+  "artifact_sha256": "d6dc4bef3326ae3787d05ac3f92c7039c2364e1b5e7f98390ef872395775636b",
+  "published_gate": {
+    "counts": {
+      "html_pages": 45,
+      "faq_questions": 256,
+      "faq_pages": 43,
+      "commercial_pages": 25,
+      "product_entities": 88,
+      "affiliate_links": 284
+    },
+    "errors": []
+  },
+  "changed_drafts": 27,
+  "browser_states": 18,
+  "interaction_assertions": 9,
+  "tests": "11 Python SEO tests + deterministic published-order regression + 2 published-contract mutation tests passed",
+  "detector": {
+    "command": "Impeccable 4.13.8 detect --json --changed",
+    "exit_code": 1,
+    "finding": "Existing side-tab CSS selector at workbench.css:169; no matching nodes on representative shipped page. Narrow inherited warning, not a full clean-detector claim."
+  },
+  "limitations": [
+    "29 existing raster/logo/icon assets lack documented license evidence; inventory is not permission",
+    "No fresh prices, merchant qualification, warranty or research collection",
+    "Email usability and tracking deployment excluded by user",
+    "No physical device, screen-reader, full-site zoom or field performance certification",
+    "Not deployed"
+  ]
+}

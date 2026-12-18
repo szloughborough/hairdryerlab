@@ -7,7 +7,7 @@
   "pages": {
     "/about/": {
       "source": "deliverables/drafts/about.mdx",
-      "source_sha256": "81488de1cf138023e0be5d5867201377b11881ecc29a40430d1fd6cf2ac4e7dc",
+      "source_sha256": "38d090678d6238b5d70e1c04b5e2b448185e46e28f91f2a5b7ee34f014abd7e0",
       "questions": [
         {
           "question": "Who runs Hair Dryer Lab?",
@@ -17,7 +17,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/about.mdx",
-              "sha256": "81488de1cf138023e0be5d5867201377b11881ecc29a40430d1fd6cf2ac4e7dc",
+              "sha256": "38d090678d6238b5d70e1c04b5e2b448185e46e28f91f2a5b7ee34f014abd7e0",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -32,7 +32,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/about.mdx",
-              "sha256": "81488de1cf138023e0be5d5867201377b11881ecc29a40430d1fd6cf2ac4e7dc",
+              "sha256": "38d090678d6238b5d70e1c04b5e2b448185e46e28f91f2a5b7ee34f014abd7e0",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -47,7 +47,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/about.mdx",
-              "sha256": "81488de1cf138023e0be5d5867201377b11881ecc29a40430d1fd6cf2ac4e7dc",
+              "sha256": "38d090678d6238b5d70e1c04b5e2b448185e46e28f91f2a5b7ee34f014abd7e0",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -62,7 +62,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/about.mdx",
-              "sha256": "81488de1cf138023e0be5d5867201377b11881ecc29a40430d1fd6cf2ac4e7dc",
+              "sha256": "38d090678d6238b5d70e1c04b5e2b448185e46e28f91f2a5b7ee34f014abd7e0",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -77,7 +77,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/about.mdx",
-              "sha256": "81488de1cf138023e0be5d5867201377b11881ecc29a40430d1fd6cf2ac4e7dc",
+              "sha256": "38d090678d6238b5d70e1c04b5e2b448185e46e28f91f2a5b7ee34f014abd7e0",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -184,17 +184,17 @@
     },
     "/reviews/aina/": {
       "source": "deliverables/drafts/aina.mdx",
-      "source_sha256": "1a85a89421c09738a947bf44f021546110f64489d8c47bd1804458071d7b842e",
+      "source_sha256": "e89c6bb706778653a17b972eae122b09f34efd1882e2020718facf4464bbe353",
       "questions": [
         {
           "question": "Is the AINA hair dryer any good?",
-          "answer_excerpt": "For about C$26 it is one of the better-structured budget options we track. It has 3,887 ratings at 4.4 stars, sells roughly 3,030 units a month at BSR #2, and — unusually at this price — the listing is brand-operated with a single seller held by Aina Canada Official Store.",
+          "answer_excerpt": "For about C$26 it is one of the better-structured budget options we track. It has 3,887 ratings at 4.4 stars, had an estimated 3,030 monthly units and BSR #2 in the 2026-10-02 SellerSprite snapshot, and — unusually at this price — the snapshot recorded a brand-operated listing with a single seller held by Aina Canada Official Store. Current seller and warranty terms need checking.",
           "selection_basis": "Existing published buyer question retained or neutrally reframed around the model/use task; no search-volume ranking claimed",
           "review_status": "existing_basis_reconciled_not_fresh_fact_verification",
           "evidence": [
             {
               "path": "deliverables/drafts/aina.mdx",
-              "sha256": "1a85a89421c09738a947bf44f021546110f64489d8c47bd1804458071d7b842e",
+              "sha256": "e89c6bb706778653a17b972eae122b09f34efd1882e2020718facf4464bbe353",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -213,13 +213,13 @@
         },
         {
           "question": "Why does the brand-operated listing matter on a cheap hair dryer?",
-          "answer_excerpt": "Because warranty handling is the second-largest complaint cluster in our dataset at 610 negative mentions and an 81% negative share, largely driven by listings with several competing resellers where nobody owns the claim. A single brand-held Buy Box gives you one counterparty. Both slopehill and Conair lack that structure.",
+          "answer_excerpt": "Because warranty handling is the second-largest complaint cluster in our dataset at 610 negative mentions and an 81% negative share, largely driven by listings with several competing resellers where nobody owns the claim. The 2026-10-02 snapshot recorded a brand-operated listing with one seller; that does not establish the current seller or who will honour a warranty. Check the seller, written warranty and return terms before buying.",
           "selection_basis": "Existing published buyer question retained or neutrally reframed around the model/use task; no search-volume ranking claimed",
           "review_status": "existing_basis_reconciled_not_fresh_fact_verification",
           "evidence": [
             {
               "path": "deliverables/drafts/aina.mdx",
-              "sha256": "1a85a89421c09738a947bf44f021546110f64489d8c47bd1804458071d7b842e",
+              "sha256": "e89c6bb706778653a17b972eae122b09f34efd1882e2020718facf4464bbe353",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -244,7 +244,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/aina.mdx",
-              "sha256": "1a85a89421c09738a947bf44f021546110f64489d8c47bd1804458071d7b842e",
+              "sha256": "e89c6bb706778653a17b972eae122b09f34efd1882e2020718facf4464bbe353",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -269,7 +269,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/aina.mdx",
-              "sha256": "1a85a89421c09738a947bf44f021546110f64489d8c47bd1804458071d7b842e",
+              "sha256": "e89c6bb706778653a17b972eae122b09f34efd1882e2020718facf4464bbe353",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -294,7 +294,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/aina.mdx",
-              "sha256": "1a85a89421c09738a947bf44f021546110f64489d8c47bd1804458071d7b842e",
+              "sha256": "e89c6bb706778653a17b972eae122b09f34efd1882e2020718facf4464bbe353",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -313,13 +313,13 @@
         },
         {
           "question": "Who sells the AINA hair dryer in Canada?",
-          "answer_excerpt": "The listing is held by Aina Canada Official Store with a single seller and no competing resellers. That is the same structure Laifen, Dreame, wavytalk and Dyson use, and it is rare in the under-C$30 band where third-party resellers dominate.",
+          "answer_excerpt": "The 2026-10-02 snapshot recorded Aina Canada Official Store with a single seller and no competing resellers. This is historical seller data, not a guarantee of the current seller or warranty provider. The same archived listing structure appeared for Laifen, Dreame, wavytalk and Dyson, and it is rare in the under-C$30 band where third-party resellers dominate.",
           "selection_basis": "Existing published buyer question retained or neutrally reframed around the model/use task; no search-volume ranking claimed",
           "review_status": "existing_basis_reconciled_not_fresh_fact_verification",
           "evidence": [
             {
               "path": "deliverables/drafts/aina.mdx",
-              "sha256": "1a85a89421c09738a947bf44f021546110f64489d8c47bd1804458071d7b842e",
+              "sha256": "e89c6bb706778653a17b972eae122b09f34efd1882e2020718facf4464bbe353",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -340,7 +340,7 @@
     },
     "/best-hair-dryers/dyson-alternatives/": {
       "source": "deliverables/drafts/best-dyson-alternatives-LAUNCH.mdx",
-      "source_sha256": "be117a6553f8e43d124e2466e6c674c14c6b09eb8868865e2f0bcea92336ab45",
+      "source_sha256": "ccb3503d4eb23a800dd39aac2dc5463ebd08325c782bd7a8e8011e39fec41bf1",
       "questions": [
         {
           "question": "Are Dyson hair dryer dupes actually any good?",
@@ -350,7 +350,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-dyson-alternatives-LAUNCH.mdx",
-              "sha256": "be117a6553f8e43d124e2466e6c674c14c6b09eb8868865e2f0bcea92336ab45",
+              "sha256": "ccb3503d4eb23a800dd39aac2dc5463ebd08325c782bd7a8e8011e39fec41bf1",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -375,7 +375,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-dyson-alternatives-LAUNCH.mdx",
-              "sha256": "be117a6553f8e43d124e2466e6c674c14c6b09eb8868865e2f0bcea92336ab45",
+              "sha256": "ccb3503d4eb23a800dd39aac2dc5463ebd08325c782bd7a8e8011e39fec41bf1",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -400,7 +400,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-dyson-alternatives-LAUNCH.mdx",
-              "sha256": "be117a6553f8e43d124e2466e6c674c14c6b09eb8868865e2f0bcea92336ab45",
+              "sha256": "ccb3503d4eb23a800dd39aac2dc5463ebd08325c782bd7a8e8011e39fec41bf1",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -425,7 +425,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-dyson-alternatives-LAUNCH.mdx",
-              "sha256": "be117a6553f8e43d124e2466e6c674c14c6b09eb8868865e2f0bcea92336ab45",
+              "sha256": "ccb3503d4eb23a800dd39aac2dc5463ebd08325c782bd7a8e8011e39fec41bf1",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -450,7 +450,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-dyson-alternatives-LAUNCH.mdx",
-              "sha256": "be117a6553f8e43d124e2466e6c674c14c6b09eb8868865e2f0bcea92336ab45",
+              "sha256": "ccb3503d4eb23a800dd39aac2dc5463ebd08325c782bd7a8e8011e39fec41bf1",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -475,7 +475,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-dyson-alternatives-LAUNCH.mdx",
-              "sha256": "be117a6553f8e43d124e2466e6c674c14c6b09eb8868865e2f0bcea92336ab45",
+              "sha256": "ccb3503d4eb23a800dd39aac2dc5463ebd08325c782bd7a8e8011e39fec41bf1",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -500,7 +500,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-dyson-alternatives-LAUNCH.mdx",
-              "sha256": "be117a6553f8e43d124e2466e6c674c14c6b09eb8868865e2f0bcea92336ab45",
+              "sha256": "ccb3503d4eb23a800dd39aac2dc5463ebd08325c782bd7a8e8011e39fec41bf1",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -521,7 +521,7 @@
     },
     "/best-hair-dryers/best-hair-dryer-canada/": {
       "source": "deliverables/drafts/best-hair-dryer-canada.mdx",
-      "source_sha256": "3094c2a9059bab6e22483e4090ab7c510c282da31f5315a798cba44e06b2201d",
+      "source_sha256": "a02d0f9ac7db5c2853d3e74f86380a5caf6a5c5e19b815018a3463a1e0b094ba",
       "questions": [
         {
           "question": "Where is the best place to buy a hair dryer in Canada?",
@@ -531,7 +531,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryer-canada.mdx",
-              "sha256": "3094c2a9059bab6e22483e4090ab7c510c282da31f5315a798cba44e06b2201d",
+              "sha256": "a02d0f9ac7db5c2853d3e74f86380a5caf6a5c5e19b815018a3463a1e0b094ba",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -556,7 +556,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryer-canada.mdx",
-              "sha256": "3094c2a9059bab6e22483e4090ab7c510c282da31f5315a798cba44e06b2201d",
+              "sha256": "a02d0f9ac7db5c2853d3e74f86380a5caf6a5c5e19b815018a3463a1e0b094ba",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -581,7 +581,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryer-canada.mdx",
-              "sha256": "3094c2a9059bab6e22483e4090ab7c510c282da31f5315a798cba44e06b2201d",
+              "sha256": "a02d0f9ac7db5c2853d3e74f86380a5caf6a5c5e19b815018a3463a1e0b094ba",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -606,7 +606,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryer-canada.mdx",
-              "sha256": "3094c2a9059bab6e22483e4090ab7c510c282da31f5315a798cba44e06b2201d",
+              "sha256": "a02d0f9ac7db5c2853d3e74f86380a5caf6a5c5e19b815018a3463a1e0b094ba",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -631,7 +631,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryer-canada.mdx",
-              "sha256": "3094c2a9059bab6e22483e4090ab7c510c282da31f5315a798cba44e06b2201d",
+              "sha256": "a02d0f9ac7db5c2853d3e74f86380a5caf6a5c5e19b815018a3463a1e0b094ba",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -656,7 +656,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryer-canada.mdx",
-              "sha256": "3094c2a9059bab6e22483e4090ab7c510c282da31f5315a798cba44e06b2201d",
+              "sha256": "a02d0f9ac7db5c2853d3e74f86380a5caf6a5c5e19b815018a3463a1e0b094ba",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -677,7 +677,7 @@
     },
     "/best-hair-dryers/best-hair-dryer-with-diffuser/": {
       "source": "deliverables/drafts/best-hair-dryer-with-diffuser.mdx",
-      "source_sha256": "035ccb1358b67f7004660ecf62a5732c7a5f4dcf920a957d5f517a40e7db1417",
+      "source_sha256": "dc9ccfd0b2fa9b6e99d8d71464a77313ee272ebf199cc3002ad36ab7e3127fdb",
       "questions": [
         {
           "question": "Which hair dryers come with a diffuser in Canada?",
@@ -687,7 +687,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryer-with-diffuser.mdx",
-              "sha256": "035ccb1358b67f7004660ecf62a5732c7a5f4dcf920a957d5f517a40e7db1417",
+              "sha256": "dc9ccfd0b2fa9b6e99d8d71464a77313ee272ebf199cc3002ad36ab7e3127fdb",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -712,7 +712,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryer-with-diffuser.mdx",
-              "sha256": "035ccb1358b67f7004660ecf62a5732c7a5f4dcf920a957d5f517a40e7db1417",
+              "sha256": "dc9ccfd0b2fa9b6e99d8d71464a77313ee272ebf199cc3002ad36ab7e3127fdb",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -737,7 +737,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryer-with-diffuser.mdx",
-              "sha256": "035ccb1358b67f7004660ecf62a5732c7a5f4dcf920a957d5f517a40e7db1417",
+              "sha256": "dc9ccfd0b2fa9b6e99d8d71464a77313ee272ebf199cc3002ad36ab7e3127fdb",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -762,7 +762,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryer-with-diffuser.mdx",
-              "sha256": "035ccb1358b67f7004660ecf62a5732c7a5f4dcf920a957d5f517a40e7db1417",
+              "sha256": "dc9ccfd0b2fa9b6e99d8d71464a77313ee272ebf199cc3002ad36ab7e3127fdb",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -787,7 +787,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryer-with-diffuser.mdx",
-              "sha256": "035ccb1358b67f7004660ecf62a5732c7a5f4dcf920a957d5f517a40e7db1417",
+              "sha256": "dc9ccfd0b2fa9b6e99d8d71464a77313ee272ebf199cc3002ad36ab7e3127fdb",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -812,7 +812,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryer-with-diffuser.mdx",
-              "sha256": "035ccb1358b67f7004660ecf62a5732c7a5f4dcf920a957d5f517a40e7db1417",
+              "sha256": "dc9ccfd0b2fa9b6e99d8d71464a77313ee272ebf199cc3002ad36ab7e3127fdb",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -833,7 +833,7 @@
     },
     "/best-hair-dryers/": {
       "source": "deliverables/drafts/best-hair-dryers.mdx",
-      "source_sha256": "afe3960aef9c4f82286190100780f9dbf647b7d429ced3d6d15ac5098d112684",
+      "source_sha256": "b046f1924be61f12ee1afdfdbb157ba0f3e084691a48676974e86a45534f4c67",
       "questions": [
         {
           "question": "Which hair dryer is best overall in Canada?",
@@ -843,7 +843,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryers.mdx",
-              "sha256": "afe3960aef9c4f82286190100780f9dbf647b7d429ced3d6d15ac5098d112684",
+              "sha256": "b046f1924be61f12ee1afdfdbb157ba0f3e084691a48676974e86a45534f4c67",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -868,7 +868,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryers.mdx",
-              "sha256": "afe3960aef9c4f82286190100780f9dbf647b7d429ced3d6d15ac5098d112684",
+              "sha256": "b046f1924be61f12ee1afdfdbb157ba0f3e084691a48676974e86a45534f4c67",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -893,7 +893,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryers.mdx",
-              "sha256": "afe3960aef9c4f82286190100780f9dbf647b7d429ced3d6d15ac5098d112684",
+              "sha256": "b046f1924be61f12ee1afdfdbb157ba0f3e084691a48676974e86a45534f4c67",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -918,7 +918,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryers.mdx",
-              "sha256": "afe3960aef9c4f82286190100780f9dbf647b7d429ced3d6d15ac5098d112684",
+              "sha256": "b046f1924be61f12ee1afdfdbb157ba0f3e084691a48676974e86a45534f4c67",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -943,7 +943,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryers.mdx",
-              "sha256": "afe3960aef9c4f82286190100780f9dbf647b7d429ced3d6d15ac5098d112684",
+              "sha256": "b046f1924be61f12ee1afdfdbb157ba0f3e084691a48676974e86a45534f4c67",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -962,13 +962,13 @@
         },
         {
           "question": "How much should I spend on a hair dryer in Canada?",
-          "answer_excerpt": "Between C$100 and C$160 is the sweet spot in our data. That band includes the Laifen Air, Laifen SE2 and Dreame Pocket Pro, all of which sit in the over-C$120-equivalent quality band where complaint rates drop to 9.6%. Below C$50 the complaint rate roughly triples.",
+          "answer_excerpt": "Between C$100 and C$160, compare the Laifen Air, Laifen SE2 and Dreame Pocket Pro by fit, features and warranty terms. Our archived price groups had 30.3% complaints under C$50 and 9.6% over C$120. Those are sample-group figures, not the failure probability of any model; the approximately C$100 Air is not in the over-C$120 group.",
           "selection_basis": "Existing published buyer question retained or neutrally reframed around the model/use task; no search-volume ranking claimed",
           "review_status": "existing_basis_reconciled_not_fresh_fact_verification",
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryers.mdx",
-              "sha256": "afe3960aef9c4f82286190100780f9dbf647b7d429ced3d6d15ac5098d112684",
+              "sha256": "b046f1924be61f12ee1afdfdbb157ba0f3e084691a48676974e86a45534f4c67",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -993,7 +993,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/best-hair-dryers.mdx",
-              "sha256": "afe3960aef9c4f82286190100780f9dbf647b7d429ced3d6d15ac5098d112684",
+              "sha256": "b046f1924be61f12ee1afdfdbb157ba0f3e084691a48676974e86a45534f4c67",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1095,7 +1095,7 @@
     },
     "/reviews/conair/": {
       "source": "deliverables/drafts/conair.mdx",
-      "source_sha256": "c88ef2482f96bc8a9d2c55aa632347d62b825e4f100b28a602f546eb35fa81d6",
+      "source_sha256": "4799e803e6d2d388c63c5af7cd4104963b1fa1c18624656b14fb4fa33a7b7171",
       "questions": [
         {
           "question": "What distinguishes the three Conair hair dryers covered here?",
@@ -1105,7 +1105,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/conair.mdx",
-              "sha256": "c88ef2482f96bc8a9d2c55aa632347d62b825e4f100b28a602f546eb35fa81d6",
+              "sha256": "4799e803e6d2d388c63c5af7cd4104963b1fa1c18624656b14fb4fa33a7b7171",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1130,7 +1130,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/conair.mdx",
-              "sha256": "c88ef2482f96bc8a9d2c55aa632347d62b825e4f100b28a602f546eb35fa81d6",
+              "sha256": "4799e803e6d2d388c63c5af7cd4104963b1fa1c18624656b14fb4fa33a7b7171",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1155,7 +1155,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/conair.mdx",
-              "sha256": "c88ef2482f96bc8a9d2c55aa632347d62b825e4f100b28a602f546eb35fa81d6",
+              "sha256": "4799e803e6d2d388c63c5af7cd4104963b1fa1c18624656b14fb4fa33a7b7171",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1180,7 +1180,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/conair.mdx",
-              "sha256": "c88ef2482f96bc8a9d2c55aa632347d62b825e4f100b28a602f546eb35fa81d6",
+              "sha256": "4799e803e6d2d388c63c5af7cd4104963b1fa1c18624656b14fb4fa33a7b7171",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1205,7 +1205,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/conair.mdx",
-              "sha256": "c88ef2482f96bc8a9d2c55aa632347d62b825e4f100b28a602f546eb35fa81d6",
+              "sha256": "4799e803e6d2d388c63c5af7cd4104963b1fa1c18624656b14fb4fa33a7b7171",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1230,7 +1230,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/conair.mdx",
-              "sha256": "c88ef2482f96bc8a9d2c55aa632347d62b825e4f100b28a602f546eb35fa81d6",
+              "sha256": "4799e803e6d2d388c63c5af7cd4104963b1fa1c18624656b14fb4fa33a7b7171",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1347,7 +1347,7 @@
     },
     "/hair-types/curly-hair/": {
       "source": "deliverables/drafts/curly-hair.mdx",
-      "source_sha256": "3bc63d486acad7d74dd77ac7e10e6bca3a094a139586646f3fa4a4039bd1f389",
+      "source_sha256": "a4e06d4688056e3a5ad359c95c55db6f4c7052058ea6ea800d98fcb8c76faf3e",
       "questions": [
         {
           "question": "What is the best hair dryer for curly hair?",
@@ -1357,7 +1357,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/curly-hair.mdx",
-              "sha256": "3bc63d486acad7d74dd77ac7e10e6bca3a094a139586646f3fa4a4039bd1f389",
+              "sha256": "a4e06d4688056e3a5ad359c95c55db6f4c7052058ea6ea800d98fcb8c76faf3e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1382,7 +1382,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/curly-hair.mdx",
-              "sha256": "3bc63d486acad7d74dd77ac7e10e6bca3a094a139586646f3fa4a4039bd1f389",
+              "sha256": "a4e06d4688056e3a5ad359c95c55db6f4c7052058ea6ea800d98fcb8c76faf3e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1407,7 +1407,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/curly-hair.mdx",
-              "sha256": "3bc63d486acad7d74dd77ac7e10e6bca3a094a139586646f3fa4a4039bd1f389",
+              "sha256": "a4e06d4688056e3a5ad359c95c55db6f4c7052058ea6ea800d98fcb8c76faf3e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1432,7 +1432,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/curly-hair.mdx",
-              "sha256": "3bc63d486acad7d74dd77ac7e10e6bca3a094a139586646f3fa4a4039bd1f389",
+              "sha256": "a4e06d4688056e3a5ad359c95c55db6f4c7052058ea6ea800d98fcb8c76faf3e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1457,7 +1457,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/curly-hair.mdx",
-              "sha256": "3bc63d486acad7d74dd77ac7e10e6bca3a094a139586646f3fa4a4039bd1f389",
+              "sha256": "a4e06d4688056e3a5ad359c95c55db6f4c7052058ea6ea800d98fcb8c76faf3e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1482,7 +1482,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/curly-hair.mdx",
-              "sha256": "3bc63d486acad7d74dd77ac7e10e6bca3a094a139586646f3fa4a4039bd1f389",
+              "sha256": "a4e06d4688056e3a5ad359c95c55db6f4c7052058ea6ea800d98fcb8c76faf3e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1503,7 +1503,7 @@
     },
     "/hair-types/damaged-hair/": {
       "source": "deliverables/drafts/damaged-hair.mdx",
-      "source_sha256": "132bccc7a76bfba7e5cfdba7d8a359c6425d92508c930a87529cacf24abe1f6a",
+      "source_sha256": "3827fa11d71199942d9a331f35767cf9f73b87247c6865d049dfb640f58bcb0e",
       "questions": [
         {
           "question": "What is the best hair dryer for damaged hair?",
@@ -1513,7 +1513,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/damaged-hair.mdx",
-              "sha256": "132bccc7a76bfba7e5cfdba7d8a359c6425d92508c930a87529cacf24abe1f6a",
+              "sha256": "3827fa11d71199942d9a331f35767cf9f73b87247c6865d049dfb640f58bcb0e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1538,7 +1538,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/damaged-hair.mdx",
-              "sha256": "132bccc7a76bfba7e5cfdba7d8a359c6425d92508c930a87529cacf24abe1f6a",
+              "sha256": "3827fa11d71199942d9a331f35767cf9f73b87247c6865d049dfb640f58bcb0e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1563,7 +1563,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/damaged-hair.mdx",
-              "sha256": "132bccc7a76bfba7e5cfdba7d8a359c6425d92508c930a87529cacf24abe1f6a",
+              "sha256": "3827fa11d71199942d9a331f35767cf9f73b87247c6865d049dfb640f58bcb0e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1588,7 +1588,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/damaged-hair.mdx",
-              "sha256": "132bccc7a76bfba7e5cfdba7d8a359c6425d92508c930a87529cacf24abe1f6a",
+              "sha256": "3827fa11d71199942d9a331f35767cf9f73b87247c6865d049dfb640f58bcb0e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1613,7 +1613,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/damaged-hair.mdx",
-              "sha256": "132bccc7a76bfba7e5cfdba7d8a359c6425d92508c930a87529cacf24abe1f6a",
+              "sha256": "3827fa11d71199942d9a331f35767cf9f73b87247c6865d049dfb640f58bcb0e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1638,7 +1638,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/damaged-hair.mdx",
-              "sha256": "132bccc7a76bfba7e5cfdba7d8a359c6425d92508c930a87529cacf24abe1f6a",
+              "sha256": "3827fa11d71199942d9a331f35767cf9f73b87247c6865d049dfb640f58bcb0e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1770,7 +1770,7 @@
     },
     "/reviews/dreame/": {
       "source": "deliverables/drafts/dreame.mdx",
-      "source_sha256": "afd72f542ceff6fd01aa96d110aed449be546ec98559e488301f75806e02116d",
+      "source_sha256": "f31a09276c200411d6fe6cdf88b62000e4f17721cbbef67c71725b5befa2736e",
       "questions": [
         {
           "question": "Is the Dreame Pocket Pro worth it?",
@@ -1780,7 +1780,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/dreame.mdx",
-              "sha256": "afd72f542ceff6fd01aa96d110aed449be546ec98559e488301f75806e02116d",
+              "sha256": "f31a09276c200411d6fe6cdf88b62000e4f17721cbbef67c71725b5befa2736e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1805,7 +1805,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/dreame.mdx",
-              "sha256": "afd72f542ceff6fd01aa96d110aed449be546ec98559e488301f75806e02116d",
+              "sha256": "f31a09276c200411d6fe6cdf88b62000e4f17721cbbef67c71725b5befa2736e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1830,7 +1830,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/dreame.mdx",
-              "sha256": "afd72f542ceff6fd01aa96d110aed449be546ec98559e488301f75806e02116d",
+              "sha256": "f31a09276c200411d6fe6cdf88b62000e4f17721cbbef67c71725b5befa2736e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1855,7 +1855,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/dreame.mdx",
-              "sha256": "afd72f542ceff6fd01aa96d110aed449be546ec98559e488301f75806e02116d",
+              "sha256": "f31a09276c200411d6fe6cdf88b62000e4f17721cbbef67c71725b5befa2736e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1880,7 +1880,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/dreame.mdx",
-              "sha256": "afd72f542ceff6fd01aa96d110aed449be546ec98559e488301f75806e02116d",
+              "sha256": "f31a09276c200411d6fe6cdf88b62000e4f17721cbbef67c71725b5befa2736e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -1905,7 +1905,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/dreame.mdx",
-              "sha256": "afd72f542ceff6fd01aa96d110aed449be546ec98559e488301f75806e02116d",
+              "sha256": "f31a09276c200411d6fe6cdf88b62000e4f17721cbbef67c71725b5befa2736e",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2022,7 +2022,7 @@
     },
     "/reviews/dyson/": {
       "source": "deliverables/drafts/dyson.mdx",
-      "source_sha256": "1a83b8fdce836517c7b48d75e2fc0317890291745ff9f290a1bcf2f777e89fa7",
+      "source_sha256": "dc68d8252d8f33de40d44014e3a597e0cf0731294430b35858600867c3d7710c",
       "questions": [
         {
           "question": "Is the Dyson hair dryer worth the price?",
@@ -2032,7 +2032,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/dyson.mdx",
-              "sha256": "1a83b8fdce836517c7b48d75e2fc0317890291745ff9f290a1bcf2f777e89fa7",
+              "sha256": "dc68d8252d8f33de40d44014e3a597e0cf0731294430b35858600867c3d7710c",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2057,7 +2057,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/dyson.mdx",
-              "sha256": "1a83b8fdce836517c7b48d75e2fc0317890291745ff9f290a1bcf2f777e89fa7",
+              "sha256": "dc68d8252d8f33de40d44014e3a597e0cf0731294430b35858600867c3d7710c",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2082,7 +2082,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/dyson.mdx",
-              "sha256": "1a83b8fdce836517c7b48d75e2fc0317890291745ff9f290a1bcf2f777e89fa7",
+              "sha256": "dc68d8252d8f33de40d44014e3a597e0cf0731294430b35858600867c3d7710c",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2107,7 +2107,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/dyson.mdx",
-              "sha256": "1a83b8fdce836517c7b48d75e2fc0317890291745ff9f290a1bcf2f777e89fa7",
+              "sha256": "dc68d8252d8f33de40d44014e3a597e0cf0731294430b35858600867c3d7710c",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2132,7 +2132,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/dyson.mdx",
-              "sha256": "1a83b8fdce836517c7b48d75e2fc0317890291745ff9f290a1bcf2f777e89fa7",
+              "sha256": "dc68d8252d8f33de40d44014e3a597e0cf0731294430b35858600867c3d7710c",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2157,7 +2157,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/dyson.mdx",
-              "sha256": "1a83b8fdce836517c7b48d75e2fc0317890291745ff9f290a1bcf2f777e89fa7",
+              "sha256": "dc68d8252d8f33de40d44014e3a597e0cf0731294430b35858600867c3d7710c",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2274,7 +2274,7 @@
     },
     "/best-hair-dryers/fast-drying/": {
       "source": "deliverables/drafts/fast-drying.mdx",
-      "source_sha256": "8937ae67b164a6b00706924abe4705f61d9dded39336c662ca4f5043b37a407e",
+      "source_sha256": "2141c03461a888bfe3435768f5b23eb9cfb22f9eb772293673ec4da4f5646ee3",
       "questions": [
         {
           "question": "What is the fastest hair dryer?",
@@ -2284,7 +2284,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/fast-drying.mdx",
-              "sha256": "8937ae67b164a6b00706924abe4705f61d9dded39336c662ca4f5043b37a407e",
+              "sha256": "2141c03461a888bfe3435768f5b23eb9cfb22f9eb772293673ec4da4f5646ee3",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2309,7 +2309,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/fast-drying.mdx",
-              "sha256": "8937ae67b164a6b00706924abe4705f61d9dded39336c662ca4f5043b37a407e",
+              "sha256": "2141c03461a888bfe3435768f5b23eb9cfb22f9eb772293673ec4da4f5646ee3",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2334,7 +2334,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/fast-drying.mdx",
-              "sha256": "8937ae67b164a6b00706924abe4705f61d9dded39336c662ca4f5043b37a407e",
+              "sha256": "2141c03461a888bfe3435768f5b23eb9cfb22f9eb772293673ec4da4f5646ee3",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2359,7 +2359,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/fast-drying.mdx",
-              "sha256": "8937ae67b164a6b00706924abe4705f61d9dded39336c662ca4f5043b37a407e",
+              "sha256": "2141c03461a888bfe3435768f5b23eb9cfb22f9eb772293673ec4da4f5646ee3",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2384,7 +2384,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/fast-drying.mdx",
-              "sha256": "8937ae67b164a6b00706924abe4705f61d9dded39336c662ca4f5043b37a407e",
+              "sha256": "2141c03461a888bfe3435768f5b23eb9cfb22f9eb772293673ec4da4f5646ee3",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2409,7 +2409,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/fast-drying.mdx",
-              "sha256": "8937ae67b164a6b00706924abe4705f61d9dded39336c662ca4f5043b37a407e",
+              "sha256": "2141c03461a888bfe3435768f5b23eb9cfb22f9eb772293673ec4da4f5646ee3",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2430,7 +2430,7 @@
     },
     "/hair-types/fine-hair/": {
       "source": "deliverables/drafts/fine-hair.mdx",
-      "source_sha256": "9db45da2888e099b6cd62d6090b6431183089407e1d8dc96c3b7bef6fbd2a376",
+      "source_sha256": "598609fa9b434f260c446e989e8a07916487e3ab6b480e34bdede0bd9df7094b",
       "questions": [
         {
           "question": "What is the best hair dryer for fine hair?",
@@ -2440,7 +2440,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/fine-hair.mdx",
-              "sha256": "9db45da2888e099b6cd62d6090b6431183089407e1d8dc96c3b7bef6fbd2a376",
+              "sha256": "598609fa9b434f260c446e989e8a07916487e3ab6b480e34bdede0bd9df7094b",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2465,7 +2465,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/fine-hair.mdx",
-              "sha256": "9db45da2888e099b6cd62d6090b6431183089407e1d8dc96c3b7bef6fbd2a376",
+              "sha256": "598609fa9b434f260c446e989e8a07916487e3ab6b480e34bdede0bd9df7094b",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2490,7 +2490,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/fine-hair.mdx",
-              "sha256": "9db45da2888e099b6cd62d6090b6431183089407e1d8dc96c3b7bef6fbd2a376",
+              "sha256": "598609fa9b434f260c446e989e8a07916487e3ab6b480e34bdede0bd9df7094b",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2515,7 +2515,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/fine-hair.mdx",
-              "sha256": "9db45da2888e099b6cd62d6090b6431183089407e1d8dc96c3b7bef6fbd2a376",
+              "sha256": "598609fa9b434f260c446e989e8a07916487e3ab6b480e34bdede0bd9df7094b",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2540,7 +2540,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/fine-hair.mdx",
-              "sha256": "9db45da2888e099b6cd62d6090b6431183089407e1d8dc96c3b7bef6fbd2a376",
+              "sha256": "598609fa9b434f260c446e989e8a07916487e3ab6b480e34bdede0bd9df7094b",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2565,7 +2565,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/fine-hair.mdx",
-              "sha256": "9db45da2888e099b6cd62d6090b6431183089407e1d8dc96c3b7bef6fbd2a376",
+              "sha256": "598609fa9b434f260c446e989e8a07916487e3ab6b480e34bdede0bd9df7094b",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2586,7 +2586,7 @@
     },
     "/hair-types/frizzy-hair/": {
       "source": "deliverables/drafts/frizzy-hair.mdx",
-      "source_sha256": "6875a7e7bf370ab6ce3693d782f33fd5e6606726724dc478df75c72482e232d4",
+      "source_sha256": "e95bf15465f36eb089075369ebd70de323f7d6f9a61f96d57682fcb579246319",
       "questions": [
         {
           "question": "What is the best hair dryer for frizzy hair?",
@@ -2596,7 +2596,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/frizzy-hair.mdx",
-              "sha256": "6875a7e7bf370ab6ce3693d782f33fd5e6606726724dc478df75c72482e232d4",
+              "sha256": "e95bf15465f36eb089075369ebd70de323f7d6f9a61f96d57682fcb579246319",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2621,7 +2621,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/frizzy-hair.mdx",
-              "sha256": "6875a7e7bf370ab6ce3693d782f33fd5e6606726724dc478df75c72482e232d4",
+              "sha256": "e95bf15465f36eb089075369ebd70de323f7d6f9a61f96d57682fcb579246319",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2646,7 +2646,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/frizzy-hair.mdx",
-              "sha256": "6875a7e7bf370ab6ce3693d782f33fd5e6606726724dc478df75c72482e232d4",
+              "sha256": "e95bf15465f36eb089075369ebd70de323f7d6f9a61f96d57682fcb579246319",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2671,7 +2671,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/frizzy-hair.mdx",
-              "sha256": "6875a7e7bf370ab6ce3693d782f33fd5e6606726724dc478df75c72482e232d4",
+              "sha256": "e95bf15465f36eb089075369ebd70de323f7d6f9a61f96d57682fcb579246319",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2696,7 +2696,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/frizzy-hair.mdx",
-              "sha256": "6875a7e7bf370ab6ce3693d782f33fd5e6606726724dc478df75c72482e232d4",
+              "sha256": "e95bf15465f36eb089075369ebd70de323f7d6f9a61f96d57682fcb579246319",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2721,7 +2721,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/frizzy-hair.mdx",
-              "sha256": "6875a7e7bf370ab6ce3693d782f33fd5e6606726724dc478df75c72482e232d4",
+              "sha256": "e95bf15465f36eb089075369ebd70de323f7d6f9a61f96d57682fcb579246319",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -2823,7 +2823,7 @@
     },
     "/guides/hair-dryer-care/": {
       "source": "deliverables/drafts/hair-dryer-care.mdx",
-      "source_sha256": "9aa584d3eb250a45be6f1f915f2a89d8f62a51a1c2f98ed70b20e49c8745977d",
+      "source_sha256": "03341daedac7b35ddb19cfac1bea8350cfad60b4d5a97cef29bb5a54b75e044a",
       "questions": [
         {
           "question": "How do I clean my hair dryer?",
@@ -2833,7 +2833,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/hair-dryer-care.mdx",
-              "sha256": "9aa584d3eb250a45be6f1f915f2a89d8f62a51a1c2f98ed70b20e49c8745977d",
+              "sha256": "03341daedac7b35ddb19cfac1bea8350cfad60b4d5a97cef29bb5a54b75e044a",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -2848,7 +2848,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/hair-dryer-care.mdx",
-              "sha256": "9aa584d3eb250a45be6f1f915f2a89d8f62a51a1c2f98ed70b20e49c8745977d",
+              "sha256": "03341daedac7b35ddb19cfac1bea8350cfad60b4d5a97cef29bb5a54b75e044a",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -2863,7 +2863,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/hair-dryer-care.mdx",
-              "sha256": "9aa584d3eb250a45be6f1f915f2a89d8f62a51a1c2f98ed70b20e49c8745977d",
+              "sha256": "03341daedac7b35ddb19cfac1bea8350cfad60b4d5a97cef29bb5a54b75e044a",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -2878,7 +2878,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/hair-dryer-care.mdx",
-              "sha256": "9aa584d3eb250a45be6f1f915f2a89d8f62a51a1c2f98ed70b20e49c8745977d",
+              "sha256": "03341daedac7b35ddb19cfac1bea8350cfad60b4d5a97cef29bb5a54b75e044a",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -2893,7 +2893,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/hair-dryer-care.mdx",
-              "sha256": "9aa584d3eb250a45be6f1f915f2a89d8f62a51a1c2f98ed70b20e49c8745977d",
+              "sha256": "03341daedac7b35ddb19cfac1bea8350cfad60b4d5a97cef29bb5a54b75e044a",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -2908,7 +2908,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/hair-dryer-care.mdx",
-              "sha256": "9aa584d3eb250a45be6f1f915f2a89d8f62a51a1c2f98ed70b20e49c8745977d",
+              "sha256": "03341daedac7b35ddb19cfac1bea8350cfad60b4d5a97cef29bb5a54b75e044a",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -3288,17 +3288,17 @@
     },
     "/how-we-test/": {
       "source": "deliverables/drafts/how-we-test.mdx",
-      "source_sha256": "df0dfb253760e1a75f477850f8602695bcd7332aa1e72636af9aece3f534e953",
+      "source_sha256": "73c363d72dd14d6da8bba0ff373f2daacdd34589945ae44704a309ecccba93db",
       "questions": [
         {
           "question": "Have you physically tested the hair dryers you recommend?",
-          "answer_excerpt": "Not yet — no bench measurement is complete. Our current guides rest on analysis of 8,261 Canadian reviews (93.1% verified purchases) plus current Amazon.ca listing data. Bench testing is in progress, and each measured result will be published with its date and conditions.",
+          "answer_excerpt": "Not yet — no bench measurement is complete. Our current guides rest on analysis of 8,261 Canadian reviews (93.1% verified purchases) plus Amazon.ca listing data from the 2026-10-02 snapshot. Bench testing is in progress, and each measured result will be published with its date and conditions.",
           "selection_basis": "Existing published buyer question retained or neutrally reframed around the model/use task; no search-volume ranking claimed",
           "review_status": "existing_basis_reconciled_not_fresh_fact_verification",
           "evidence": [
             {
               "path": "deliverables/drafts/how-we-test.mdx",
-              "sha256": "df0dfb253760e1a75f477850f8602695bcd7332aa1e72636af9aece3f534e953",
+              "sha256": "73c363d72dd14d6da8bba0ff373f2daacdd34589945ae44704a309ecccba93db",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -3313,7 +3313,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/how-we-test.mdx",
-              "sha256": "df0dfb253760e1a75f477850f8602695bcd7332aa1e72636af9aece3f534e953",
+              "sha256": "73c363d72dd14d6da8bba0ff373f2daacdd34589945ae44704a309ecccba93db",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -3328,7 +3328,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/how-we-test.mdx",
-              "sha256": "df0dfb253760e1a75f477850f8602695bcd7332aa1e72636af9aece3f534e953",
+              "sha256": "73c363d72dd14d6da8bba0ff373f2daacdd34589945ae44704a309ecccba93db",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -3343,7 +3343,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/how-we-test.mdx",
-              "sha256": "df0dfb253760e1a75f477850f8602695bcd7332aa1e72636af9aece3f534e953",
+              "sha256": "73c363d72dd14d6da8bba0ff373f2daacdd34589945ae44704a309ecccba93db",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -3358,7 +3358,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/how-we-test.mdx",
-              "sha256": "df0dfb253760e1a75f477850f8602695bcd7332aa1e72636af9aece3f534e953",
+              "sha256": "73c363d72dd14d6da8bba0ff373f2daacdd34589945ae44704a309ecccba93db",
               "role": "existing article and its published FAQ answers"
             }
           ],
@@ -3621,7 +3621,7 @@
     },
     "/reviews/laifen/": {
       "source": "deliverables/drafts/laifen.mdx",
-      "source_sha256": "b9a5c4f238f03453438e63d2acfa20823679677c914b061d9e278dd817b77ffb",
+      "source_sha256": "91c08e16c30a6aae03e53c7cb4138881f6a2ae77f666647f929f6deafe38d010",
       "questions": [
         {
           "question": "Which Laifen hair dryer is best?",
@@ -3631,7 +3631,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/laifen.mdx",
-              "sha256": "b9a5c4f238f03453438e63d2acfa20823679677c914b061d9e278dd817b77ffb",
+              "sha256": "91c08e16c30a6aae03e53c7cb4138881f6a2ae77f666647f929f6deafe38d010",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -3656,7 +3656,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/laifen.mdx",
-              "sha256": "b9a5c4f238f03453438e63d2acfa20823679677c914b061d9e278dd817b77ffb",
+              "sha256": "91c08e16c30a6aae03e53c7cb4138881f6a2ae77f666647f929f6deafe38d010",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -3681,7 +3681,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/laifen.mdx",
-              "sha256": "b9a5c4f238f03453438e63d2acfa20823679677c914b061d9e278dd817b77ffb",
+              "sha256": "91c08e16c30a6aae03e53c7cb4138881f6a2ae77f666647f929f6deafe38d010",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -3706,7 +3706,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/laifen.mdx",
-              "sha256": "b9a5c4f238f03453438e63d2acfa20823679677c914b061d9e278dd817b77ffb",
+              "sha256": "91c08e16c30a6aae03e53c7cb4138881f6a2ae77f666647f929f6deafe38d010",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -3731,7 +3731,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/laifen.mdx",
-              "sha256": "b9a5c4f238f03453438e63d2acfa20823679677c914b061d9e278dd817b77ffb",
+              "sha256": "91c08e16c30a6aae03e53c7cb4138881f6a2ae77f666647f929f6deafe38d010",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -3756,7 +3756,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/laifen.mdx",
-              "sha256": "b9a5c4f238f03453438e63d2acfa20823679677c914b061d9e278dd817b77ffb",
+              "sha256": "91c08e16c30a6aae03e53c7cb4138881f6a2ae77f666647f929f6deafe38d010",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -3781,7 +3781,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/laifen.mdx",
-              "sha256": "b9a5c4f238f03453438e63d2acfa20823679677c914b061d9e278dd817b77ffb",
+              "sha256": "91c08e16c30a6aae03e53c7cb4138881f6a2ae77f666647f929f6deafe38d010",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -3898,7 +3898,7 @@
     },
     "/hair-types/quiet-hair-dryer/": {
       "source": "deliverables/drafts/quiet-hair-dryer.mdx",
-      "source_sha256": "292f98039dab35a05700dcb9f89ff80a485b1375526ec2b543caa317133e7227",
+      "source_sha256": "1ca01447c8addba1f388bfc1e809fb6324bb8114ec664fc54a9787bd991868d6",
       "questions": [
         {
           "question": "Which hair dryer is the quietest?",
@@ -3908,7 +3908,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/quiet-hair-dryer.mdx",
-              "sha256": "292f98039dab35a05700dcb9f89ff80a485b1375526ec2b543caa317133e7227",
+              "sha256": "1ca01447c8addba1f388bfc1e809fb6324bb8114ec664fc54a9787bd991868d6",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -3933,7 +3933,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/quiet-hair-dryer.mdx",
-              "sha256": "292f98039dab35a05700dcb9f89ff80a485b1375526ec2b543caa317133e7227",
+              "sha256": "1ca01447c8addba1f388bfc1e809fb6324bb8114ec664fc54a9787bd991868d6",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -3958,7 +3958,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/quiet-hair-dryer.mdx",
-              "sha256": "292f98039dab35a05700dcb9f89ff80a485b1375526ec2b543caa317133e7227",
+              "sha256": "1ca01447c8addba1f388bfc1e809fb6324bb8114ec664fc54a9787bd991868d6",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -3983,7 +3983,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/quiet-hair-dryer.mdx",
-              "sha256": "292f98039dab35a05700dcb9f89ff80a485b1375526ec2b543caa317133e7227",
+              "sha256": "1ca01447c8addba1f388bfc1e809fb6324bb8114ec664fc54a9787bd991868d6",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4008,7 +4008,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/quiet-hair-dryer.mdx",
-              "sha256": "292f98039dab35a05700dcb9f89ff80a485b1375526ec2b543caa317133e7227",
+              "sha256": "1ca01447c8addba1f388bfc1e809fb6324bb8114ec664fc54a9787bd991868d6",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4033,7 +4033,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/quiet-hair-dryer.mdx",
-              "sha256": "292f98039dab35a05700dcb9f89ff80a485b1375526ec2b543caa317133e7227",
+              "sha256": "1ca01447c8addba1f388bfc1e809fb6324bb8114ec664fc54a9787bd991868d6",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4054,7 +4054,7 @@
     },
     "/reviews/remington/": {
       "source": "deliverables/drafts/remington.mdx",
-      "source_sha256": "69dea6cb3ef06f3998bebc8bddc7745cb5ed016a2815f84f356dabd2658f573e",
+      "source_sha256": "cf3f827f637ddc86ccaebe5555b31a611107d710e3420630a6738289c2044101",
       "questions": [
         {
           "question": "Which Remington hair dryers are covered in this review?",
@@ -4064,7 +4064,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/remington.mdx",
-              "sha256": "69dea6cb3ef06f3998bebc8bddc7745cb5ed016a2815f84f356dabd2658f573e",
+              "sha256": "cf3f827f637ddc86ccaebe5555b31a611107d710e3420630a6738289c2044101",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4089,7 +4089,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/remington.mdx",
-              "sha256": "69dea6cb3ef06f3998bebc8bddc7745cb5ed016a2815f84f356dabd2658f573e",
+              "sha256": "cf3f827f637ddc86ccaebe5555b31a611107d710e3420630a6738289c2044101",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4114,7 +4114,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/remington.mdx",
-              "sha256": "69dea6cb3ef06f3998bebc8bddc7745cb5ed016a2815f84f356dabd2658f573e",
+              "sha256": "cf3f827f637ddc86ccaebe5555b31a611107d710e3420630a6738289c2044101",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4139,7 +4139,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/remington.mdx",
-              "sha256": "69dea6cb3ef06f3998bebc8bddc7745cb5ed016a2815f84f356dabd2658f573e",
+              "sha256": "cf3f827f637ddc86ccaebe5555b31a611107d710e3420630a6738289c2044101",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4164,7 +4164,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/remington.mdx",
-              "sha256": "69dea6cb3ef06f3998bebc8bddc7745cb5ed016a2815f84f356dabd2658f573e",
+              "sha256": "cf3f827f637ddc86ccaebe5555b31a611107d710e3420630a6738289c2044101",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4189,7 +4189,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/remington.mdx",
-              "sha256": "69dea6cb3ef06f3998bebc8bddc7745cb5ed016a2815f84f356dabd2658f573e",
+              "sha256": "cf3f827f637ddc86ccaebe5555b31a611107d710e3420630a6738289c2044101",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4291,7 +4291,7 @@
     },
     "/reviews/revlon/": {
       "source": "deliverables/drafts/revlon.mdx",
-      "source_sha256": "64b7b4ba950bd4cdbef1145a256c629eec9f86bf03ba127a89a4c96f377de21a",
+      "source_sha256": "0330b551f542eff5e57abe2cef7711efaf0ddec6ccf35f054b1b290e54216e2b",
       "questions": [
         {
           "question": "What does the Revlon RVDR5034F listing data show?",
@@ -4301,7 +4301,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/revlon.mdx",
-              "sha256": "64b7b4ba950bd4cdbef1145a256c629eec9f86bf03ba127a89a4c96f377de21a",
+              "sha256": "0330b551f542eff5e57abe2cef7711efaf0ddec6ccf35f054b1b290e54216e2b",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4326,7 +4326,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/revlon.mdx",
-              "sha256": "64b7b4ba950bd4cdbef1145a256c629eec9f86bf03ba127a89a4c96f377de21a",
+              "sha256": "0330b551f542eff5e57abe2cef7711efaf0ddec6ccf35f054b1b290e54216e2b",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4351,7 +4351,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/revlon.mdx",
-              "sha256": "64b7b4ba950bd4cdbef1145a256c629eec9f86bf03ba127a89a4c96f377de21a",
+              "sha256": "0330b551f542eff5e57abe2cef7711efaf0ddec6ccf35f054b1b290e54216e2b",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4376,7 +4376,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/revlon.mdx",
-              "sha256": "64b7b4ba950bd4cdbef1145a256c629eec9f86bf03ba127a89a4c96f377de21a",
+              "sha256": "0330b551f542eff5e57abe2cef7711efaf0ddec6ccf35f054b1b290e54216e2b",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4401,7 +4401,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/revlon.mdx",
-              "sha256": "64b7b4ba950bd4cdbef1145a256c629eec9f86bf03ba127a89a4c96f377de21a",
+              "sha256": "0330b551f542eff5e57abe2cef7711efaf0ddec6ccf35f054b1b290e54216e2b",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4426,7 +4426,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/revlon.mdx",
-              "sha256": "64b7b4ba950bd4cdbef1145a256c629eec9f86bf03ba127a89a4c96f377de21a",
+              "sha256": "0330b551f542eff5e57abe2cef7711efaf0ddec6ccf35f054b1b290e54216e2b",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4603,7 +4603,7 @@
     },
     "/reviews/shark/": {
       "source": "deliverables/drafts/shark.mdx",
-      "source_sha256": "739d554c87eebb816e93e19bbdd6b04802b81cb561e74cb3f05992d3b79a2331",
+      "source_sha256": "50d42c2c0e9ca391265adf7577d555371773ff4ae0a6bd385cee8d8dfcf93f0c",
       "questions": [
         {
           "question": "Is the Shark hair dryer as good as Dyson?",
@@ -4613,7 +4613,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/shark.mdx",
-              "sha256": "739d554c87eebb816e93e19bbdd6b04802b81cb561e74cb3f05992d3b79a2331",
+              "sha256": "50d42c2c0e9ca391265adf7577d555371773ff4ae0a6bd385cee8d8dfcf93f0c",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4638,7 +4638,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/shark.mdx",
-              "sha256": "739d554c87eebb816e93e19bbdd6b04802b81cb561e74cb3f05992d3b79a2331",
+              "sha256": "50d42c2c0e9ca391265adf7577d555371773ff4ae0a6bd385cee8d8dfcf93f0c",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4663,7 +4663,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/shark.mdx",
-              "sha256": "739d554c87eebb816e93e19bbdd6b04802b81cb561e74cb3f05992d3b79a2331",
+              "sha256": "50d42c2c0e9ca391265adf7577d555371773ff4ae0a6bd385cee8d8dfcf93f0c",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4688,7 +4688,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/shark.mdx",
-              "sha256": "739d554c87eebb816e93e19bbdd6b04802b81cb561e74cb3f05992d3b79a2331",
+              "sha256": "50d42c2c0e9ca391265adf7577d555371773ff4ae0a6bd385cee8d8dfcf93f0c",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4713,7 +4713,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/shark.mdx",
-              "sha256": "739d554c87eebb816e93e19bbdd6b04802b81cb561e74cb3f05992d3b79a2331",
+              "sha256": "50d42c2c0e9ca391265adf7577d555371773ff4ae0a6bd385cee8d8dfcf93f0c",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4738,7 +4738,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/shark.mdx",
-              "sha256": "739d554c87eebb816e93e19bbdd6b04802b81cb561e74cb3f05992d3b79a2331",
+              "sha256": "50d42c2c0e9ca391265adf7577d555371773ff4ae0a6bd385cee8d8dfcf93f0c",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4759,7 +4759,7 @@
     },
     "/reviews/slopehill/": {
       "source": "deliverables/drafts/slopehill.mdx",
-      "source_sha256": "874501d9dc6724a11e64f4ce509643d210bcba4931be87c87c253dff3e10e204",
+      "source_sha256": "67fddf731576ca9e9656f15264c4c75b46b322a985f835fedddf65fe9c450136",
       "questions": [
         {
           "question": "What should I check when buying the Slopehill 1902 Ionic?",
@@ -4769,7 +4769,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/slopehill.mdx",
-              "sha256": "874501d9dc6724a11e64f4ce509643d210bcba4931be87c87c253dff3e10e204",
+              "sha256": "67fddf731576ca9e9656f15264c4c75b46b322a985f835fedddf65fe9c450136",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4794,7 +4794,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/slopehill.mdx",
-              "sha256": "874501d9dc6724a11e64f4ce509643d210bcba4931be87c87c253dff3e10e204",
+              "sha256": "67fddf731576ca9e9656f15264c4c75b46b322a985f835fedddf65fe9c450136",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4819,7 +4819,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/slopehill.mdx",
-              "sha256": "874501d9dc6724a11e64f4ce509643d210bcba4931be87c87c253dff3e10e204",
+              "sha256": "67fddf731576ca9e9656f15264c4c75b46b322a985f835fedddf65fe9c450136",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4844,7 +4844,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/slopehill.mdx",
-              "sha256": "874501d9dc6724a11e64f4ce509643d210bcba4931be87c87c253dff3e10e204",
+              "sha256": "67fddf731576ca9e9656f15264c4c75b46b322a985f835fedddf65fe9c450136",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4869,7 +4869,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/slopehill.mdx",
-              "sha256": "874501d9dc6724a11e64f4ce509643d210bcba4931be87c87c253dff3e10e204",
+              "sha256": "67fddf731576ca9e9656f15264c4c75b46b322a985f835fedddf65fe9c450136",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -4894,7 +4894,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/slopehill.mdx",
-              "sha256": "874501d9dc6724a11e64f4ce509643d210bcba4931be87c87c253dff3e10e204",
+              "sha256": "67fddf731576ca9e9656f15264c4c75b46b322a985f835fedddf65fe9c450136",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5011,7 +5011,7 @@
     },
     "/hair-types/thick-hair/": {
       "source": "deliverables/drafts/thick-hair.mdx",
-      "source_sha256": "254842e8778624e365d7bce4d6415303a1f7753268983cb5b996c6359a62a4a2",
+      "source_sha256": "e09cf78257993f5ccfad032e02677ef48a96463700119073af2727611c5daff2",
       "questions": [
         {
           "question": "What is the best hair dryer for thick hair?",
@@ -5021,7 +5021,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/thick-hair.mdx",
-              "sha256": "254842e8778624e365d7bce4d6415303a1f7753268983cb5b996c6359a62a4a2",
+              "sha256": "e09cf78257993f5ccfad032e02677ef48a96463700119073af2727611c5daff2",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5046,7 +5046,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/thick-hair.mdx",
-              "sha256": "254842e8778624e365d7bce4d6415303a1f7753268983cb5b996c6359a62a4a2",
+              "sha256": "e09cf78257993f5ccfad032e02677ef48a96463700119073af2727611c5daff2",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5071,7 +5071,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/thick-hair.mdx",
-              "sha256": "254842e8778624e365d7bce4d6415303a1f7753268983cb5b996c6359a62a4a2",
+              "sha256": "e09cf78257993f5ccfad032e02677ef48a96463700119073af2727611c5daff2",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5096,7 +5096,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/thick-hair.mdx",
-              "sha256": "254842e8778624e365d7bce4d6415303a1f7753268983cb5b996c6359a62a4a2",
+              "sha256": "e09cf78257993f5ccfad032e02677ef48a96463700119073af2727611c5daff2",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5121,7 +5121,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/thick-hair.mdx",
-              "sha256": "254842e8778624e365d7bce4d6415303a1f7753268983cb5b996c6359a62a4a2",
+              "sha256": "e09cf78257993f5ccfad032e02677ef48a96463700119073af2727611c5daff2",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5146,7 +5146,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/thick-hair.mdx",
-              "sha256": "254842e8778624e365d7bce4d6415303a1f7753268983cb5b996c6359a62a4a2",
+              "sha256": "e09cf78257993f5ccfad032e02677ef48a96463700119073af2727611c5daff2",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5167,7 +5167,7 @@
     },
     "/hair-types/travel-hair-dryer/": {
       "source": "deliverables/drafts/travel-hair-dryer.mdx",
-      "source_sha256": "afac6d03642bc3430c8bf18d1101f7faee89c038e1ab7299573dfdcd70395426",
+      "source_sha256": "6b6edc248e36ba7ca08ba5f5806b4ec19e6ff219e4de65d0f98bbffa3f297150",
       "questions": [
         {
           "question": "Can I use my Canadian hair dryer in Europe?",
@@ -5177,7 +5177,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/travel-hair-dryer.mdx",
-              "sha256": "afac6d03642bc3430c8bf18d1101f7faee89c038e1ab7299573dfdcd70395426",
+              "sha256": "6b6edc248e36ba7ca08ba5f5806b4ec19e6ff219e4de65d0f98bbffa3f297150",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5202,7 +5202,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/travel-hair-dryer.mdx",
-              "sha256": "afac6d03642bc3430c8bf18d1101f7faee89c038e1ab7299573dfdcd70395426",
+              "sha256": "6b6edc248e36ba7ca08ba5f5806b4ec19e6ff219e4de65d0f98bbffa3f297150",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5227,7 +5227,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/travel-hair-dryer.mdx",
-              "sha256": "afac6d03642bc3430c8bf18d1101f7faee89c038e1ab7299573dfdcd70395426",
+              "sha256": "6b6edc248e36ba7ca08ba5f5806b4ec19e6ff219e4de65d0f98bbffa3f297150",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5252,7 +5252,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/travel-hair-dryer.mdx",
-              "sha256": "afac6d03642bc3430c8bf18d1101f7faee89c038e1ab7299573dfdcd70395426",
+              "sha256": "6b6edc248e36ba7ca08ba5f5806b4ec19e6ff219e4de65d0f98bbffa3f297150",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5277,7 +5277,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/travel-hair-dryer.mdx",
-              "sha256": "afac6d03642bc3430c8bf18d1101f7faee89c038e1ab7299573dfdcd70395426",
+              "sha256": "6b6edc248e36ba7ca08ba5f5806b4ec19e6ff219e4de65d0f98bbffa3f297150",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5302,7 +5302,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/travel-hair-dryer.mdx",
-              "sha256": "afac6d03642bc3430c8bf18d1101f7faee89c038e1ab7299573dfdcd70395426",
+              "sha256": "6b6edc248e36ba7ca08ba5f5806b4ec19e6ff219e4de65d0f98bbffa3f297150",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5323,7 +5323,7 @@
     },
     "/best-hair-dryers/under-150/": {
       "source": "deliverables/drafts/under-150.mdx",
-      "source_sha256": "49d8517927c1a04dea9fa7f568c2fd57c95449ffef37c834c9c11054d6e26f42",
+      "source_sha256": "dae9d538165074374e53d838902477158691400a514770381d69ea114428a5ad",
       "questions": [
         {
           "question": "What is the best hair dryer under $150?",
@@ -5333,7 +5333,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/under-150.mdx",
-              "sha256": "49d8517927c1a04dea9fa7f568c2fd57c95449ffef37c834c9c11054d6e26f42",
+              "sha256": "dae9d538165074374e53d838902477158691400a514770381d69ea114428a5ad",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5358,7 +5358,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/under-150.mdx",
-              "sha256": "49d8517927c1a04dea9fa7f568c2fd57c95449ffef37c834c9c11054d6e26f42",
+              "sha256": "dae9d538165074374e53d838902477158691400a514770381d69ea114428a5ad",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5383,7 +5383,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/under-150.mdx",
-              "sha256": "49d8517927c1a04dea9fa7f568c2fd57c95449ffef37c834c9c11054d6e26f42",
+              "sha256": "dae9d538165074374e53d838902477158691400a514770381d69ea114428a5ad",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5408,7 +5408,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/under-150.mdx",
-              "sha256": "49d8517927c1a04dea9fa7f568c2fd57c95449ffef37c834c9c11054d6e26f42",
+              "sha256": "dae9d538165074374e53d838902477158691400a514770381d69ea114428a5ad",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5433,7 +5433,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/under-150.mdx",
-              "sha256": "49d8517927c1a04dea9fa7f568c2fd57c95449ffef37c834c9c11054d6e26f42",
+              "sha256": "dae9d538165074374e53d838902477158691400a514770381d69ea114428a5ad",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5458,7 +5458,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/under-150.mdx",
-              "sha256": "49d8517927c1a04dea9fa7f568c2fd57c95449ffef37c834c9c11054d6e26f42",
+              "sha256": "dae9d538165074374e53d838902477158691400a514770381d69ea114428a5ad",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5479,7 +5479,7 @@
     },
     "/reviews/wavytalk/": {
       "source": "deliverables/drafts/wavytalk.mdx",
-      "source_sha256": "00d565629532946aa6751f8f569af22a25e7ff5033f1f1f347300429fb47ffc5",
+      "source_sha256": "3e792df26dc7f0e565165c630c38716b7c0420ac5ab5db0d51aa7dc5873473c1",
       "questions": [
         {
           "question": "What does the Wavytalk 1875W listing data show?",
@@ -5489,7 +5489,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/wavytalk.mdx",
-              "sha256": "00d565629532946aa6751f8f569af22a25e7ff5033f1f1f347300429fb47ffc5",
+              "sha256": "3e792df26dc7f0e565165c630c38716b7c0420ac5ab5db0d51aa7dc5873473c1",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5514,7 +5514,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/wavytalk.mdx",
-              "sha256": "00d565629532946aa6751f8f569af22a25e7ff5033f1f1f347300429fb47ffc5",
+              "sha256": "3e792df26dc7f0e565165c630c38716b7c0420ac5ab5db0d51aa7dc5873473c1",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5539,7 +5539,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/wavytalk.mdx",
-              "sha256": "00d565629532946aa6751f8f569af22a25e7ff5033f1f1f347300429fb47ffc5",
+              "sha256": "3e792df26dc7f0e565165c630c38716b7c0420ac5ab5db0d51aa7dc5873473c1",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5564,7 +5564,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/wavytalk.mdx",
-              "sha256": "00d565629532946aa6751f8f569af22a25e7ff5033f1f1f347300429fb47ffc5",
+              "sha256": "3e792df26dc7f0e565165c630c38716b7c0420ac5ab5db0d51aa7dc5873473c1",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5589,7 +5589,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/wavytalk.mdx",
-              "sha256": "00d565629532946aa6751f8f569af22a25e7ff5033f1f1f347300429fb47ffc5",
+              "sha256": "3e792df26dc7f0e565165c630c38716b7c0420ac5ab5db0d51aa7dc5873473c1",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5614,7 +5614,7 @@
           "evidence": [
             {
               "path": "deliverables/drafts/wavytalk.mdx",
-              "sha256": "00d565629532946aa6751f8f569af22a25e7ff5033f1f1f347300429fb47ffc5",
+              "sha256": "3e792df26dc7f0e565165c630c38716b7c0420ac5ab5db0d51aa7dc5873473c1",
               "role": "existing article and its published FAQ answers"
             },
             {
@@ -5633,5 +5633,10 @@
         }
       ]
     }
+  },
+  "maintenance": {
+    "date": "2026-12-18",
+    "authorization": "用户确认 reports/project-skill-audit-2026-12-18.md 七项整改",
+    "scope": "Approved historical-data wording and group/model boundaries; same questions and legacy evidence. Not fresh factual verification."
   }
 }

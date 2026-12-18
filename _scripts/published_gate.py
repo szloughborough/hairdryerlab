@@ -43,6 +43,8 @@ def inspect(root):
             for row in dimensions:
                 matrix.append({'page':page,'dimension':row.dt.get_text(' ',strip=True),'status':row.dd.get_text(' ',strip=True),'section':row.a.get('href') if row.a else '', 'bench_measurement':'Not completed'})
         article=soup.select_one('.article-body')
+        for paragraph in soup.select('.article-body p'):
+            if paragraph.get_text().lstrip().startswith('| **'):error(page,'orphan-table-row','table data rendered as paragraph')
         expected_faq=visible_faq(soup)
         actual=[]
         for script in soup.select('script[type="application/ld+json"]'):
@@ -54,6 +56,9 @@ def inspect(root):
                     actual.extend({'q':normalized(q['name']),'a':normalized(q['acceptedAnswer']['text'])} for q in node['mainEntity'])
                 def forbidden(value):
                     if isinstance(value,dict):
+                        if value.get('@type')=='Product':
+                            counts['product_entities']+=1
+                            if not isinstance(value.get('image'),str) or not value['image'].startswith('https://'):error(page,'product-image','absolute own image required')
                         if value.get('@type') in ['Offer','AggregateRating'] or 'aggregateRating' in value:error(page,'commercial-schema','unsupported offer/rating')
                         for v in value.values():forbidden(v)
                     elif isinstance(value,list):
@@ -61,11 +66,20 @@ def inspect(root):
                 forbidden(node)
         if actual!=expected_faq:error(page,'faq-visible-identity','questions or answers differ')
         counts['faq_questions']+=len(actual)
+        if soup.select_one('.article-body') and page not in ['404.html']:
+            all_types=[n.get('@type') for script in soup.select('script[type="application/ld+json"]') for n in json.loads(script.get_text()).get('@graph',[])]
+            if soup.select_one('.product-roster') and not any(t in ['Article','HowTo'] for t in all_types):error(page,'article-schema','commercial editorial page lacks article entity')
+        if page=='guides/index.html':
+            targets=[a.get('href','') for a in soup.select('[data-directory-item] a')]
+            if len(targets)!=6 or any(not t.startswith('/guides/') or t=='/guides/' for t in targets):error(page,'guide-directory',targets)
         if article and len(expected_faq)<5:error(page,'faq-count','published content requires >=5; no filler generation')
         for link in soup.select('a[href]'):
             href=link['href']; rel=link.get('rel',[])
             if 'sponsored' in rel:
                 counts['affiliate_links']+=1
+                action=link.find_parent(attrs={'data-affiliate-action':True})
+                note=action.select_one('[data-commission-disclosure]') if action else None
+                if not note or 'commission' not in note.get_text().lower() or note.find_parent('details') and not link.find_parent('details'):error(page,'nearby-disclosure',href)
                 if not link.has_attr('data-affiliate-link') or not link.get('data-placement') or not link.get('data-asin') or link.get('data-asin')=='unspecified':error(page,'affiliate-attribution',href)
                 if 'nofollow' not in rel or 'noopener' not in rel or link.get('target')!='_blank':error(page,'affiliate-attributes',href)
             url=urlsplit(urljoin(expected,href))

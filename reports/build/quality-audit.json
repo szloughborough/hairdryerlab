@@ -1,8 +1,8 @@
 {
   "status": "passed",
-  "artifact_sha256": "9793658174896e42c4f82e5d6e4cd91964a7e621c855b9ae82d35d629077eb72",
-  "config_sha256": "e0c88c9dc278a337de53407c3de087e9560ace96b9c27057875f331ad2e4ffa4",
-  "heading_plan_sha256": "e2fbacffae37e747575ba333de6a4ecec86803c3c9ae57c40d076e7baa0df1e6",
+  "artifact_sha256": "d6dc4bef3326ae3787d05ac3f92c7039c2364e1b5e7f98390ef872395775636b",
+  "config_sha256": "01edd845de02bf4c3962fd4ca0a834d7288c4089f71b512fd1dfd7393aad1f0e",
+  "heading_plan_sha256": "738e99849ec9b97f913e376bb9aeb780976759f590ad062f01015e086f61d3d7",
   "expected_urls": [
     "https://hairdryerlab.ca/",
     "https://hairdryerlab.ca/about/",
@@ -457,7 +457,7 @@
     {
       "page": "/best-hair-dryers/",
       "rule": "description-length",
-      "characters": 143
+      "characters": 164
     },
     {
       "page": "/comparisons/",
@@ -597,7 +597,7 @@
     {
       "page": "/how-we-test/",
       "rule": "description-length",
-      "characters": 169
+      "characters": 190
     },
     {
       "page": "/guides/ionic-vs-ceramic/",
@@ -733,15 +733,15 @@
   "manual_checks": {
     "desktop": {
       "status": "passed",
-      "evidence": "screenshots/after/seo-followup-2026-12-17/capture.json"
+      "evidence": "screenshots/after/skill-compliance-2026-12-18/capture.json"
     },
     "mobile": {
       "status": "passed",
-      "evidence": "screenshots/after/seo-followup-2026-12-17/capture.json"
+      "evidence": "screenshots/after/skill-compliance-2026-12-18/capture.json"
     },
     "keyboard": {
       "status": "passed",
-      "evidence": "screenshots/after/seo-followup-2026-12-17/all-interactions.json"
+      "evidence": "screenshots/after/skill-compliance-2026-12-18/capture.json"
     }
   },
   "not_tested": [

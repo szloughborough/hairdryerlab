@@ -14,6 +14,7 @@ interface Props {
 }
 const { href, variant = 'primary', label = 'Check price', support, asin, placement = 'content' } = Astro.props;
 ---
+<div class="affiliate-action" data-affiliate-action>
 <p>
   <a
     class={variant === 'primary' ? 'cta' : 'cta cta--secondary'}
@@ -27,6 +28,8 @@ const { href, variant = 'primary', label = 'Check price', support, asin, placeme
   >{label}</a>
   {support && <span class="cta-support">{support}</span>}
 </p>
+<p class="affiliate-action__disclosure" data-commission-disclosure>We may earn a commission if you buy through this link. <a href="/affiliate-disclosure/">Disclosure</a>.</p>
+</div>
 
 <script>
   // A dedicated event separates affiliate intent from GA4's generic outbound click.

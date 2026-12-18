@@ -8,6 +8,7 @@
  *  - FAQPage 必须与可见 FAQ 逐字一致
  */
 import { SITE_URL, SITE_NAME } from '../data/site';
+import { PRODUCT_IMAGES } from '../data/products';
 
 interface Faq { q: string; a: string }
 interface Product { name: string; brand: string; priceCAD: number; rating: number; ratingCount: number; asin: string }
@@ -76,10 +77,10 @@ if (author) {
 }
 
 // 文章主体
-const isArticle = ['Article', 'ItemList', 'HowTo'].includes(schema);
+const isArticle = ['Article', 'ItemList', 'HowTo', 'Review'].includes(schema);
 if (isArticle) {
   graph.push({
-    '@type': schema === 'ItemList' ? 'Article' : schema,
+    '@type': ['ItemList', 'Review'].includes(schema) ? 'Article' : schema,
     '@id': `${canonical}#article`,
     headline: title,
     description,
@@ -107,6 +108,7 @@ if (schema === 'ItemList' && products.length) {
         name: p.name,
         brand: { '@type': 'Brand', name: p.brand },
         sku: p.asin,
+        ...(PRODUCT_IMAGES[p.asin] ? {image: new URL(PRODUCT_IMAGES[p.asin].image, SITE_URL).href} : {}),
         url: `${canonical}#${p.asin}`,
         // 注意：不输出 offers（我们不是卖家）；不输出 aggregateRating（非我方实测评分）
       },

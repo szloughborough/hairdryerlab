@@ -1,0 +1,719 @@
+[
+  {
+    "url": "/",
+    "viewport": 1440,
+    "scrollWidth": 1425,
+    "directory": [],
+    "actions": [],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/home-1440.png"
+  },
+  {
+    "url": "/",
+    "viewport": 768,
+    "scrollWidth": 753,
+    "directory": [],
+    "actions": [],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/home-768.png"
+  },
+  {
+    "url": "/",
+    "viewport": 390,
+    "scrollWidth": 375,
+    "directory": [],
+    "actions": [],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/home-390.png"
+  },
+  {
+    "url": "/guides/",
+    "viewport": 1440,
+    "scrollWidth": 1425,
+    "directory": [
+      "/guides/diffuser/",
+      "/guides/dual-voltage/",
+      "/guides/hair-dryer-care/",
+      "/guides/how-long-does-a-hair-dryer-last/",
+      "/guides/how-many-watts/",
+      "/guides/ionic-vs-ceramic/"
+    ],
+    "actions": [],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/_guides_-1440.png"
+  },
+  {
+    "url": "/guides/",
+    "viewport": 768,
+    "scrollWidth": 753,
+    "directory": [
+      "/guides/diffuser/",
+      "/guides/dual-voltage/",
+      "/guides/hair-dryer-care/",
+      "/guides/how-long-does-a-hair-dryer-last/",
+      "/guides/how-many-watts/",
+      "/guides/ionic-vs-ceramic/"
+    ],
+    "actions": [],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/_guides_-768.png"
+  },
+  {
+    "url": "/guides/",
+    "viewport": 390,
+    "scrollWidth": 375,
+    "directory": [
+      "/guides/diffuser/",
+      "/guides/dual-voltage/",
+      "/guides/hair-dryer-care/",
+      "/guides/how-long-does-a-hair-dryer-last/",
+      "/guides/how-many-watts/",
+      "/guides/ionic-vs-ceramic/"
+    ],
+    "actions": [],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/_guides_-390.png"
+  },
+  {
+    "url": "/best-hair-dryers/",
+    "viewport": 1440,
+    "scrollWidth": 1425,
+    "directory": [],
+    "actions": [
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      }
+    ],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/_best-hair-dryers_-1440.png"
+  },
+  {
+    "url": "/best-hair-dryers/",
+    "viewport": 768,
+    "scrollWidth": 753,
+    "directory": [],
+    "actions": [
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      }
+    ],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/_best-hair-dryers_-768.png"
+  },
+  {
+    "url": "/best-hair-dryers/",
+    "viewport": 390,
+    "scrollWidth": 375,
+    "directory": [],
+    "actions": [
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      }
+    ],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/_best-hair-dryers_-390.png"
+  },
+  {
+    "url": "/reviews/aina/",
+    "viewport": 1440,
+    "scrollWidth": 1425,
+    "directory": [],
+    "actions": [
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      }
+    ],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/_reviews_aina_-1440.png"
+  },
+  {
+    "url": "/reviews/aina/",
+    "viewport": 768,
+    "scrollWidth": 753,
+    "directory": [],
+    "actions": [
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      }
+    ],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/_reviews_aina_-768.png"
+  },
+  {
+    "url": "/reviews/aina/",
+    "viewport": 390,
+    "scrollWidth": 375,
+    "directory": [],
+    "actions": [
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      }
+    ],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/_reviews_aina_-390.png"
+  },
+  {
+    "url": "/hair-types/travel-hair-dryer/",
+    "viewport": 1440,
+    "scrollWidth": 1425,
+    "directory": [],
+    "actions": [
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      }
+    ],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/_hair-types_travel-hair-dryer_-1440.png"
+  },
+  {
+    "url": "/hair-types/travel-hair-dryer/",
+    "viewport": 768,
+    "scrollWidth": 753,
+    "directory": [],
+    "actions": [
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      }
+    ],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/_hair-types_travel-hair-dryer_-768.png"
+  },
+  {
+    "url": "/hair-types/travel-hair-dryer/",
+    "viewport": 390,
+    "scrollWidth": 375,
+    "directory": [],
+    "actions": [
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      }
+    ],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/_hair-types_travel-hair-dryer_-390.png"
+  },
+  {
+    "url": "/comparisons/laifen-vs-dyson/",
+    "viewport": 1440,
+    "scrollWidth": 1425,
+    "directory": [],
+    "actions": [
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      }
+    ],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/_comparisons_laifen-vs-dyson_-1440.png"
+  },
+  {
+    "url": "/comparisons/laifen-vs-dyson/",
+    "viewport": 768,
+    "scrollWidth": 753,
+    "directory": [],
+    "actions": [
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      }
+    ],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/_comparisons_laifen-vs-dyson_-768.png"
+  },
+  {
+    "url": "/comparisons/laifen-vs-dyson/",
+    "viewport": 390,
+    "scrollWidth": 375,
+    "directory": [],
+    "actions": [
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": " — we may earn a commission if you buy. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      },
+      {
+        "visible": true,
+        "note": "We may earn a commission if you buy through this link. Disclosure."
+      }
+    ],
+    "screenshot": "H:/codex/hairdryingnote/screenshots/after/skill-compliance-2026-12-18/_comparisons_laifen-vs-dyson_-390.png"
+  }
+]

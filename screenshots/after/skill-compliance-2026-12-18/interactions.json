@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Mobile menu opens",
+    "passed": true
+  },
+  {
+    "name": "Escape closes menu and returns focus",
+    "passed": true
+  },
+  {
+    "name": "Combined filters show genuine empty state",
+    "passed": true
+  },
+  {
+    "name": "Reset restores six models with visible disclosure",
+    "passed": true
+  },
+  {
+    "name": "Model detail anchor opens evidence and focuses summary",
+    "passed": true
+  },
+  {
+    "name": "Nearby disclosure link opens full disclosure",
+    "passed": true
+  },
+  {
+    "name": "Guide search empty state",
+    "passed": true
+  },
+  {
+    "name": "Guide search clear restores six real guides",
+    "passed": true
+  },
+  {
+    "name": "Detector legacy side-border selectors match no shipped nodes",
+    "passed": true
+  }
+]

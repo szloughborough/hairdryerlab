@@ -1,5 +1,9 @@
 # Project rules and resolved decisions
 
+## Approved skill-compliance maintenance — 2026-12-18
+
+User confirmed the seven items in reports/project-skill-audit-2026-12-18.md. Implement locally on codex/skill-compliance-2026-12-18 from4a58f52: nearby visible commission disclosure for every buying placement, historical-data/model-risk corrections, guide-only directory, editorial Article mapping for existing Review-type drafts, exact-model Product images, and an honest media provenance inventory. This supersedes relying on page-top disclosure alone. Preserve merchant triples, canonical URLs, keywords and raw research figures. Record scoped metadata/schema changes. Unknown media rights remain pending; do not invent authorization or silently remove existing images. Public contact-email usability and tracking deployment verification are excluded at the user's request. No deployment authorized by this confirmation.
+
 Decision date: 2026-12-14. User approved the rule-audit recommendations. Baseline: production commit `8ca58f9`; implementation branch `codex/project-rule-alignment`. This decision record was written during local validation; subsequent release authorization is recorded below.
 
 ## Authority and skills

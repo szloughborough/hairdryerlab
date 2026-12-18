@@ -22,7 +22,7 @@ Contact: https://hairdryerlab.ca/contact/
 
 ## Buying guides
 
-- [Best Hair Dryers in Canada (2026)](https://hairdryerlab.ca/best-hair-dryers/): We analysed 8,261 Canadian hair dryer reviews and current Amazon.ca listing data. Six picks from C$39 to C$160, ranked by what actually breaks.
+- [Best Hair Dryers in Canada (2026)](https://hairdryerlab.ca/best-hair-dryers/): We analysed 8,261 Canadian hair dryer reviews and Amazon.ca listing data from the 2026-10-02 snapshot. Six picks from C$39 to C$160, ranked by what actually breaks.
 - [Buying a Hair Dryer in Canada: Retailers, Voltage and Warranty](https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-canada/): Buying a hair dryer in Canada? Check retailer listings, voltage labels, warranty terms and historical prices, then explore our separate model shortlist.
 - [Best Hair Dryer with a Diffuser](https://hairdryerlab.ca/best-hair-dryers/best-hair-dryer-with-diffuser/): Which hair dryers include a diffuser in Canada, ranked across about C$26 to about C$160. Based on 8,261 reviews (93.1% verified purchases), with the attachment-security problem explained.
 - [Best Dyson Hair Dryer Alternatives in Canada (2026)](https://hairdryerlab.ca/best-hair-dryers/dyson-alternatives/): Compare Dyson hair dryer alternatives in Canada by price, attachments, voltage and warranty, with Canadian review evidence and clear limits on what we have tested.
@@ -76,7 +76,7 @@ Contact: https://hairdryerlab.ca/contact/
 - [Editorial Policy](https://hairdryerlab.ca/editorial-policy/): Hair Dryer Lab's editorial rules: how we choose what to cover, how we rank, affiliate independence, samples and sponsorship, how we use AI, and how corrections work.
 - [Hair Dryer Guides and Explainers](https://hairdryerlab.ca/guides/): Hair dryer explainers for Canadian buyers: how ionic and ceramic drying differ, what wattage actually means, how to diffuse, dual voltage, and why hair dryers break.
 - [Choose a Hair Dryer for Your Hair Type](https://hairdryerlab.ca/hair-types/): Which hair dryer suits curly, fine, thick and frizzy hair, based on 8,261 Canadian reviews. What to prioritise, what does not matter, and which models fit each hair type.
-- [How We Test and Research Hair Dryers](https://hairdryerlab.ca/how-we-test/): Our method: we analyse thousands of verified Canadian hair dryer reviews and current Amazon.ca listing data. Here is exactly what we measure, what we don't yet, and why.
+- [How We Test and Research Hair Dryers](https://hairdryerlab.ca/how-we-test/): Our method: we analyse thousands of verified Canadian hair dryer reviews and Amazon.ca listing data from the 2026-10-02 snapshot. Here is exactly what we measure, what we don't yet, and why.
 - [Privacy Policy](https://hairdryerlab.ca/privacy-policy/): What Hair Dryer Lab collects, why, how long we keep it, who processes it, how affiliate links work, and how to exercise your privacy rights in Canada.
 - [Hair Dryer Reviews by Brand](https://hairdryerlab.ca/reviews/): All Hair Dryer Lab model reviews: Laifen, Dreame, Slopehill, Shark, Conair and Dyson, with the Canadian price, rating and reliability evidence for each.
 - [Terms of Use](https://hairdryerlab.ca/terms/): The terms governing use of hairdryerlab.ca: what this site is, accuracy limits, external retailer responsibility, intellectual property, liability and applicable law.

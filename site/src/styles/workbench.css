@@ -383,3 +383,7 @@ td strong {color:inherit}
 .final-faq{margin-top:48px;padding-top:24px;border-top:2px solid var(--ink)}
 .canada-purchase-checks{margin:24px 0 32px}.canada-purchase-checks>h2{max-width:32ch;font-size:28px;line-height:1.2}.canada-purchase-checks dl>div{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,2fr);gap:24px;border-bottom:1px solid var(--line);padding:16px 0}.canada-purchase-checks dt{font-weight:600}.canada-purchase-checks dd{margin:0;max-width:60ch}
 @media(max-width:760px){.canada-purchase-checks>h2{font-size:24px}.canada-purchase-checks dl>div{grid-template-columns:1fr;gap:8px}}
+/* Buying relationships stay visible at the action, including filtered rows. */
+.affiliate-action__disclosure {font-size:13px;line-height:1.5;color:var(--text, #222B28);margin:8px 0 0;max-width:42ch;}
+.affiliate-inline__disclosure {font-size:.88em;line-height:1.5;}
+.affiliate-action__disclosure a,.affiliate-inline__disclosure a {text-decoration:underline;text-underline-offset:.18em;}

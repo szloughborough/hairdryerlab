@@ -1,0 +1,543 @@
+{
+  "date": "2026-12-18",
+  "status": "evidence_pending_not_authorization",
+  "policy": "Inventory only; source URL is not license. No permissions inferred from existing use. Existing assets retained under approved audit scope; obtain evidence before declaring release readiness.",
+  "items": [
+    {
+      "id": "media-6cd526c03e59",
+      "path": "/brand/logo-lockup.png",
+      "source_url": null,
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "logo",
+      "used_on": [
+        "/404.html",
+        "/",
+        "/about/",
+        "/affiliate-disclosure/",
+        "/best-hair-dryers/",
+        "/comparisons/",
+        "/contact/",
+        "/editorial-policy/",
+        "/guides/",
+        "/hair-types/",
+        "/how-we-test/",
+        "/privacy-policy/",
+        "/reviews/",
+        "/terms/",
+        "/reviews/aina/",
+        "/reviews/conair/",
+        "/reviews/dreame/",
+        "/reviews/dyson/",
+        "/reviews/laifen/",
+        "/reviews/remington/",
+        "/reviews/revlon/",
+        "/reviews/shark/",
+        "/reviews/slopehill/",
+        "/reviews/wavytalk/",
+        "/hair-types/curly-hair/",
+        "/hair-types/damaged-hair/",
+        "/hair-types/fine-hair/",
+        "/hair-types/frizzy-hair/",
+        "/hair-types/quiet-hair-dryer/",
+        "/hair-types/thick-hair/",
+        "/hair-types/travel-hair-dryer/",
+        "/guides/diffuser/",
+        "/guides/dual-voltage/",
+        "/guides/hair-dryer-care/",
+        "/guides/how-long-does-a-hair-dryer-last/",
+        "/guides/how-many-watts/",
+        "/guides/ionic-vs-ceramic/",
+        "/comparisons/laifen-vs-dyson/",
+        "/comparisons/shark-vs-dyson/",
+        "/best-hair-dryers/best-hair-dryer-canada/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/best-hair-dryers/fast-drying/",
+        "/best-hair-dryers/under-150/",
+        "/authors/hair-dryer-lab-editorial/"
+      ],
+      "file_sha256": "270ae526ce716743c39dd6ecfc801ec7419e4812745b2cc229775713b9d6e951"
+    },
+    {
+      "id": "media-8b4a88717b38",
+      "path": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US600_.jpg",
+      "source_url": "https://m.media-amazon.com/images/I/41v5yqhOsNL._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/",
+        "/best-hair-dryers/",
+        "/best-hair-dryers/",
+        "/reviews/slopehill/",
+        "/reviews/slopehill/",
+        "/hair-types/curly-hair/",
+        "/hair-types/curly-hair/",
+        "/hair-types/quiet-hair-dryer/",
+        "/hair-types/quiet-hair-dryer/",
+        "/best-hair-dryers/best-hair-dryer-canada/",
+        "/best-hair-dryers/best-hair-dryer-canada/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/best-hair-dryers/dyson-alternatives/"
+      ]
+    },
+    {
+      "id": "media-f0287598c7dc",
+      "path": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+      "source_url": "https://m.media-amazon.com/images/I/31Nr35JXX7L._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/",
+        "/best-hair-dryers/",
+        "/best-hair-dryers/",
+        "/reviews/laifen/",
+        "/reviews/laifen/",
+        "/hair-types/damaged-hair/",
+        "/hair-types/damaged-hair/",
+        "/hair-types/fine-hair/",
+        "/hair-types/fine-hair/",
+        "/hair-types/frizzy-hair/",
+        "/hair-types/frizzy-hair/",
+        "/hair-types/quiet-hair-dryer/",
+        "/hair-types/quiet-hair-dryer/",
+        "/comparisons/laifen-vs-dyson/",
+        "/comparisons/laifen-vs-dyson/",
+        "/best-hair-dryers/best-hair-dryer-canada/",
+        "/best-hair-dryers/best-hair-dryer-canada/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/best-hair-dryers/fast-drying/",
+        "/best-hair-dryers/fast-drying/",
+        "/best-hair-dryers/under-150/",
+        "/best-hair-dryers/under-150/"
+      ]
+    },
+    {
+      "id": "media-d9636c82561e",
+      "path": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US600_.jpg",
+      "source_url": "https://m.media-amazon.com/images/I/41TFuIwjFiL._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/",
+        "/best-hair-dryers/",
+        "/best-hair-dryers/",
+        "/reviews/dreame/",
+        "/reviews/dreame/",
+        "/hair-types/curly-hair/",
+        "/hair-types/curly-hair/",
+        "/hair-types/damaged-hair/",
+        "/hair-types/damaged-hair/",
+        "/hair-types/quiet-hair-dryer/",
+        "/hair-types/quiet-hair-dryer/",
+        "/hair-types/travel-hair-dryer/",
+        "/hair-types/travel-hair-dryer/",
+        "/best-hair-dryers/best-hair-dryer-canada/",
+        "/best-hair-dryers/best-hair-dryer-canada/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/best-hair-dryers/fast-drying/",
+        "/best-hair-dryers/fast-drying/"
+      ]
+    },
+    {
+      "id": "media-3c93e20a56d6",
+      "path": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US600_.jpg",
+      "source_url": "https://m.media-amazon.com/images/I/31XSIqtJQ+L._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/",
+        "/reviews/laifen/",
+        "/reviews/laifen/",
+        "/hair-types/thick-hair/",
+        "/hair-types/thick-hair/",
+        "/comparisons/laifen-vs-dyson/",
+        "/comparisons/laifen-vs-dyson/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/best-hair-dryers/fast-drying/",
+        "/best-hair-dryers/fast-drying/",
+        "/best-hair-dryers/under-150/",
+        "/best-hair-dryers/under-150/"
+      ]
+    },
+    {
+      "id": "media-7105643507fd",
+      "path": "https://images-na.ssl-images-amazon.com/images/I/61K2CN-F2iL._AC_US600_.jpg",
+      "source_url": "https://images-na.ssl-images-amazon.com/images/I/61K2CN-F2iL._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/",
+        "/reviews/wavytalk/",
+        "/reviews/wavytalk/",
+        "/hair-types/curly-hair/",
+        "/hair-types/curly-hair/",
+        "/hair-types/frizzy-hair/",
+        "/hair-types/frizzy-hair/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/best-hair-dryers/dyson-alternatives/",
+        "/best-hair-dryers/dyson-alternatives/"
+      ]
+    },
+    {
+      "id": "media-ede300a0318a",
+      "path": "https://images-na.ssl-images-amazon.com/images/I/413UbvFqxSL._AC_US600_.jpg",
+      "source_url": "https://images-na.ssl-images-amazon.com/images/I/413UbvFqxSL._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/best-hair-dryers/",
+        "/best-hair-dryers/",
+        "/reviews/conair/",
+        "/reviews/conair/",
+        "/hair-types/fine-hair/",
+        "/hair-types/fine-hair/"
+      ]
+    },
+    {
+      "id": "media-a028339f5491",
+      "path": "https://m.media-amazon.com/images/I/41bFvHSw1cL._AC_US600_.jpg",
+      "source_url": "https://m.media-amazon.com/images/I/41bFvHSw1cL._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/reviews/aina/",
+        "/reviews/aina/",
+        "/hair-types/frizzy-hair/",
+        "/hair-types/frizzy-hair/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/"
+      ]
+    },
+    {
+      "id": "media-85981048af39",
+      "path": "https://images-na.ssl-images-amazon.com/images/I/51k2g057h5L._AC_US600_.jpg",
+      "source_url": "https://images-na.ssl-images-amazon.com/images/I/51k2g057h5L._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/reviews/conair/",
+        "/reviews/conair/",
+        "/hair-types/quiet-hair-dryer/",
+        "/hair-types/quiet-hair-dryer/",
+        "/best-hair-dryers/best-hair-dryer-canada/",
+        "/best-hair-dryers/best-hair-dryer-canada/"
+      ]
+    },
+    {
+      "id": "media-c56feb846b65",
+      "path": "https://m.media-amazon.com/images/I/31VRnkeS1ML._AC_US600_.jpg",
+      "source_url": "https://m.media-amazon.com/images/I/31VRnkeS1ML._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/reviews/conair/",
+        "/reviews/conair/",
+        "/hair-types/travel-hair-dryer/",
+        "/hair-types/travel-hair-dryer/",
+        "/best-hair-dryers/under-150/",
+        "/best-hair-dryers/under-150/"
+      ]
+    },
+    {
+      "id": "media-fe27625e29e9",
+      "path": "https://m.media-amazon.com/images/I/21xKwL1kaCL._SX600_SY600_CR,0,0,600,600_.jpg",
+      "source_url": "https://m.media-amazon.com/images/I/21xKwL1kaCL._SX600_SY600_CR,0,0,600,600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/reviews/dyson/",
+        "/reviews/dyson/",
+        "/hair-types/thick-hair/",
+        "/hair-types/thick-hair/",
+        "/hair-types/travel-hair-dryer/",
+        "/hair-types/travel-hair-dryer/",
+        "/comparisons/laifen-vs-dyson/",
+        "/comparisons/laifen-vs-dyson/",
+        "/comparisons/shark-vs-dyson/",
+        "/comparisons/shark-vs-dyson/"
+      ]
+    },
+    {
+      "id": "media-784b4e9eae0d",
+      "path": "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US600_.jpg",
+      "source_url": "https://m.media-amazon.com/images/I/31h2pGOqiAL._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/reviews/dyson/",
+        "/reviews/dyson/",
+        "/hair-types/damaged-hair/",
+        "/hair-types/damaged-hair/",
+        "/hair-types/fine-hair/",
+        "/hair-types/fine-hair/",
+        "/hair-types/frizzy-hair/",
+        "/hair-types/frizzy-hair/",
+        "/comparisons/laifen-vs-dyson/",
+        "/comparisons/laifen-vs-dyson/",
+        "/comparisons/shark-vs-dyson/",
+        "/comparisons/shark-vs-dyson/"
+      ]
+    },
+    {
+      "id": "media-9a24b9d38bb8",
+      "path": "https://images-na.ssl-images-amazon.com/images/I/61sVMjRFaUL._AC_US600_.jpg",
+      "source_url": "https://images-na.ssl-images-amazon.com/images/I/61sVMjRFaUL._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/reviews/laifen/",
+        "/reviews/laifen/",
+        "/hair-types/curly-hair/",
+        "/hair-types/curly-hair/",
+        "/hair-types/quiet-hair-dryer/",
+        "/hair-types/quiet-hair-dryer/",
+        "/hair-types/thick-hair/",
+        "/hair-types/thick-hair/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/best-hair-dryers/fast-drying/",
+        "/best-hair-dryers/fast-drying/"
+      ]
+    },
+    {
+      "id": "media-ad61360cffcc",
+      "path": "https://images-na.ssl-images-amazon.com/images/I/51c-rKLj81L._AC_US600_.jpg",
+      "source_url": "https://images-na.ssl-images-amazon.com/images/I/51c-rKLj81L._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/reviews/laifen/",
+        "/reviews/laifen/",
+        "/hair-types/curly-hair/",
+        "/hair-types/curly-hair/",
+        "/hair-types/damaged-hair/",
+        "/hair-types/damaged-hair/",
+        "/hair-types/fine-hair/",
+        "/hair-types/fine-hair/",
+        "/hair-types/frizzy-hair/",
+        "/hair-types/frizzy-hair/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/best-hair-dryers/under-150/",
+        "/best-hair-dryers/under-150/"
+      ]
+    },
+    {
+      "id": "media-dff521d48c28",
+      "path": "https://m.media-amazon.com/images/I/21hmTJO91UL._AC_US600_.jpg",
+      "source_url": "https://m.media-amazon.com/images/I/21hmTJO91UL._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/reviews/laifen/",
+        "/reviews/laifen/"
+      ]
+    },
+    {
+      "id": "media-90f08b292e4c",
+      "path": "https://m.media-amazon.com/images/I/318faSLIFeL._AC_US600_.jpg",
+      "source_url": "https://m.media-amazon.com/images/I/318faSLIFeL._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/reviews/laifen/",
+        "/reviews/laifen/"
+      ]
+    },
+    {
+      "id": "media-5d5f7d9b39b9",
+      "path": "https://images-na.ssl-images-amazon.com/images/I/711ugJ+ad4L._AC_US600_.jpg",
+      "source_url": "https://images-na.ssl-images-amazon.com/images/I/711ugJ+ad4L._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/reviews/remington/",
+        "/reviews/remington/"
+      ]
+    },
+    {
+      "id": "media-72dea1c90997",
+      "path": "https://images-na.ssl-images-amazon.com/images/I/81nzbBp2pkL._AC_US600_.jpg",
+      "source_url": "https://images-na.ssl-images-amazon.com/images/I/81nzbBp2pkL._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/reviews/remington/",
+        "/reviews/remington/"
+      ]
+    },
+    {
+      "id": "media-d63b413cd782",
+      "path": "https://images-na.ssl-images-amazon.com/images/I/61prMMOC-QL._AC_US600_.jpg",
+      "source_url": "https://images-na.ssl-images-amazon.com/images/I/61prMMOC-QL._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/reviews/revlon/",
+        "/reviews/revlon/",
+        "/hair-types/travel-hair-dryer/",
+        "/hair-types/travel-hair-dryer/"
+      ]
+    },
+    {
+      "id": "media-8998a2a44416",
+      "path": "https://images-na.ssl-images-amazon.com/images/I/51LP6S9RJ9L._AC_US600_.jpg",
+      "source_url": "https://images-na.ssl-images-amazon.com/images/I/51LP6S9RJ9L._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/reviews/shark/",
+        "/reviews/shark/",
+        "/hair-types/damaged-hair/",
+        "/hair-types/damaged-hair/",
+        "/hair-types/fine-hair/",
+        "/hair-types/fine-hair/",
+        "/hair-types/thick-hair/",
+        "/hair-types/thick-hair/",
+        "/comparisons/shark-vs-dyson/",
+        "/comparisons/shark-vs-dyson/",
+        "/best-hair-dryers/fast-drying/",
+        "/best-hair-dryers/fast-drying/"
+      ]
+    },
+    {
+      "id": "media-32accabb1c4b",
+      "path": "https://images-na.ssl-images-amazon.com/images/I/71RRkmjGoEL._AC_US600_.jpg",
+      "source_url": "https://images-na.ssl-images-amazon.com/images/I/71RRkmjGoEL._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/reviews/slopehill/",
+        "/reviews/slopehill/",
+        "/hair-types/thick-hair/",
+        "/hair-types/thick-hair/",
+        "/best-hair-dryers/fast-drying/",
+        "/best-hair-dryers/fast-drying/",
+        "/best-hair-dryers/under-150/",
+        "/best-hair-dryers/under-150/"
+      ]
+    },
+    {
+      "id": "media-943fb10b6ad4",
+      "path": "https://m.media-amazon.com/images/I/41ZVjpENpKL._AC_US600_.jpg",
+      "source_url": "https://m.media-amazon.com/images/I/41ZVjpENpKL._AC_US600_.jpg",
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "product",
+      "used_on": [
+        "/reviews/slopehill/",
+        "/reviews/slopehill/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/best-hair-dryers/best-hair-dryer-with-diffuser/",
+        "/best-hair-dryers/under-150/",
+        "/best-hair-dryers/under-150/"
+      ]
+    },
+    {
+      "id": "media-a10c9911bb69",
+      "path": "/brand/apple-touch-icon.png",
+      "source_url": null,
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "logo",
+      "used_on": [],
+      "shipping_status": "local asset included in static export; usage may be metadata or browser icon",
+      "file_sha256": "e22ddd3866b9589ba0c03226049a3693bb254724fafb2e6a5740b2b6303af386"
+    },
+    {
+      "id": "media-6bda04cd29d1",
+      "path": "/brand/favicon-192.png",
+      "source_url": null,
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "logo",
+      "used_on": [],
+      "shipping_status": "local asset included in static export; usage may be metadata or browser icon",
+      "file_sha256": "59b934e2d7f686f44f52655da30fff411380dd32a5ab596f93bf05b5574c0c51"
+    },
+    {
+      "id": "media-67e0637c994b",
+      "path": "/brand/favicon-32.png",
+      "source_url": null,
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "logo",
+      "used_on": [],
+      "shipping_status": "local asset included in static export; usage may be metadata or browser icon",
+      "file_sha256": "1c6929b85714deb97928b79121fa3e985cff4d42dee1af5bf59731ab5838ca05"
+    },
+    {
+      "id": "media-160641b3f4ee",
+      "path": "/brand/favicon-512.png",
+      "source_url": null,
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "logo",
+      "used_on": [],
+      "shipping_status": "local asset included in static export; usage may be metadata or browser icon",
+      "file_sha256": "b17f2cbe504193282e217c3b86349e53c25ed9dca7f5cff09e19339c53760481"
+    },
+    {
+      "id": "media-4cb1fa630d57",
+      "path": "/brand/favicon.ico",
+      "source_url": null,
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "logo",
+      "used_on": [],
+      "shipping_status": "local asset included in static export; usage may be metadata or browser icon",
+      "file_sha256": "5bdc0840cb27706217b86df3090abd09990c77f25046b0cd378f3cb7c0d88e02"
+    },
+    {
+      "id": "media-d336739b971a",
+      "path": "/brand/logo-mark.png",
+      "source_url": null,
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "logo",
+      "used_on": [],
+      "shipping_status": "local asset included in static export; usage may be metadata or browser icon",
+      "file_sha256": "b65e219f9b99b5e30717e8bcac312c1986295fea36ac0c43bd8fa28ab3310a5c"
+    },
+    {
+      "id": "media-34eb33fc2e3c",
+      "path": "/brand/og-default.png",
+      "source_url": null,
+      "license_basis": null,
+      "review_status": "pending_documentary_evidence",
+      "kind": "social",
+      "used_on": [],
+      "shipping_status": "local asset included in static export; usage may be metadata or browser icon",
+      "file_sha256": "94f51edd6561e50ad718abcb7dba143aa3e8813417b87671aaa60e2408053a33"
+    }
+  ]
+}

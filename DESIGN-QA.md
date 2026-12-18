@@ -72,3 +72,17 @@ Everything below is historical and does not validate this artifact.
 八维目录的Discussion available仅表示存在相关章节，不代表结论充分、更不表示完成测量。未找到独立章节的项标为Not separately assessed；台架测量仍Not completed。覆盖CSV是内容位置与缺口清单，不是证据来源审计或实测完成证明。
 
 GA4平台接收/关键事件设置、真实订单/佣金、物理设备触控、NVDA/VoiceOver、完整浏览器缩放、真实慢网Lighthouse和现场CWV尚未验证。本轮本地验收没有修改生产同意策略或进行账号端操作；随后用户已单独授权 GitHub / Cloudflare 发布；不承诺SEO或CRO提升。
+
+
+## Skill-compliance maintenance — 2026-12-18 (latest local validation)
+
+Branch `codex/skill-compliance-2026-12-18`, baseline `4a58f52`. User confirmed seven work items; local only. Artifact SHA256 `d6dc4bef3326ae3787d05ac3f92c7039c2364e1b5e7f98390ef872395775636b`.
+
+- Strict build including published HTML and SEO quality gates passed:45 HTML,25 commercial,284 original affiliate anchors,88 Product entities with own images,43 FAQ pages/256 questions. Exact ordered merchant href/rel/target triples and canonicals preserved. Metadata/schema changes are in reports/skill-compliance-2026-12-18/metadata-schema-comparison.json.
+- 27 draft files corrected and synchronized from deliverables/drafts. Group figures retained outside model-risk columns; current-data wording dated; existing FAQ provenance reconciled as editorial maintenance, not new research. Comparison table integrity checked in rendered HTML and browser.
+- 6 representative routes ×1440/768/390 captured in screenshots/after/skill-compliance-2026-12-18; no document overflow in18 states. Inspected purchase desktop/mobile, guide mobile, AINA mobile, comparison tablet, travel desktop, inline disclosure and comparison-table mobile screenshots. Nine actual interaction assertions passed: menu/Escape focus, filter empty/reset with disclosure, model detail opening/focus, local disclosure destination, guide search empty/clear, unused legacy detector selector check. No affiliate clicks were generated.
+- Regression:11 Python SEO cases + published-order regression +2 mutation cases passed. New gate checks nearby commission copy, article subject, own Product image, guide directory and orphan table rows.
+- Impeccable4.13.8 clarify/craft-floor/polish used for scoped refinement. Detector ran once: inherited side-tab CSS warning; its selectors matched0 nodes on checked live DOM. Do not call detector fully clean.
+-29 media records created; rights evidence pending, not inferred from availability. No image deleted or invented. Build passes are not a media-rights approval. Public email usability and tracking deployment checks intentionally excluded. Physical devices, screen readers, full-site200%zoom and field CWV remain untested. No production deployment.
+
+Current evidence: reports/skill-compliance-2026-12-18/verification-summary.json and screenshots/after/skill-compliance-2026-12-18/capture.json. Historical screenshots do not validate this artifact.

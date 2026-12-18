@@ -65,6 +65,15 @@ function markSponsored(node, resolvedHref, originalHref) {
   props.dataPlacement='article-body';
   props.dataAsin=product?.asin ?? resolvedHref.match(/\/dp\/([A-Z0-9]{10})/i)?.[1] ?? 'unspecified';
   props.dataRetailer='Amazon.ca';
+  // Keep the commercial relationship visible beside inline buying links too.
+  const anchor = {...node, properties: {...props}, children: node.children};
+  node.tagName = 'span';
+  node.properties = {className: ['affiliate-inline'], dataAffiliateAction: ''};
+  node.children = [anchor, {type:'element', tagName:'span', properties:{className:['affiliate-inline__disclosure'], dataCommissionDisclosure:''}, children:[
+    {type:'text', value:' — we may earn a commission if you buy. '},
+    {type:'element', tagName:'a', properties:{href:'/affiliate-disclosure/'}, children:[{type:'text',value:'Disclosure'}]},
+    {type:'text',value:'.'},
+  ]}];
 }
 
 /**
