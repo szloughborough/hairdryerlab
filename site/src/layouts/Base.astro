@@ -31,11 +31,12 @@ const content=applyHeadingPlan(await Astro.slots.render('default'),route);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- favicon：由正式 logo 的 mark 生成（品牌规范 §65：navy mark + 品牌底色） -->
-    <link rel="icon" href="/brand/favicon.ico" sizes="any" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/brand/favicon-192.png" />
-    <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
+    <!-- Shared concrete hair-dryer mark; PNG/ICO remain legacy-browser fallbacks. -->
+    <link rel="icon" href="/brand/hairdryer-icon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/brand/hairdryer-icon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/brand/hairdryer-icon-192.png" />
+    <link rel="icon" type="image/svg+xml" href="/brand/hairdryer-mark.svg" />
+    <link rel="apple-touch-icon" href="/brand/hairdryer-apple-touch.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <!-- §13 Lab Navy -->
     <meta name="theme-color" content="#203B35" />

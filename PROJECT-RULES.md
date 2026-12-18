@@ -1,5 +1,9 @@
 # Project rules and resolved decisions
 
+## Concrete Logo refinement — 2026-12-18
+
+User requested a more concrete logo matching the site's positioning and users. Local branch codex/concrete-logo-2026-12-18 fromab09fe1 uses an original code-authored generic hair-dryer silhouette with airflow/hair-strand lines and a Public Sans wordmark in existing green/berry. It is a brand symbol, not a reviewed product image, expert seal or claim of bench tests. Shared BrandLogo replaces inconsistent header/footer marks; browser/manifest icons derive from the same SVG. Preserve routes, SEO/schema, affiliate contracts and site functionality. No deployment authorized. Historical raster logo/OG files remain for rollback; this change does not claim to have redesigned the social share artwork.
+
 ## Homepage Hero approval — 2026-12-18
 
 User requested Hero imagery generated for audience/use cases and a layout refresh. On codex/home-hero-lifestyle-2026-12-18 from96f2b57, use an explicitly labelled AI lifestyle scene, never a synthetic reviewed product/testimonial/test photo. Preserve approved Public Sans/green/berry, existing H1/SEO/merchant contracts and task destinations. Hero groups introduction and buying-guide action with scene imagery, followed by task navigation; phone DOM keeps CTA before image. New scene provenance is recorded separately from unresolved historical product-image permissions. This request authorizes local work, not deployment.

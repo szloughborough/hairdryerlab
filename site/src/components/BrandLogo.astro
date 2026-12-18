@@ -1,0 +1,9 @@
+---
+import { SITE_NAME } from '../data/site';
+interface Props { location?: 'header' | 'footer' }
+const {location='header'}=Astro.props;
+---
+<a class:list={['brand-logo',`brand-logo--${location}`,{'workbench-brand':location==='header'}]} href="/" aria-label={`${SITE_NAME} — home`}>
+  <img class="brand-logo__mark" src="/brand/hairdryer-mark.svg" width="54" height="48" alt="" aria-hidden="true" decoding="async" />
+  <span class="brand-logo__name"><span>HAIR DRYER</span><strong>LAB</strong></span>
+</a>

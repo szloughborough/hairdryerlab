@@ -147,26 +147,26 @@
   "manual_checks": {
     "desktop": {
       "status": "passed",
-      "artifact_sha256": "da5117918f23432976720f729c3513760706bd905af57bf51ef36ef3ae603761",
-      "evidence": "screenshots/after/home-hero-2026-12-18/capture.json",
-      "evidence_sha256": "d01206ec7ae821b3d3cb96b1b10229bd67375f1158977d345944e981ec97659a",
-      "scope": "Homepage Hero only:1440/768/390 emulated viewports, viewport and full-page captures;7 browser interaction assertions; existing article interactions not re-certified by this focused check",
+      "artifact_sha256": "7f48144e26cf8fec89a47632b90ebe066da5ea08cf6127e167d7bff89de68bde",
+      "evidence": "screenshots/after/concrete-logo-2026-12-18/capture.json",
+      "evidence_sha256": "b974667e8eaba696506923eada260c84afd85038f7b52d93f324cc118481962b",
+      "scope": "Shared Logo:1440/768/390/320 header states + desktop/320 footer;7 actual browser interactions; emulation only; focused brand/navigation check, not a new full-site accessibility certification",
       "date": "2026-12-18"
     },
     "mobile": {
       "status": "passed",
-      "artifact_sha256": "da5117918f23432976720f729c3513760706bd905af57bf51ef36ef3ae603761",
-      "evidence": "screenshots/after/home-hero-2026-12-18/capture.json",
-      "evidence_sha256": "d01206ec7ae821b3d3cb96b1b10229bd67375f1158977d345944e981ec97659a",
-      "scope": "Homepage Hero only:1440/768/390 emulated viewports, viewport and full-page captures;7 browser interaction assertions; existing article interactions not re-certified by this focused check",
+      "artifact_sha256": "7f48144e26cf8fec89a47632b90ebe066da5ea08cf6127e167d7bff89de68bde",
+      "evidence": "screenshots/after/concrete-logo-2026-12-18/capture.json",
+      "evidence_sha256": "b974667e8eaba696506923eada260c84afd85038f7b52d93f324cc118481962b",
+      "scope": "Shared Logo:1440/768/390/320 header states + desktop/320 footer;7 actual browser interactions; emulation only; focused brand/navigation check, not a new full-site accessibility certification",
       "date": "2026-12-18"
     },
     "keyboard": {
       "status": "passed",
-      "artifact_sha256": "da5117918f23432976720f729c3513760706bd905af57bf51ef36ef3ae603761",
-      "evidence": "screenshots/after/home-hero-2026-12-18/capture.json",
-      "evidence_sha256": "d01206ec7ae821b3d3cb96b1b10229bd67375f1158977d345944e981ec97659a",
-      "scope": "Homepage Hero only:1440/768/390 emulated viewports, viewport and full-page captures;7 browser interaction assertions; existing article interactions not re-certified by this focused check",
+      "artifact_sha256": "7f48144e26cf8fec89a47632b90ebe066da5ea08cf6127e167d7bff89de68bde",
+      "evidence": "screenshots/after/concrete-logo-2026-12-18/capture.json",
+      "evidence_sha256": "b974667e8eaba696506923eada260c84afd85038f7b52d93f324cc118481962b",
+      "scope": "Shared Logo:1440/768/390/320 header states + desktop/320 footer;7 actual browser interactions; emulation only; focused brand/navigation check, not a new full-site accessibility certification",
       "date": "2026-12-18"
     }
   },

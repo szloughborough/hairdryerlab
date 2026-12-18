@@ -1,0 +1,15 @@
+{
+  "baseline": "ab09fe1",
+  "pages": 45,
+  "affiliate_anchors": 284,
+  "compared": [
+    "H1",
+    "title",
+    "description",
+    "canonical",
+    "JSON-LD",
+    "ordered merchant href/rel/target triples"
+  ],
+  "errors": [],
+  "intentional_head_change": "favicon/apple icon references now use own generic dryer mark; social OG image unchanged"
+}

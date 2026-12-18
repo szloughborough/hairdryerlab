@@ -99,3 +99,15 @@ Branch codex/home-hero-lifestyle-2026-12-18; baseline96f2b57. User requested gen
 - Scope excludes email usability/tracking deployment, fresh product research, physical devices, screen readers and field CWV. No deployment. Previous broad screenshots remain historical; focused current evidence does not re-certify all article interactions.
 
 Evidence: screenshots/after/home-hero-2026-12-18/capture.json and reports/home-hero-2026-12-18/preservation.json.
+
+
+## Concrete Logo — 2026-12-18 (latest local artifact)
+
+Branch codex/concrete-logo-2026-12-18; baselineab09fe1; current artifact `7f48144e26cf8fec89a47632b90ebe066da5ea08cf6127e167d7bff89de68bde`. User requested a more concrete logo matching product positioning and audience. Original SVG hair-dryer silhouette + airflow strands, shared Public Sans wordmark, green/berry. No generated product photography, reviewer identity, lab seal or certification claim. Header/footer now share BrandLogo; favicon PNG/ICO/Apple/manifest derive from the same authored SVG. Historical OG artwork unchanged.
+
+- Strict build includes published HTML and SEO quality gates:45 HTML,25 commercial,284 sponsored anchors,88 Product entities,43 FAQ pages/256questions; no hard failures. Exact baseline comparison preserves H1/title/description/canonical/JSON-LD and all merchant triples across45 pages. Favicon references are the intended head change.
+- Actual browser1440/768/390/320: no document overflow, header heights77/73/69/69px. Inspected header desktop/390, footer320 and high-resolution lockup. Seven interactions passed: header/footer home links from article, menu Escape focus, search open/Escape focus, accessible link names and favicon response. Current screenshots/evidence bind to this artifact, not prior captures.
+-11 SEO Python tests + deterministic published-order regression +2 mutation tests passed. Updated image gate accepts explicitly decorative empty-alt/aria-hidden marks without allowing unlabeled meaningful images; mutation test verifies missing decorative declaration is rejected. Impeccable4.13.8 final detector retains the known inherited unused side-border CSS warning. No clean-detector claim.
+- Original design/derivative provenance added to media-manifest; existing unresolved third-party product rights remain unresolved. Public email usability/tracking deployment excluded; no physical device, screen reader or field performance certification. No deployment.
+
+Evidence: screenshots/after/concrete-logo-2026-12-18/capture.json and reports/concrete-logo-2026-12-18/preservation.json.

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Header logo returns to homepage",
+    "passed": true
+  },
+  {
+    "name": "Footer logo returns to homepage",
+    "passed": true
+  },
+  {
+    "name": "Menu closes and focus returns",
+    "passed": true
+  },
+  {
+    "name": "Search opens and focuses input",
+    "passed": true
+  },
+  {
+    "name": "Search closes and returns focus",
+    "passed": true
+  },
+  {
+    "name": "Logo accessible name comes from home link",
+    "passed": true
+  },
+  {
+    "name": "New favicon resolves",
+    "passed": true
+  }
+]

@@ -10,7 +10,9 @@
       "license_basis": null,
       "review_status": "pending_documentary_evidence",
       "kind": "logo",
-      "used_on": [
+      "used_on": [],
+      "file_sha256": "270ae526ce716743c39dd6ecfc801ec7419e4812745b2cc229775713b9d6e951",
+      "historical_used_on": [
         "/404.html",
         "/",
         "/about/",
@@ -57,7 +59,7 @@
         "/best-hair-dryers/under-150/",
         "/authors/hair-dryer-lab-editorial/"
       ],
-      "file_sha256": "270ae526ce716743c39dd6ecfc801ec7419e4812745b2cc229775713b9d6e951"
+      "shipping_status": "Historical source retained for rollback; no longer the shared footer logo."
     },
     {
       "id": "media-8b4a88717b38",
@@ -566,6 +568,97 @@
       "source_file": "assets/source/home-hair-routine.png",
       "prompt_file": "assets/source/home-hair-routine.prompt.md",
       "file_sha256": "04af51b938a6cb723f8518d2b8973ddc08e1f73cdb7c328c181f8804c81fbf63"
+    },
+    {
+      "id": "hairdryer-apple-touch",
+      "path": "/brand/hairdryer-apple-touch.png",
+      "source_url": null,
+      "license_basis": "Original code-authored brand symbol commissioned by user in this project on 2026-12-18; no third-party logo source. Raster/ICO derivatives rendered from the same SVG.",
+      "review_status": "user_authorized_original_design",
+      "kind": "logo",
+      "used_on": [
+        "/ (shared header/footer or browser icon)"
+      ],
+      "source_file": "site/public/brand/hairdryer-mark.svg",
+      "file_sha256": "a2582037959807a760cc60d6b8c1a2ea2358b237908feeda88b8bb587127c446"
+    },
+    {
+      "id": "hairdryer-icon-192",
+      "path": "/brand/hairdryer-icon-192.png",
+      "source_url": null,
+      "license_basis": "Original code-authored brand symbol commissioned by user in this project on 2026-12-18; no third-party logo source. Raster/ICO derivatives rendered from the same SVG.",
+      "review_status": "user_authorized_original_design",
+      "kind": "logo",
+      "used_on": [
+        "/ (shared header/footer or browser icon)"
+      ],
+      "source_file": "site/public/brand/hairdryer-mark.svg",
+      "file_sha256": "e40c8d624c375016af0e0fc5d1b42a852cc4c168bbeee9ef739b8f6650c61ef1"
+    },
+    {
+      "id": "hairdryer-icon-32",
+      "path": "/brand/hairdryer-icon-32.png",
+      "source_url": null,
+      "license_basis": "Original code-authored brand symbol commissioned by user in this project on 2026-12-18; no third-party logo source. Raster/ICO derivatives rendered from the same SVG.",
+      "review_status": "user_authorized_original_design",
+      "kind": "logo",
+      "used_on": [
+        "/ (shared header/footer or browser icon)"
+      ],
+      "source_file": "site/public/brand/hairdryer-mark.svg",
+      "file_sha256": "eeb0ba5fe3ada8252fcb37b1603de648267cf1819b9fa16b2ce7a9a26062a58e"
+    },
+    {
+      "id": "hairdryer-icon-512",
+      "path": "/brand/hairdryer-icon-512.png",
+      "source_url": null,
+      "license_basis": "Original code-authored brand symbol commissioned by user in this project on 2026-12-18; no third-party logo source. Raster/ICO derivatives rendered from the same SVG.",
+      "review_status": "user_authorized_original_design",
+      "kind": "logo",
+      "used_on": [
+        "/ (shared header/footer or browser icon)"
+      ],
+      "source_file": "site/public/brand/hairdryer-mark.svg",
+      "file_sha256": "835073d8f0e29f46623500c6364ce868850af7bd8361d0c02444f1715f8721a6"
+    },
+    {
+      "id": "hairdryer-icon",
+      "path": "/brand/hairdryer-icon.ico",
+      "source_url": null,
+      "license_basis": "Original code-authored brand symbol commissioned by user in this project on 2026-12-18; no third-party logo source. Raster/ICO derivatives rendered from the same SVG.",
+      "review_status": "user_authorized_original_design",
+      "kind": "logo",
+      "used_on": [
+        "/ (shared header/footer or browser icon)"
+      ],
+      "source_file": "site/public/brand/hairdryer-mark.svg",
+      "file_sha256": "2fb4a53367390c945ce14b8e31e32274eb6b26b3ca8f6ace20ea82b0f3a832e4"
+    },
+    {
+      "id": "hairdryer-mark-preview",
+      "path": "/brand/hairdryer-mark-preview.png",
+      "source_url": null,
+      "license_basis": "Original code-authored brand symbol commissioned by user in this project on 2026-12-18; no third-party logo source. Raster/ICO derivatives rendered from the same SVG.",
+      "review_status": "user_authorized_original_design",
+      "kind": "logo",
+      "used_on": [
+        "/ (shared header/footer or browser icon)"
+      ],
+      "source_file": "site/public/brand/hairdryer-mark.svg",
+      "file_sha256": "53ed342046f43b7fcfd3c202a792a9bef973f59567e09db5e76a34fddaa8b68f"
+    },
+    {
+      "id": "hairdryer-mark",
+      "path": "/brand/hairdryer-mark.svg",
+      "source_url": null,
+      "license_basis": "Original code-authored brand symbol commissioned by user in this project on 2026-12-18; no third-party logo source. Raster/ICO derivatives rendered from the same SVG.",
+      "review_status": "user_authorized_original_design",
+      "kind": "logo",
+      "used_on": [
+        "/ (shared header/footer or browser icon)"
+      ],
+      "source_file": "site/public/brand/hairdryer-mark.svg",
+      "file_sha256": "548c8a8bd99bf1a1551bc9dabea6c4f2627f09e05cab5445b78a97a9c3353c79"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "status": "passed",
-  "artifact_sha256": "da5117918f23432976720f729c3513760706bd905af57bf51ef36ef3ae603761",
-  "config_sha256": "74a0df4b6d16c0a74770f225f62af0af196f6838b1607ecd02e2351c06c7b303",
+  "artifact_sha256": "7f48144e26cf8fec89a47632b90ebe066da5ea08cf6127e167d7bff89de68bde",
+  "config_sha256": "6d2c849872534266729bb65e19c1bb45c36c13422b64f4839f6fd24bae25f574",
   "heading_plan_sha256": "738e99849ec9b97f913e376bb9aeb780976759f590ad062f01015e086f61d3d7",
   "expected_urls": [
     "https://hairdryerlab.ca/",
@@ -733,15 +733,15 @@
   "manual_checks": {
     "desktop": {
       "status": "passed",
-      "evidence": "screenshots/after/home-hero-2026-12-18/capture.json"
+      "evidence": "screenshots/after/concrete-logo-2026-12-18/capture.json"
     },
     "mobile": {
       "status": "passed",
-      "evidence": "screenshots/after/home-hero-2026-12-18/capture.json"
+      "evidence": "screenshots/after/concrete-logo-2026-12-18/capture.json"
     },
     "keyboard": {
       "status": "passed",
-      "evidence": "screenshots/after/home-hero-2026-12-18/capture.json"
+      "evidence": "screenshots/after/concrete-logo-2026-12-18/capture.json"
     }
   },
   "not_tested": [

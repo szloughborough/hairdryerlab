@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-18",
+  "artifact_sha256": "7f48144e26cf8fec89a47632b90ebe066da5ea08cf6127e167d7bff89de68bde",
+  "scope": "Shared Logo:1440/768/390/320 header states + desktop/320 footer;7 actual browser interactions; emulation only",
+  "viewport_screenshots": {
+    "footer-1440.png": "e47aa0f8e61842426822e73f3e69fd598fcfd4f328d8b0e65063157583b6afb7",
+    "footer-320.png": "4e6522092652f5b7217d3f75753dc8acfdefae7df8520517e0f919a6dc1f3599",
+    "header-1440.png": "3fcce04909d255a06e3977fd3b8f5942e491933866d5d73684e49d62ed39728f",
+    "header-320.png": "74cb7afca0b288fdcc39b5918b9ef3a27cbdf9841cb97f3fdd678fa511e03c7d",
+    "header-390.png": "d1b06a23b12ed5293e7f05cc2369a3095141bccf428c819fb551bdc0be4c56a7",
+    "header-768.png": "3b90352e7d81e4517ac13462cc4b51f2c35780962910d0b3468206e56f7c5dac",
+    "logo-lockup-preview.png": "5cba85eeba2b25509647e5097bc5e152ccdf2040da1f25b4351f8158d23c069c"
+  },
+  "rendering": [
+    {
+      "width": 1440,
+      "scrollWidth": 1425,
+      "headerHeight": 77,
+      "markLoaded": 169,
+      "headerLogo": {
+        "x": 64.5,
+        "y": 14,
+        "width": 158.53125,
+        "height": 48,
+        "top": 14,
+        "right": 223.03125,
+        "bottom": 62,
+        "left": 64.5
+      },
+      "label": "Hair Dryer Lab — home"
+    },
+    {
+      "width": 768,
+      "scrollWidth": 753,
+      "headerHeight": 73,
+      "markLoaded": 169,
+      "headerLogo": {
+        "x": 24,
+        "y": 12,
+        "width": 158.53125,
+        "height": 48,
+        "top": 12,
+        "right": 182.53125,
+        "bottom": 60,
+        "left": 24
+      },
+      "label": "Hair Dryer Lab — home"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 375,
+      "headerHeight": 69,
+      "markLoaded": 169,
+      "headerLogo": {
+        "x": 20,
+        "y": 10,
+        "width": 133.859375,
+        "height": 48,
+        "top": 10,
+        "right": 153.859375,
+        "bottom": 58,
+        "left": 20
+      },
+      "label": "Hair Dryer Lab — home"
+    },
+    {
+      "width": 320,
+      "scrollWidth": 305,
+      "headerHeight": 69,
+      "markLoaded": 169,
+      "headerLogo": {
+        "x": 12,
+        "y": 10,
+        "width": 133.5625,
+        "height": 48,
+        "top": 10,
+        "right": 145.5625,
+        "bottom": 58,
+        "left": 12
+      },
+      "label": "Hair Dryer Lab — home"
+    }
+  ],
+  "interactions": [
+    {
+      "name": "Header logo returns to homepage",
+      "passed": true
+    },
+    {
+      "name": "Footer logo returns to homepage",
+      "passed": true
+    },
+    {
+      "name": "Menu closes and focus returns",
+      "passed": true
+    },
+    {
+      "name": "Search opens and focuses input",
+      "passed": true
+    },
+    {
+      "name": "Search closes and returns focus",
+      "passed": true
+    },
+    {
+      "name": "Logo accessible name comes from home link",
+      "passed": true
+    },
+    {
+      "name": "New favicon resolves",
+      "passed": true
+    }
+  ]
+}

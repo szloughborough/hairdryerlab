@@ -404,3 +404,11 @@ td strong {color:inherit}
 .buying-desk .desk-tasks>a span {font-size:17px;}
 @media(max-width:1100px){.home-workbench .buying-desk{gap:28px 32px}.buying-desk .desk-intro h1{font-size:44px}.buying-desk .desk-intro .desk-lede{font-size:20px}.hero-scene img{aspect-ratio:4/5}.buying-desk .desk-tasks{gap:0 24px}}
 @media(max-width:760px){.home-workbench .buying-desk{grid-template-columns:1fr;gap:24px;padding:28px 0}.buying-desk .desk-intro h1{max-width:13ch;font-size:40px;margin-bottom:16px}.buying-desk .desk-intro .desk-lede{font-size:19px;margin-bottom:12px}.buying-desk .desk-intro>p:not(.desk-lede){font-size:15px;max-width:38ch;margin-bottom:20px}.buying-desk .desk-main-link{font-size:14px}.hero-scene img{aspect-ratio:4/3;object-position:54% 40%}.hero-scene figcaption{font-size:11px}.buying-desk .desk-tasks{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;padding-top:20px}.buying-desk .desk-tasks>a{display:block;min-height:80px}.buying-desk .desk-tasks>a small{margin-top:6px;font-size:12px}.buying-desk .desk-tasks>a span{font-size:16px}}
+.brand-logo {display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;flex:none;white-space:nowrap;min-height:48px;}
+.brand-logo__mark {display:block;width:54px;height:48px;flex:none;}
+.brand-logo__name {display:flex;flex-direction:column;gap:3px;line-height:1;letter-spacing:.015em;}
+.brand-logo__name>span {font-size:15px;font-weight:700;}
+.brand-logo .brand-logo__name>strong {font-size:18px;font-weight:800;letter-spacing:.12em;color:var(--action);}
+.brand-logo--footer {margin-bottom:16px;}
+.brand-logo:hover .brand-logo__name>span {text-decoration:underline;text-underline-offset:4px;}
+@media(max-width:760px){.brand-logo.workbench-brand{gap:7px}.brand-logo__mark{width:45px;height:40px}.brand-logo__name>span{font-size:13px}.brand-logo .brand-logo__name>strong{font-size:16px}}

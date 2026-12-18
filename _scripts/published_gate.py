@@ -89,7 +89,8 @@ def inspect(root):
                 if url.fragment and not pages[target].find(id=unquote(url.fragment)):error(page,'internal-fragment',href)
             elif not (root/path).is_file():error(page,'internal-path',href)
         for image in soup.select('img'):
-            if not image.get('alt'):error(page,'image-alt',image.get('src'))
+            decorative=image.get('alt')=='' and image.get('aria-hidden')=='true'
+            if not image.get('alt') and not decorative:error(page,'image-alt',image.get('src'))
     return {'counts':dict(counts),'errors':errors},matrix
 
 if __name__=='__main__':

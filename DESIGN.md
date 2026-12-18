@@ -73,6 +73,8 @@ components:
 
 ## Overview
 
+2026-12-18 concrete identity: BrandLogo.astro is the shared header/footer home link. Authored /brand/hairdryer-mark.svg depicts a rounded hair-dryer body, tapered nozzle and three berry airflow strands; the icon is generic and does not reproduce any reviewed model. Public Sans two-line HAIR DRYER / LAB wordmark uses green/berry. Desktop mark54×48; phones45×40; logo link minimum48px high. Textual accessible name is “Hair Dryer Lab — home”; the adjacent mark is deliberately decorative to avoid duplicate naming. PNG/ICO/Apple/manifest icons derive from this same SVG; the SVG remains the source of truth. No laboratory/certification imagery or audience gender assumption.
+
 **Creative North Star: "加拿大选购工作台"**
 
 已批准的「加拿大选购工作台」结合任务目录：用清楚的行列关系帮助读者理解适配、排除条件和证据范围，再进入精确型号的商家链接。Public Sans、石墨绿、白纸和浅薄荷形成研究阅读表面；深莓红承担商业行动。
