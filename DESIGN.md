@@ -116,6 +116,8 @@ Frontmatter数值来自 `site/src/styles/global.css` 和其后加载的 `workben
 
 ## Layout
 
+2026-12-18 homepage Hero refinement: desktop intro/primary buying-guide CTA at left, large AI lifestyle scene at right; full-width four-task navigation follows. Two-column Hero uses1240px max-width and64px column gap; tablet gap32px; phone uses one column,40px H1,4:3 scene and two-column task navigation. The DOM keeps title/CTA before image before tasks. Scene has visible AI caption and responsive640/1200 WebP, high fetch priority and explicit1200×800 dimensions. Existing page keywords, product shortlist and evidence modules remain. One illustrated person is not an audience demographic assertion.
+
 2026-12-18 approved refinement: commercial buttons use a visible adjacent commission note and disclosure-page link inside the shared affiliate-action wrapper. Inline body buying links carry an inline commission note. Notes remain visible when product rows are filtered; they do not replace page-top or full-page disclosure. Guides directory lists actual /guides/* educational content, with legal/team navigation retained in the footer. No new visual world or palette.
 
 样式加载顺序为fonts.css → global.css → workbench.css，后者覆盖旧容器和组件规则。全站wrap上限1280px、横向32px；文章shell上限1160px、横向32px，纯阅读shell和正文上限760px。比较wrap上限1120px。≤760px主要边距20px，≤370px文章shell16px。

@@ -86,3 +86,16 @@ Branch `codex/skill-compliance-2026-12-18`, baseline `4a58f52`. User confirmed s
 -29 media records created; rights evidence pending, not inferred from availability. No image deleted or invented. Build passes are not a media-rights approval. Public email usability and tracking deployment checks intentionally excluded. Physical devices, screen readers, full-site200%zoom and field CWV remain untested. No production deployment.
 
 Current evidence: reports/skill-compliance-2026-12-18/verification-summary.json and screenshots/after/skill-compliance-2026-12-18/capture.json. Historical screenshots do not validate this artifact.
+
+
+## Homepage Hero — 2026-12-18 (latest local artifact)
+
+Branch codex/home-hero-lifestyle-2026-12-18; baseline96f2b57. User requested generated imagery tied to audience/use cases and layout changes. Current artifact `da5117918f23432976720f729c3513760706bd905af57bf51ef36ef3ae603761`.
+
+- New AI lifestyle scene depicts an everyday at-home hair routine, not a reviewed model, real customer or completed product test. Visible AI caption, informative alt, explicit dimensions, responsive640/1200 WebP,28,332/77,560 bytes. Original/prompt in assets/source; two generated scene records added to media-manifest without changing the29 pending legacy rights records.
+- Hero DOM now intro/primary buying-guide CTA → image → full-width four-task navigation. Desktop two-column composition, phone single column and2-column task links. Primary CTA appears before the image on phones. Existing H1 and all page SEO/schema/merchant contracts match96f2b57 across45 HTML;284 sponsored anchors unchanged.
+- Actual Chromium renders1440/768/390 captured and visually inspected: no document overflow; image decoded and caption present. Full-page and viewport screenshots belong to this artifact. Seven real browser assertions passed: primary CTA, hair anchor after native smooth-scroll settlement, travel, budget, comparison, menu Escape focus return and DOM order. No external affiliate clicks generated.
+- Strict build including published/SEO gate passed.11 Python SEO tests, deterministic-order regression and2 published-contract mutation tests passed. Impeccable4.13.8 layout independent assessment + pre-edit mechanical scan; final changed-file detector reports only inherited unused side-border warning. No clean-detector or full accessibility certification claimed.
+- Scope excludes email usability/tracking deployment, fresh product research, physical devices, screen readers and field CWV. No deployment. Previous broad screenshots remain historical; focused current evidence does not re-certify all article interactions.
+
+Evidence: screenshots/after/home-hero-2026-12-18/capture.json and reports/home-hero-2026-12-18/preservation.json.

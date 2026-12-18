@@ -1,0 +1,14 @@
+{
+  "baseline": "96f2b57",
+  "pages": 45,
+  "affiliate_anchors": 284,
+  "compared": [
+    "H1",
+    "title",
+    "description",
+    "canonical",
+    "JSON-LD",
+    "ordered merchant href/rel/target triples"
+  ],
+  "errors": []
+}

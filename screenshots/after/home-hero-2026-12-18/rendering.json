@@ -1,0 +1,275 @@
+[
+  {
+    "width": 1440,
+    "scrollWidth": 1425,
+    "hero": {
+      "x": 92.5,
+      "y": 77,
+      "width": 1240,
+      "height": 814.875,
+      "top": 77,
+      "right": 1332.5,
+      "bottom": 891.875,
+      "left": 92.5
+    },
+    "image": {
+      "x": 685.6875,
+      "y": 125,
+      "width": 646.8125,
+      "height": 539,
+      "top": 125,
+      "right": 1332.5,
+      "bottom": 664,
+      "left": 685.6875
+    },
+    "imageLoaded": 599,
+    "caption": "AI-generated lifestyle illustration; not a product test.",
+    "h1": "Compare Hair Dryers in Canada",
+    "cta": {
+      "x": 92.5,
+      "y": 548.125,
+      "width": 283.53125,
+      "height": 50.75,
+      "top": 548.125,
+      "right": 376.03125,
+      "bottom": 598.875,
+      "left": 92.5
+    },
+    "tasks": [
+      {
+        "href": "/best-hair-dryers/under-150/",
+        "rect": {
+          "x": 92.5,
+          "y": 781.390625,
+          "width": 286,
+          "height": 77.484375,
+          "top": 781.390625,
+          "right": 378.5,
+          "bottom": 858.875,
+          "left": 92.5
+        }
+      },
+      {
+        "href": "#hair-guide",
+        "rect": {
+          "x": 410.5,
+          "y": 781.390625,
+          "width": 286,
+          "height": 77.484375,
+          "top": 781.390625,
+          "right": 696.5,
+          "bottom": 858.875,
+          "left": 410.5
+        }
+      },
+      {
+        "href": "/hair-types/travel-hair-dryer/",
+        "rect": {
+          "x": 728.5,
+          "y": 781.390625,
+          "width": 286,
+          "height": 77.484375,
+          "top": 781.390625,
+          "right": 1014.5,
+          "bottom": 858.875,
+          "left": 728.5
+        }
+      },
+      {
+        "href": "/comparisons/",
+        "rect": {
+          "x": 1046.5,
+          "y": 781.390625,
+          "width": 286,
+          "height": 77.484375,
+          "top": 781.390625,
+          "right": 1332.5,
+          "bottom": 858.875,
+          "left": 1046.5
+        }
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "scrollWidth": 753,
+    "hero": {
+      "x": 32,
+      "y": 71.046875,
+      "width": 689,
+      "height": 773.046875,
+      "top": 71.046875,
+      "right": 721,
+      "bottom": 844.09375,
+      "left": 32
+    },
+    "image": {
+      "x": 359.640625,
+      "y": 119.046875,
+      "width": 361.359375,
+      "height": 451.6875,
+      "top": 119.046875,
+      "right": 721,
+      "bottom": 570.734375,
+      "left": 359.640625
+    },
+    "imageLoaded": 599,
+    "caption": "AI-generated lifestyle illustration; not a product test.",
+    "h1": "Compare Hair Dryers in Canada",
+    "cta": {
+      "x": 32,
+      "y": 467.125,
+      "width": 283.53125,
+      "height": 50.75,
+      "top": 467.125,
+      "right": 315.53125,
+      "bottom": 517.875,
+      "left": 32
+    },
+    "tasks": [
+      {
+        "href": "/best-hair-dryers/under-150/",
+        "rect": {
+          "x": 32,
+          "y": 684.125,
+          "width": 154.25,
+          "height": 126.96875,
+          "top": 684.125,
+          "right": 186.25,
+          "bottom": 811.09375,
+          "left": 32
+        }
+      },
+      {
+        "href": "#hair-guide",
+        "rect": {
+          "x": 210.25,
+          "y": 684.125,
+          "width": 154.25,
+          "height": 126.96875,
+          "top": 684.125,
+          "right": 364.5,
+          "bottom": 811.09375,
+          "left": 210.25
+        }
+      },
+      {
+        "href": "/hair-types/travel-hair-dryer/",
+        "rect": {
+          "x": 388.5,
+          "y": 684.125,
+          "width": 154.25,
+          "height": 126.96875,
+          "top": 684.125,
+          "right": 542.75,
+          "bottom": 811.09375,
+          "left": 388.5
+        }
+      },
+      {
+        "href": "/comparisons/",
+        "rect": {
+          "x": 566.75,
+          "y": 684.125,
+          "width": 154.25,
+          "height": 126.96875,
+          "top": 684.125,
+          "right": 721,
+          "bottom": 811.09375,
+          "left": 566.75
+        }
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "scrollWidth": 375,
+    "hero": {
+      "x": 20,
+      "y": 69,
+      "width": 335,
+      "height": 928.046875,
+      "top": 69,
+      "right": 355,
+      "bottom": 997.046875,
+      "left": 20
+    },
+    "image": {
+      "x": 20,
+      "y": 452.90625,
+      "width": 335,
+      "height": 251.25,
+      "top": 452.90625,
+      "right": 355,
+      "bottom": 704.15625,
+      "left": 20
+    },
+    "imageLoaded": 350,
+    "caption": "AI-generated lifestyle illustration; not a product test.",
+    "h1": "Compare Hair Dryers in Canada",
+    "cta": {
+      "x": 20,
+      "y": 334.375,
+      "width": 267.96875,
+      "height": 49.09375,
+      "top": 334.375,
+      "right": 287.96875,
+      "bottom": 383.46875,
+      "left": 20
+    },
+    "tasks": [
+      {
+        "href": "/best-hair-dryers/under-150/",
+        "rect": {
+          "x": 20,
+          "y": 808.046875,
+          "width": 157.5,
+          "height": 80,
+          "top": 808.046875,
+          "right": 177.5,
+          "bottom": 888.046875,
+          "left": 20
+        }
+      },
+      {
+        "href": "#hair-guide",
+        "rect": {
+          "x": 197.5,
+          "y": 808.046875,
+          "width": 157.5,
+          "height": 80,
+          "top": 808.046875,
+          "right": 355,
+          "bottom": 888.046875,
+          "left": 197.5
+        }
+      },
+      {
+        "href": "/hair-types/travel-hair-dryer/",
+        "rect": {
+          "x": 20,
+          "y": 888.046875,
+          "width": 157.5,
+          "height": 80,
+          "top": 888.046875,
+          "right": 177.5,
+          "bottom": 968.046875,
+          "left": 20
+        }
+      },
+      {
+        "href": "/comparisons/",
+        "rect": {
+          "x": 197.5,
+          "y": 888.046875,
+          "width": 157.5,
+          "height": 80,
+          "top": 888.046875,
+          "right": 355,
+          "bottom": 968.046875,
+          "left": 197.5
+        }
+      }
+    ]
+  }
+]

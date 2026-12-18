@@ -538,6 +538,34 @@
       "used_on": [],
       "shipping_status": "local asset included in static export; usage may be metadata or browser icon",
       "file_sha256": "94f51edd6561e50ad718abcb7dba143aa3e8813417b87671aaa60e2408053a33"
+    },
+    {
+      "id": "home-hair-routine-640",
+      "path": "/images/home-hair-routine-640.webp",
+      "source_url": null,
+      "license_basis": "User explicitly requested image generation for homepage hero; generated with built-in image_gen on 2026-12-18. AI lifestyle illustration, not a real reviewer or product test.",
+      "review_status": "generated_asset_authorized_by_user",
+      "kind": "scene",
+      "used_on": [
+        "/"
+      ],
+      "source_file": "assets/source/home-hair-routine.png",
+      "prompt_file": "assets/source/home-hair-routine.prompt.md",
+      "file_sha256": "07cccf0f0feb2af5039e531a7afa2b68dab99650c5a76646356e0f3ccc9810cf"
+    },
+    {
+      "id": "home-hair-routine-1200",
+      "path": "/images/home-hair-routine-1200.webp",
+      "source_url": null,
+      "license_basis": "User explicitly requested image generation for homepage hero; generated with built-in image_gen on 2026-12-18. AI lifestyle illustration, not a real reviewer or product test.",
+      "review_status": "generated_asset_authorized_by_user",
+      "kind": "scene",
+      "used_on": [
+        "/"
+      ],
+      "source_file": "assets/source/home-hair-routine.png",
+      "prompt_file": "assets/source/home-hair-routine.prompt.md",
+      "file_sha256": "04af51b938a6cb723f8518d2b8973ddc08e1f73cdb7c328c181f8804c81fbf63"
     }
   ]
 }

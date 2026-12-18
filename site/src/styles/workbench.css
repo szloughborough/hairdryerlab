@@ -387,3 +387,20 @@ td strong {color:inherit}
 .affiliate-action__disclosure {font-size:13px;line-height:1.5;color:var(--text, #222B28);margin:8px 0 0;max-width:42ch;}
 .affiliate-inline__disclosure {font-size:.88em;line-height:1.5;}
 .affiliate-action__disclosure a,.affiliate-inline__disclosure a {text-decoration:underline;text-underline-offset:.18em;}
+
+/* Homepage: buying proposition, everyday context, then four decision routes. */
+.home-workbench .buying-desk {max-width:1240px;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px 64px;align-items:center;padding:48px 0 32px;}
+.buying-desk .desk-intro h1 {max-width:11ch;font-size:clamp(40px,4.3vw,62px);line-height:1.06;letter-spacing:-.035em;margin-bottom:24px;}
+.buying-desk .desk-intro .desk-lede {font-size:22px;line-height:1.45;margin:0 0 16px;}
+.buying-desk .desk-intro>p:not(.desk-lede) {font-size:16px;max-width:38ch;margin:0 0 24px;}
+.buying-desk .desk-main-link {display:inline-flex;margin:0;color:var(--paper);font-size:15px;min-height:48px;padding:12px 20px;text-decoration:none;}
+.desk-method-link {display:block;width:fit-content;margin-top:12px;padding:6px 0;font-size:13px;color:var(--muted);}
+.hero-scene {margin:0;min-width:0;}
+.hero-scene img {display:block;width:100%;height:auto;aspect-ratio:6/5;object-fit:cover;object-position:54% 48%;background:var(--wash);}
+.hero-scene figcaption {margin-top:8px;font-size:12px;line-height:1.5;color:var(--muted);}
+.buying-desk .desk-tasks {grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 32px;padding:24px 0 0;border-top:1px solid var(--line);}
+.buying-desk .desk-tasks .heading-label {grid-column:1/-1;font-size:16px;margin:0 0 8px;}
+.buying-desk .desk-tasks>a {border:0;padding:12px 0;min-height:72px;}
+.buying-desk .desk-tasks>a span {font-size:17px;}
+@media(max-width:1100px){.home-workbench .buying-desk{gap:28px 32px}.buying-desk .desk-intro h1{font-size:44px}.buying-desk .desk-intro .desk-lede{font-size:20px}.hero-scene img{aspect-ratio:4/5}.buying-desk .desk-tasks{gap:0 24px}}
+@media(max-width:760px){.home-workbench .buying-desk{grid-template-columns:1fr;gap:24px;padding:28px 0}.buying-desk .desk-intro h1{max-width:13ch;font-size:40px;margin-bottom:16px}.buying-desk .desk-intro .desk-lede{font-size:19px;margin-bottom:12px}.buying-desk .desk-intro>p:not(.desk-lede){font-size:15px;max-width:38ch;margin-bottom:20px}.buying-desk .desk-main-link{font-size:14px}.hero-scene img{aspect-ratio:4/3;object-position:54% 40%}.hero-scene figcaption{font-size:11px}.buying-desk .desk-tasks{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;padding-top:20px}.buying-desk .desk-tasks>a{display:block;min-height:80px}.buying-desk .desk-tasks>a small{margin-top:6px;font-size:12px}.buying-desk .desk-tasks>a span{font-size:16px}}
