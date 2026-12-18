@@ -1,5 +1,9 @@
 # Project rules and resolved decisions
 
+## Release authorization — 2026-12-18 (skills, Hero and Logo)
+
+User explicitly requested “推送到 GitHub 和 Cloudflare” after reviewing local skill-compliance, generated Hero and concrete Logo work. Publish accepted commits96f2b57,ab09fe1,88b0baa via existing GitHub main/Cloudflare Workers Builds; do not change DNS, account analytics or unrelated services. Preflight published HTML and read-only SEO audit pass for artifact7f48144e26cf8fec89a47632b90ebe066da5ea08cf6127e167d7bff89de68bde. Preserve rollback Git4a58f52 and Cloudflare Worker version0e1742f1-0f15-4828-b2d9-5da01642a1c2. Existing29 legacy media-rights records remain pending and are not newly certified by publishing authorization. Verify actual build Git SHA and public asset/HTML after push.
+
 ## Concrete Logo refinement — 2026-12-18
 
 User requested a more concrete logo matching the site's positioning and users. Local branch codex/concrete-logo-2026-12-18 fromab09fe1 uses an original code-authored generic hair-dryer silhouette with airflow/hair-strand lines and a Public Sans wordmark in existing green/berry. It is a brand symbol, not a reviewed product image, expert seal or claim of bench tests. Shared BrandLogo replaces inconsistent header/footer marks; browser/manifest icons derive from the same SVG. Preserve routes, SEO/schema, affiliate contracts and site functionality. No deployment authorized. Historical raster logo/OG files remain for rollback; this change does not claim to have redesigned the social share artwork.
